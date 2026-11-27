@@ -287,30 +287,51 @@ def build():
     ]
     story.append(table(["Pack", "Case for it", "Catch"],
                        fit_rows, [42, 150, 60]))
+    story.append(Spacer(1, 3 * mm))
+
+    story.append(Paragraph("EDC lean: 20-25 L, under 1.1 kg", note_b))
+    story.append(Spacer(1, 1.2 * mm))
+    edc_rows = [
+        ["Ulvö Rolltop 23", "23 L; 650 g; Bergshell taped; 15 in sleeve; bike light loop; $140", "No bottle pockets"],
+        ["Ortlieb Commuter 21", "21 L; 707 g; IP64; 15.4 in sleeve + organiser; $170", "No bottle pockets"],
+        ["Simms Dry Creek Z 25", "25 L; 1.0 kg; submersible; 2 bottles; laptop sleeve; $330", "Fishing look; zip care"],
+        ["Ortlieb Atrack 25", "25 L; 1.43 kg; IP67; 2 bottles; WPO 4.5", "Heavy for EDC; no sleeve"],
+    ]
+    story.append(table(["Pack", "Case for it", "Catch"],
+                       edc_rows, [42, 150, 60]))
+    story.append(Spacer(1, 1.2 * mm))
+    story.append(
+        Paragraph(
+            "The 23 L Ulvö is the weight winner at 650 g and still takes a 15 in "
+            "laptop. The 21 L Commuter is the device-organisation winner at 707 g. "
+            "Both give up the two bottle pockets; the Simms Z keeps them at 1 kg.",
+            sub,
+        )
+    )
     story.append(Spacer(1, 4 * mm))
 
     story.append(Paragraph("Scope and decision", note_b))
     story.append(
         Paragraph(
             "Only the main compartment must stay dry. External bottle pockets can "
-            "be ordinary mesh; the bottle and umbrella are already wet. The "
-            "requirement is therefore a dry main compartment, not a waterproof bag.",
+            "be ordinary mesh; the bottle and umbrella are already wet. A one-hour "
+            "downpour needs rain-proof, not submersible: a 10k taped or welded main "
+            "plus three rolls clears it.",
             sub,
         )
     )
     story.append(Spacer(1, 2 * mm))
     bullets = [
-        "Waterproof organisation ranking: Atrack 25/35 (WPO 4.5), Ortlieb Commuter "
-        "(4.0), Red Equipment (3.5), Ulvö and Simms Z (3.0). The Macaroon drops "
-        "from Org 5.0 to WPO 1.0 — its compartments are fair-weather only.",
-        "Best waterproof organisation: Ortlieb Atrack 35 plus a padded sleeve. "
-        "IP67, flat-open, four internal zip pockets, two bottle pockets, WPO 4.5, "
-        "1.47 kg.",
-        "Best with a built-in laptop sleeve: Red Equipment 30 (WPO 3.5, two "
-        "dedicated bottles, 1.57 kg) or Ulvö 30 (WPO 3.0, 1.04 kg).",
-        "Best with a laptop but no bottles: Ortlieb Commuter 27 (WPO 4.0, 0.80 kg).",
-        "A single liner drops WPO to about 0.5. Pods restore categories but add "
-        "pieces; they do not recreate 12 sewn compartments.",
+        "Best fit for a one-hour downpour: Ulvö 30. Taped 10k, two bottles, 15 in "
+        "laptop, 1,040 g, clean, $170. Compromises: 5-year durability estimate, "
+        "bottle pocket shares space with a zip.",
+        "If you will add bottle cages: Ortlieb Commuter 27. 0.80 kg, IP64, WPO "
+        "4.0, 15.4 in sleeve, zero built-in bottles.",
+        "Margin only: Red Equipment 30. Welded, two dedicated bottles, 4.8/5 "
+        "(206), but 1,570 g and a technical look.",
+        "Overkill for rain: Simms Dry Creek Z 25 and Atrack 35. Buy them for zip "
+        "access or organisation, not for waterproofing.",
+        "Submersible is for capsizing, not commuting.",
     ]
     for b in bullets:
         story.append(Paragraph("• " + b, note))

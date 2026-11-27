@@ -141,6 +141,22 @@ have, and does not care that the Macaroon's shell is only water-repellent.
 Submersible bags (YETI, Simms Z) are unnecessary for riding in rain; they only
 matter if the bag itself goes into water.
 
+## Exposure envelope: one hour in a downpour
+
+A one-hour ride in heavy rain is roughly 10–20 mm of rain plus wind-driven spray.
+A 10,000 mm laminate with taped seams and a properly rolled top handles that. It
+does not need to survive immersion.
+
+The failure points in that hour are:
+
+- fewer than three rolls at the top,
+- putting dry items in a non-waterproof external pocket,
+- overfilling so the rolltop cannot seal.
+
+So the requirement is **rain-proof, not submersible**. That removes waterproofing
+as a differentiator — Ulvö, Red, Atrack and Simms Z all clear a one-hour
+downpour with margin. Choose on weight, organisation, bottles, laptop and looks.
+
 ## Waterproof organisation is the scarce input
 
 A liner does not just add a step; it collapses the main compartment into one
@@ -179,15 +195,15 @@ Something has to give; the question is which.
 
 ## Decision
 
-1. **Best waterproof organisation: Ortlieb Atrack 35 + padded laptop sleeve.**
-   WPO 4.5, IP67, flat-open, four internal zip pockets, two bottle pockets,
-   1.47 kg. The sleeve is the only missing piece.
-2. **Best with a built-in laptop sleeve and two bottles: Red Equipment 30**
-   (WPO 3.5, welded, 1.57 kg) or **Ulvö 30** (WPO 3.0, taped, 1.04 kg).
-3. **Best with a laptop but no bottles: Ortlieb Commuter 27** (WPO 4.0,
-   0.80 kg).
-4. **Keep the Macaroon only if fair-weather organisation matters more than
-   rain:** Org 5.0, WPO 1.0. A liner or pods do not close that gap.
+1. **Ulvö 30** — best fit for a one-hour downpour. Taped 10,000 mm main, two
+   bottle pockets, 15" sleeve, 1,040 g, clean, $170. Compromises: 5-year
+   durability estimate, bottle pocket shares space with a zip.
+2. **Ortlieb Commuter 27** — if you will add bottle cages. 0.80 kg, IP64, best
+   waterproof organisation (4.0), 15.4" sleeve. Zero built-in bottles.
+3. **Red Equipment 30** — margin and welded construction, but 1,570 g and a
+   technical look you have already said you do not want.
+4. **Simms Dry Creek Z 25 / Ortlieb Atrack 35** — overkill for rain. Only worth
+   it for the zip access or the organisation, not for the waterproofing.
 
 Submersible bags (YETI, Simms Z) are unnecessary unless the bag goes into water.
 
