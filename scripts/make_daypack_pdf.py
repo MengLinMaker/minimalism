@@ -163,7 +163,7 @@ def build():
         Paragraph(
             "If the laptop is 15 in or smaller and the use is a commute, the "
             "Ortlieb Commuter remains the only pack designed for that job. The "
-            "Ulvo adds 3 L and a 15 in sleeve for about the same money, at +240 g "
+            "Ulvö adds 3 L and a 15 in sleeve for about the same money, at +240 g "
             "and with a weaker waist belt.",
             note,
         )
