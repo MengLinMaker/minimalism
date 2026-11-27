@@ -4,7 +4,26 @@ Containers and the things that prove or grant access.
 
 | Item | Subcategory | State | Qty | Use case | Spec criteria | Options | Ready | Budget | Cadence | Tags | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Waterproof daypack | Bags | need | 1 | Bike commute in rain, laptop, errands | 27–30 L · rolltop · welded seams · coated fabric (TPU/PU) · **no zipped main compartment** · IPX6 or better · padded 15"+ laptop sleeve · bike light and U-lock loops · ≤1 kg · 5-year+ warranty | Ortlieb Commuter Daypack City 27L · Osprey Transporter WP 30 · YETI Panga 28 | no | 150–350 | — | carry: daily | Waterproof only, not water-resistant |
+| Waterproof daypack | Bags | need | 1 | Bike commute in rain, laptop, errands | 27–30 L · rolltop · welded seams · coated fabric (TPU/PU) · **no zipped main compartment** · IPX6 or better · padded 15"+ laptop sleeve · bike light and U-lock loops · ≤1 kg · 5-year+ warranty | Ortlieb Commuter Daypack City 27L · Osprey Transporter WP 30 · YETI Panga 28 | no | 150–350 | — | carry: daily | Benchmark: Macaroon Large Cordura, 20 L, water-repellent |
+
+## Benchmark: Doughnut Macaroon Large Cordura
+
+The bag already owned. Every candidate is a change from it.
+
+| Axis | Benchmark | An upgrade must |
+|---|---|---|
+| Capacity | 20 L | add volume |
+| Weight | 972 g | be lighter |
+| Waterproof | Water-repellent, not waterproof | pass the rolltop + welded/taped test |
+| Organisation | 5.0/6 (12 compartments, 15" sleeve) | match or beat |
+| Durability | 1000D Cordura, but reports of stitching, thin-feel fabric and coating wear | be welded/TPU with a 5-year+ warranty |
+| Longevity | ~5 years (est.) | add years |
+| Price | ~$95 | — |
+
+**Only one pack improves every axis: the Ortlieb Commuter** (+7 L, −172 g,
+IP64, same organisation, 15.4" sleeve, welded, 5-year warranty, +$85). Everything
+else trades at least one axis away — usually organisation or laptop size.
+
 
 ## Waterproof, not water-resistant
 
@@ -29,6 +48,22 @@ question eliminates most of the market.
 | YETI Panga 28 | 28 L | 1.8 kg | Submersible, 1000D TPU, HydroLok zip | 4.8/5 long-term, Pack Hacker 8/10 | ~$300–350 | Only if immersion |
 | ~~Mission Workshop Rambler~~ | 22–44 L | 1.6 kg | Coated fabric but **water-resistant zips** | Wired 9/10 | ~$300+ | Cut: not strictly waterproof |
 | ~~Chrome Urban Ex 30L~~ | 30 L | 0.9 kg | Welded, genuinely waterproof | 4.2/5 REI, 4.0/5 Chrome (6× 1-star) | $165 | Cut: ratings and coating failure |
+
+### Diff vs benchmark (signed)
+
+Positive is an improvement. Price is inverted: a higher price is a regression.
+Life is a rounded estimate from construction, warranty and longest reported use.
+
+| Pack | Δ Vol | Δ Weight | Δ Waterproof | Δ Org | Δ Laptop | Δ Life | Δ Price | Net |
+|---|---|---|---|---|---|---|---|---|
+| Ortlieb Commuter | +7 L | −172 g | IP64 | 0.0 | +0.4" | +5 y | +$85 | +6 / −1 |
+| Osprey Transporter WP 30 | +10 L | −117 g | IPX6 | −1.5 | −2.0" | +5 y | +$105 | +5 / −3 |
+| Fjällräven Ulvö 30 | +10 L | +68 g | Taped | −0.5 | 0.0" | +1 y | +$75 | +3 / −3 |
+| Sea to Summit Big River 30 | +10 L | −302 g | Waterproof | −4.0 | −15" | 0 y | +$45 | +3 / −3 |
+| Simms Dry Creek 30 | +10 L | −92 g | Waterproof | −2.0 | −15" | +3 y | +$135 | +5 / −3 |
+| Patagonia Guidewater 29 | +9 L | −12 g | IPX7 | −2.5 | 0.0" | +5 y | +$204 | +5 / −2 |
+| YETI Panga 28 | +8 L | +828 g | Submersible | −2.0 | 0.0" | +10 y | +$230 | +4 / −3 |
+| Ortlieb Atrack 25 | +5 L | +458 g | IP67 | 0.0 | −15" | +7 y | +$90 | +4 / −3 |
 
 ### Evidence and owner anecdotes
 
