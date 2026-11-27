@@ -24,43 +24,25 @@ RULE = colors.HexColor("#d1d5db")
 HEAD = colors.HexColor("#1f2937")
 ALT = colors.HexColor("#f3f4f6")
 BASE = colors.HexColor("#fef3c7")
+GREEN = colors.HexColor("#047857")
+RED = colors.HexColor("#b91c1c")
 
-title = ParagraphStyle(
-    "title", fontName="Helvetica-Bold", fontSize=15, leading=18, textColor=INK
-)
-sub = ParagraphStyle(
-    "sub", fontName="Helvetica", fontSize=8, leading=10.5, textColor=MUTED
-)
-h = ParagraphStyle(
-    "h", fontName="Helvetica-Bold", fontSize=7, leading=8.4, textColor=colors.white
-)
-cell = ParagraphStyle("cell", fontName="Helvetica", fontSize=6.9, leading=8.2, textColor=INK)
-cell_b = ParagraphStyle(
-    "cellb", fontName="Helvetica-Bold", fontSize=6.9, leading=8.2, textColor=INK
-)
-note = ParagraphStyle("note", fontName="Helvetica", fontSize=7.4, leading=9.4, textColor=INK)
-note_b = ParagraphStyle(
-    "noteb", fontName="Helvetica-Bold", fontSize=7.6, leading=9.6, textColor=INK
-)
-plus = ParagraphStyle(
-    "plus", fontName="Helvetica", fontSize=6.6, leading=7.8,
-    textColor=colors.HexColor("#047857"),
-)
-minus = ParagraphStyle(
-    "minus", fontName="Helvetica", fontSize=6.6, leading=7.8,
-    textColor=colors.HexColor("#b91c1c"),
-)
-same = ParagraphStyle(
-    "same", fontName="Helvetica", fontSize=6.6, leading=7.8, textColor=MUTED
-)
+title = ParagraphStyle("title", fontName="Helvetica-Bold", fontSize=15, leading=18, textColor=INK)
+sub = ParagraphStyle("sub", fontName="Helvetica", fontSize=8, leading=10.5, textColor=MUTED)
+h = ParagraphStyle("h", fontName="Helvetica-Bold", fontSize=6.9, leading=8.2, textColor=colors.white)
+cell = ParagraphStyle("cell", fontName="Helvetica", fontSize=6.7, leading=7.9, textColor=INK)
+cell_b = ParagraphStyle("cellb", fontName="Helvetica-Bold", fontSize=6.7, leading=7.9, textColor=INK)
+note = ParagraphStyle("note", fontName="Helvetica", fontSize=7.2, leading=9.2, textColor=INK)
+note_b = ParagraphStyle("noteb", fontName="Helvetica-Bold", fontSize=7.6, leading=9.6, textColor=INK)
+plus = ParagraphStyle("plus", fontName="Helvetica", fontSize=6.7, leading=7.9, textColor=GREEN)
+minus = ParagraphStyle("minus", fontName="Helvetica", fontSize=6.7, leading=7.9, textColor=RED)
+same = ParagraphStyle("same", fontName="Helvetica", fontSize=6.7, leading=7.9, textColor=MUTED)
 
 
 def table(headers, rows, widths, highlight_first=False):
-    data = [[Paragraph(x, h) for x in headers]]
+    data = [[Paragraph(str(x), h) for x in headers]]
     for r in rows:
-        data.append(
-            [Paragraph(str(r[0]), cell_b)] + [Paragraph(str(x), cell) for x in r[1:]]
-        )
+        data.append([Paragraph(str(r[0]), cell_b)] + [Paragraph(str(x), cell) for x in r[1:]])
     t = Table(data, colWidths=[w * mm for w in widths], repeatRows=1)
     style = [
         ("BACKGROUND", (0, 0), (-1, 0), HEAD),
@@ -68,8 +50,8 @@ def table(headers, rows, widths, highlight_first=False):
         ("GRID", (0, 0), (-1, -1), 0.4, RULE),
         ("LEFTPADDING", (0, 0), (-1, -1), 2.2),
         ("RIGHTPADDING", (0, 0), (-1, -1), 2.2),
-        ("TOPPADDING", (0, 0), (-1, -1), 2.2),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 2.2),
+        ("TOPPADDING", (0, 0), (-1, -1), 2.0),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 2.0),
         ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, ALT]),
     ]
     if highlight_first:
@@ -94,102 +76,46 @@ def build():
     story.append(Paragraph("Waterproof ~30 L daypack comparison", title))
     story.append(
         Paragraph(
-            "Benchmark: the bag already owned, Doughnut Macaroon Large Cordura. "
-            "Every candidate is measured as a change from it. Strict filter: "
-            "rolltop over welded or taped coated fabric, no zipped main "
-            "compartment. Ratings and prices as of November 2026.",
+            "Benchmark: Doughnut Macaroon Large Cordura, already owned. Hard "
+            "requirements: rolltop over welded or taped coated fabric, 15 in "
+            "laptop, two side pockets for a bottle plus an umbrella or stuffed "
+            "Torrentshell. Bottle count is a hard filter, not a preference.",
             sub,
         )
     )
     story.append(Spacer(1, 3.5 * mm))
 
-    headers = [
-        "Pack", "Vol", "Weight", "Waterproof", "Laptop", "Org /6",
-        "Rating", "Price", "Differs from benchmark", "Durability / caveat",
-    ]
-
+    headers = ["Pack", "Vol", "Weight", "Waterproof", "Laptop", "Bottles", "Org /6",
+               "Rating", "Price", "Differs from benchmark"]
     rows = [
-        [
-            "Macaroon Large Cordura (benchmark)",
-            "20 L", "972 g", "Water-repellent only", '15"', "5.0",
-            "-", "~$95", "Benchmark",
-            "1000D Cordura; reported stitching and thin-feel issues; coating wears",
-        ],
-        [
-            "Ortlieb Commuter Daypack City",
-            "27 L", "800 g", "IP64, welded, rolltop", '15.4"', "5.0",
-            "4.97/5 (36)", "~$180",
-            "+7 L; -172 g; fully waterproof; +$85",
-            "Welded PU nylon; 5-year warranty; 10-year owner lifespans",
-        ],
-        [
-            "Osprey Transporter WP 30",
-            "30 L", "855 g", "IPX6, TPU, rolltop", '13"', "3.5",
-            "4.5/5 expert", "~$200",
-            "+10 L; -117 g; IPX6; -1.5 org; -2\" laptop",
-            "400D TPU one-piece body; lifetime warranty; little long-term data",
-        ],
-        [
-            "Fjällräven Ulvö Rolltop 30",
-            "30 L", "1,040 g", "Bergshell, taped, rolltop", '15"', "4.5",
-            "4.0/5 expert", "~$170",
-            "+10 L; +68 g; taped waterproof; -0.5 org",
-            "Bergshell 400D; reported buckle snap and seam loosening",
-        ],
-        [
-            "Sea to Summit Big River 30",
-            "30 L", "670 g", "10,000 mm, taped, rolltop", "None", "1.0",
-            "4.8/5 (84)", "~$140",
-            "+10 L; -302 g; waterproof; -4.0 org; no sleeve",
-            "420D ripstop; taped seams are the weak point",
-        ],
-        [
-            "Simms Dry Creek Rolltop 30",
-            "30 L", "880 g", "300D PU/TPU, rolltop", "None", "3.0",
-            "4.88/5 (17)", "~$230",
-            "+10 L; -92 g; waterproof; -2.0 org; no sleeve",
-            "300D ripstop; best long-term reports; pads abrade shirts",
-        ],
-        [
-            "Patagonia Guidewater 29",
-            "29 L", "960 g", "IPX7, waterproof zip", '15" snug', "2.5",
-            "8.1/10; 3.5/5", "~$299",
-            "+9 L; -12 g; submersible; -2.5 org",
-            "14.4 oz nylon; month on a raft with cosmetic wear only",
-        ],
-        [
-            "YETI Panga 28",
-            "28 L", "1,800 g", "Submersible, HydroLok zip", '15"', "3.0",
-            "4.8/5 long-term", "~$325",
-            "+8 L; +828 g; submersible; -2.0 org",
-            "1000D TPU; near-indestructible; zip needs lubrication",
-        ],
-        [
-            "Ortlieb Atrack 25",
-            "25 L", "1,430 g", "IP67, rear waterproof zip", "None", "5.0",
-            "80/100 (OGL)", "~$185",
-            "+5 L; +458 g; IP67; org equal; no sleeve",
-            "Welded PU nylon; repairable; 5-year warranty",
-        ],
+        ["Macaroon Large Cordura (benchmark)", "20 L", "972 g", "Water-repellent only", '15"', "2", "5.0", "-", "~$95", "Benchmark"],
+        ["Ortlieb Commuter Daypack City", "27 L", "800 g", "IP64, welded, rolltop", '15.4"', "0", "5.0", "4.97/5 (36)", "~$180", "+7 L; -172 g; IP64; 0 bottles; +$85"],
+        ["Osprey Transporter WP 30", "30 L", "855 g", "IPX6, TPU, rolltop", '13"', "0", "3.5", "4.5/5 expert", "~$200", "+10 L; -117 g; 0 bottles; -2 in laptop; +$105"],
+        ["Fjällräven Ulvö Rolltop 30", "30 L", "1,040 g", "Bergshell, taped, rolltop", '15"', "2", "4.5", "4.0/5 expert", "~$170", "+10 L; +68 g; 2 bottles; -0.5 org; +$75"],
+        ["Sea to Summit Big River 30", "30 L", "670 g", "10,000 mm, taped, rolltop", "None", "0", "1.0", "4.8/5 (84)", "~$140", "+10 L; -302 g; 0 bottles; -4 org; +$45"],
+        ["Simms Dry Creek Rolltop 30", "30 L", "880 g", "300D PU/TPU, rolltop", "None", "2", "3.0", "4.88/5 (17)", "~$230", "+10 L; -92 g; 2 bottles; -2 org; +$135"],
+        ["Patagonia Guidewater 29", "29 L", "960 g", "IPX7, waterproof zip", '15" snug', "0", "2.5", "8.1/10; 3.5/5", "~$299", "+9 L; -12 g; 0 bottles; -2.5 org; +$204"],
+        ["YETI Panga 28", "28 L", "1,800 g", "Submersible, HydroLok zip", '15"', "0", "3.0", "4.8/5 long-term", "~$325", "+8 L; +828 g; 0 bottles; -2 org; +$230"],
+        ["Ortlieb Atrack 25", "25 L", "1,430 g", "IP67, rear waterproof zip", "None", "2", "5.0", "80/100 (OGL)", "~$185", "+5 L; +458 g; 2 bottles; org equal; +$90"],
     ]
-
-    story.append(table(headers, rows, [38, 10, 12, 33, 12, 11, 22, 12, 47, 48], True))
-    story.append(Spacer(1, 2.2 * mm))
+    story.append(table(headers, rows, [46, 11, 13, 38, 12, 12, 11, 22, 12, 56], True))
+    story.append(Spacer(1, 2 * mm))
     story.append(
         Paragraph(
-            "Organisation score /6: compartments 0-3 (0 single cavity, 1 one or two "
-            "pockets, 2 several pockets, 3 flat-open or multiple independent "
-            "compartments) + laptop sleeve 0-1 + quick access 0-1 + modular 0-1.",
+            "Bottle count is measured as external side pockets that hold a 750 ml "
+            "bottle without consuming main-compartment space. The benchmark has "
+            "two. Two of the leading candidates have none, which disqualifies them "
+            "under the stated requirement, not on quality.",
             sub,
         )
     )
-    story.append(Spacer(1, 1.5 * mm))
+    story.append(Spacer(1, 2 * mm))
     story.append(
         Paragraph(
-            "Read the Differs column as a shopping brief: a candidate is only an "
-            "upgrade where every cell is positive or neutral. No pack does that "
-            "except the Ortlieb Commuter, which gains capacity, weight, "
-            "waterproofing, durability and laptop size for +$85.",
+            "Only the Ulvö passes every hard requirement: 30 L, 15 in laptop, two "
+            "bottle pockets, taped waterproof fabric. Its weakness is durability "
+            "confidence, not features. The Atrack 25 matches the bottle and "
+            "waterproof requirements but has no laptop sleeve and is 458 g heavier.",
             note,
         )
     )
@@ -200,34 +126,31 @@ def build():
     story.append(
         Paragraph(
             "Green = improvement, red = regression, grey = unchanged. Price is "
-            "inverted: a red +$ figure means more expensive. No laptop sleeve is "
-            "shown as -15 in. Durability is a judgement from the evidence table, "
-            "not a measurement. Net counts axes, unweighted.",
+            "inverted. No laptop sleeve is shown as -15 in. Net counts axes, "
+            "unweighted. Life is years to first leak, not to destruction.",
             sub,
         )
     )
     story.append(Spacer(1, 2 * mm))
 
     diff_rows = [
-        ["Macaroon Large Cordura (benchmark)", "-", "-", "-", "-", "-", "-", "=", "=", "-"],
-        ["Ortlieb Commuter Daypack City", "+7 L", "-172 g", "0.0", '+0.4"', "+$85", "+5 y", "+", "+", "+6 / -1"],
-        ["Osprey Transporter WP 30", "+10 L", "-117 g", "-1.5", '-2.0"', "+$105", "+5 y", "+", "+", "+5 / -3"],
-        ["Fjällräven Ulvö Rolltop 30", "+10 L", "+68 g", "-0.5", "0.0\"", "+$75", "+1 y", "+", "=", "+3 / -3"],
-        ["Sea to Summit Big River 30", "+10 L", "-302 g", "-4.0", '-15"', "+$45", "0 y", "+", "=", "+3 / -3"],
-        ["Simms Dry Creek Rolltop 30", "+10 L", "-92 g", "-2.0", '-15"', "+$135", "+3 y", "+", "+", "+5 / -3"],
-        ["Patagonia Guidewater 29", "+9 L", "-12 g", "-2.5", "0.0\"", "+$204", "+5 y", "+", "+", "+5 / -2"],
-        ["YETI Panga 28", "+8 L", "+828 g", "-2.0", "0.0\"", "+$230", "+10 y", "+", "+", "+4 / -3"],
-        ["Ortlieb Atrack 25", "+5 L", "+458 g", "0.0", '-15"', "+$90", "+7 y", "+", "+", "+4 / -3"],
+        ["Macaroon Large Cordura (benchmark)", "-", "-", "-", "-", "-", "-", "-", "=", "=", "-"],
+        ["Ortlieb Commuter Daypack City", "+7 L", "-172 g", "0.0", '+0.4"', "-2", "+3 y", "+$85", "+", "+", "+6 / -2"],
+        ["Osprey Transporter WP 30", "+10 L", "-117 g", "-1.5", '-2.0"', "-2", "+2 y", "+$105", "+", "+", "+5 / -4"],
+        ["Fjällräven Ulvö Rolltop 30", "+10 L", "+68 g", "-0.5", "0.0\"", "0", "0 y", "+$75", "+", "=", "+2 / -3"],
+        ["Sea to Summit Big River 30", "+10 L", "-302 g", "-4.0", '-15"', "-2", "-1 y", "+$45", "+", "-", "+3 / -6"],
+        ["Simms Dry Creek Rolltop 30", "+10 L", "-92 g", "-2.0", '-15"', "0", "+1 y", "+$135", "+", "+", "+5 / -3"],
+        ["Patagonia Guidewater 29", "+9 L", "-12 g", "-2.5", "0.0\"", "-2", "+3 y", "+$204", "+", "+", "+5 / -3"],
+        ["YETI Panga 28", "+8 L", "+828 g", "-2.0", "0.0\"", "-2", "+5 y", "+$230", "+", "+", "+4 / -4"],
+        ["Ortlieb Atrack 25", "+5 L", "+458 g", "0.0", '-15"', "0", "+5 y", "+$90", "+", "+", "+4 / -3"],
     ]
 
-    # (column index, better-when) : volume, weight, org, laptop are better high
-    # except weight; price is better low; categorical columns are +/=/-
-    def diff_style(col, text):
-        if text in ("-", "=", "0.0", "0.0\""):
+    def style_for(col, text):
+        if text in ("-", "=", "0", "0 y", "0.0", "0.0\""):
             return same
-        if col == 2:  # weight: negative is better
+        if col == 2:
             return plus if text.startswith("-") else minus
-        if col == 5:  # price: negative is better
+        if col == 7:
             return plus if text.startswith("-") else minus
         if text.startswith("+"):
             return plus
@@ -235,36 +158,31 @@ def build():
             return minus
         return same
 
-    ddata = [[Paragraph(x, h) for x in ["Pack", "Δ Vol", "Δ Weight", "Δ Org",
-                                        "Δ Laptop", "Δ Price", "Δ Life",
-                                        "Waterproof", "Durability", "Net"]]]
+    ddata = [[Paragraph(x, h) for x in ["Pack", "Δ Vol", "Δ Weight", "Δ Org", "Δ Laptop",
+                                        "Δ Bottles", "Δ Life", "Δ Price", "WP", "Dur", "Net"]]]
     for row in diff_rows:
         out = [Paragraph(row[0], cell_b)]
         for c, val in enumerate(row[1:], start=1):
-            out.append(Paragraph(str(val), diff_style(c, str(val))))
+            out.append(Paragraph(str(val), style_for(c, str(val))))
         ddata.append(out)
 
     dt = Table(
         ddata,
-        colWidths=[56 * mm, 18 * mm, 21 * mm, 15 * mm, 19 * mm, 19 * mm,
-                   17 * mm, 22 * mm, 22 * mm, 22 * mm],
+        colWidths=[56 * mm, 17 * mm, 19 * mm, 14 * mm, 18 * mm, 17 * mm,
+                   15 * mm, 17 * mm, 11 * mm, 11 * mm, 21 * mm],
         repeatRows=1,
     )
-    dt.setStyle(
-        TableStyle(
-            [
-                ("BACKGROUND", (0, 0), (-1, 0), HEAD),
-                ("VALIGN", (0, 0), (-1, -1), "TOP"),
-                ("GRID", (0, 0), (-1, -1), 0.4, RULE),
-                ("LEFTPADDING", (0, 0), (-1, -1), 2.4),
-                ("RIGHTPADDING", (0, 0), (-1, -1), 2.4),
-                ("TOPPADDING", (0, 0), (-1, -1), 2.4),
-                ("BOTTOMPADDING", (0, 0), (-1, -1), 2.4),
-                ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, ALT]),
-                ("BACKGROUND", (0, 1), (-1, 1), BASE),
-            ]
-        )
-    )
+    dt.setStyle(TableStyle([
+        ("BACKGROUND", (0, 0), (-1, 0), HEAD),
+        ("VALIGN", (0, 0), (-1, -1), "TOP"),
+        ("GRID", (0, 0), (-1, -1), 0.4, RULE),
+        ("LEFTPADDING", (0, 0), (-1, -1), 2.2),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 2.2),
+        ("TOPPADDING", (0, 0), (-1, -1), 2.2),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 2.2),
+        ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, ALT]),
+        ("BACKGROUND", (0, 1), (-1, 1), BASE),
+    ]))
     story.append(dt)
     story.append(Spacer(1, 3 * mm))
 
@@ -281,65 +199,67 @@ def build():
         ["YETI Panga 28", "1.0", "1.0", "0.0", "1.0", "3.0"],
         ["Ortlieb Atrack 25", "3.0", "0.0", "1.0", "1.0", "5.0"],
     ]
-    story.append(
-        table(
-            ["Pack", "Compartments (0-3)", "Laptop sleeve (0-1)",
-             "Quick access (0-1)", "Modular (0-1)", "Score /6"],
-            org_rows,
-            [62, 38, 38, 38, 32, 26],
-            True,
-        )
-    )
+    story.append(table(
+        ["Pack", "Compartments (0-3)", "Laptop sleeve (0-1)", "Quick access (0-1)",
+         "Modular (0-1)", "Score /6"],
+        org_rows, [62, 38, 38, 38, 32, 26], True,
+    ))
     story.append(Spacer(1, 3 * mm))
 
-    story.append(Paragraph("Durability evidence", note_b))
-    story.append(Spacer(1, 1.2 * mm))
-    dur_rows = [
-        ["Macaroon Large Cordura (benchmark)", "1000D Cordura, leather trim", "Stitching, thin-feel, coating wear", "5 y", "No long-term data cited"],
-        ["Ortlieb Commuter Daypack City", "Welded PU nylon", "Flimsy chest and hip straps", "10 y", "10 years"],
-        ["Osprey Transporter WP 30", "400D TPU, one-piece body", "None reported; newer model", "10 y", "<2 years"],
-        ["Fjällräven Ulvö Rolltop 30", "Bergshell 400D, taped seams", "Buckle snap, seam loosening", "6 y", "3 years"],
-        ["Sea to Summit Big River 30", "420D ripstop, taped seams", "Seam tape failure", "5 y", "Multi-year trips"],
-        ["Simms Dry Creek Rolltop 30", "300D PU/TPU ripstop", "Back pads abrade shirts", "8 y", "4 years"],
-        ["Patagonia Guidewater 29", "14.4 oz nylon, TPU", "Stiff zip", "10 y", "1 month raft"],
-        ["YETI Panga 28", "1000D TPU", "Zip gasket needs lubrication", "15 y", "3.5 years"],
-        ["Ortlieb Atrack 25", "PU nylon, welded", "Rear zip access, not wear", "12 y", "Submersion tested"],
-    ]
-    story.append(
-        table(
-            ["Pack", "Material", "Known failure mode", "Est. life", "Longest reported use"],
-            dur_rows,
-            [54, 44, 58, 15, 40],
-            True,
-        )
-    )
-    story.append(Spacer(1, 1.5 * mm))
+    story.append(Paragraph("Durability check: two different properties", note_b))
     story.append(
         Paragraph(
-            "Est. life is a rounded judgement from construction (welded > taped > "
-            "coated), warranty length and the longest reported owner use. It is an "
-            "estimate, not a lab result. The benchmark is set at 5 years because "
-            "Cordura is abrasion-resistant but the reports concern stitching, "
-            "thin-feel fabric and coating wear.",
+            "Abrasion resistance is the face fabric (denier). Waterproof integrity "
+            "is the laminate and the seams. A scuff that cuts a coating leaks even "
+            "if the fabric survives; a scuff on uncoated Cordura is cosmetic. PU "
+            "laminates hydrolyse and peel, especially stored damp or hot, and DWR "
+            "needs re-treatment every 2-5 years. Estimates are years to first leak.",
             sub,
         )
     )
-    story.append(Spacer(1, 3 * mm))
+    story.append(Spacer(1, 1.5 * mm))
+    dur_rows = [
+        ["Macaroon Large Cordura (benchmark)", "1000D Cordura", "5", "0", "5 y", "High abrasion, low water", "DWR wets out; stitch/leather wear"],
+        ["Ortlieb Commuter Daypack City", "PU-coated nylon", "3.5", "5", "8 y", "Medium-high", "PU delamination; welded seam"],
+        ["Osprey Transporter WP 30", "400D TPU", "3.5", "4.5", "7 y", "Low (new)", "Laminate; front zip"],
+        ["Fjällräven Ulvö Rolltop 30", "400D Bergshell", "4", "4", "5 y", "Medium", "Taped seam lift; buckle/strap"],
+        ["Sea to Summit Big River 30", "420D ripstop", "3.5", "3.5", "4 y", "Medium", "Seam tape lift"],
+        ["Simms Dry Creek Rolltop 30", "300D PU/TPU", "3", "4.5", "6 y", "Medium", "Seam delamination (duffel reports)"],
+        ["Patagonia Guidewater 29", "14.4 oz nylon", "4.5", "5", "8 y", "Medium", "Waterproof zip wear"],
+        ["YETI Panga 28", "1000D TPU", "5", "5", "10 y", "Medium-high", "Inner liner peel; zip gasket"],
+        ["Ortlieb Atrack 25", "PU nylon, welded", "4", "5", "10 y", "Medium-high", "PU delamination; rear zip"],
+    ]
+    story.append(table(
+        ["Pack", "Face fabric", "Abrasion /5", "Waterproof /5", "Est. life",
+         "Confidence", "First failure mode"],
+        dur_rows, [50, 30, 16, 18, 14, 24, 56], True,
+    ))
+    story.append(Spacer(1, 1.5 * mm))
+    story.append(
+        Paragraph(
+            "Counter-evidence found: YETI Panga inner lining peeling within 48 h in "
+            "80 F heat (Reddit, 2025); Simms Dry Creek duffel seams delaminated "
+            "after 10-12 days and the warranty claim was refused (Simms review, "
+            "2024); Ortlieb PS10 dry bags delaminated at 6 years (Trailspace); "
+            "Tom Bihn's 2026 note that all PU coatings eventually peel.",
+            sub,
+        )
+    )
 
     story.append(PageBreak())
 
     story.append(Paragraph("Decision", note_b))
     story.append(Spacer(1, 2 * mm))
     bullets = [
-        "Full-axis upgrade: Ortlieb Commuter Daypack City. +7 L, -172 g, IP64, "
-        "organisation unchanged at 5.0, 15.4 in laptop, est. 10 y, +$85.",
-        "If 30 L is non-negotiable: Ulvö Rolltop 30 (+3 / -3) keeps the 15 in "
-        "sleeve; Osprey WP 30 (+5 / -3) is lighter and IPX6 but drops to a 13 in "
-        "laptop.",
-        "If submersible: YETI Panga 28 (+4 / -3) buys ten extra years at +828 g; "
-        "Guidewater 29 (+5 / -2) is the lighter submersible.",
-        "If budget: Big River 30 (+3 / -3) at -302 g and +$45, but organisation "
-        "falls from 5.0 to 1.0 and there is no laptop sleeve.",
+        "Passes every hard requirement: Fjällräven Ulvö Rolltop 30. 30 L, 15 in "
+        "laptop, two bottle pockets, taped waterproof, 4.5 org. But est. 5 y is "
+        "not a durability upgrade over the Macaroon; the gain is waterproofing.",
+        "Durability first, laptop in a sleeve: Ortlieb Atrack 35 (not 25). Two "
+        "mesh pockets, IP67, welded, est. 10 y, but +0.5 kg and rear access.",
+        "Two bottles, no laptop: Simms Dry Creek 30. Est. 6 y, best backpack "
+        "reports, but the duffel seam failure is a warning.",
+        "Disqualified by bottle count: Ortlieb Commuter, Osprey WP 30, Big River, "
+        "Guidewater, YETI Panga. All have zero external bottle pockets.",
     ]
     for b in bullets:
         story.append(Paragraph("• " + b, note))
@@ -349,22 +269,20 @@ def build():
     story.append(Paragraph("Check before buying", note_b))
     story.append(Spacer(1, 1.5 * mm))
     checks = [
-        "Measure the laptop inside its case against the sleeve. Vendor inches are "
+        "Fit the actual bottle and a stuffed Torrentshell in the side pockets. On "
+        "the Ulvö the zip pocket shares the bottle pocket and jams when full.",
+        "Measure the laptop in its case against the sleeve. Vendor inches are "
         "optimistic; the Osprey's 13 in limit is a hard stop.",
-        "Confirm the rolltop makes three full rolls over a packed load, not just "
-        "an empty bag.",
-        "Check the warranty covers seams and zippers, not only manufacturing "
-        "defects.",
-        "Ask whether the quick-access pocket is waterproof. On the Ortlieb, "
-        "Fjällräven and Simms it is not.",
-        "Confirm the return window, and that a used return is accepted if the fit "
-        "is wrong.",
-        "For commuting, confirm a bike-light loop and a U-lock attachment point.",
+        "Confirm three full rolls over a packed load, not an empty bag.",
+        "Ask what the warranty covers: seams and laminates, or only defects. "
+        "Simms refused a delaminated seam claim.",
+        "Check the return window and whether a used return is accepted.",
+        "Plan care: store dry, avoid heat, re-proof DWR every 2-5 years.",
     ]
     for c in checks:
         story.append(Paragraph("- " + c, note))
         story.append(Spacer(1, 1.0 * mm))
-    story.append(Spacer(1, 5 * mm))
+    story.append(Spacer(1, 4 * mm))
 
     story.append(Paragraph("Cut from the shortlist", note_b))
     story.append(Spacer(1, 1.2 * mm))
@@ -373,13 +291,8 @@ def build():
         ["Mission Workshop Rambler", "Wired 9/10", "Water-resistant zips", "Fails the strict waterproof test"],
         ["SealLine Big Fork 30", "4.0/5 REI (n=3)", "Waterproof, welded", "Sweaty; rolltop presses into the neck"],
     ]
-    story.append(
-        table(
-            ["Pack", "Rating", "Waterproof status", "Reason cut"],
-            cut_rows,
-            [55, 60, 48, 110],
-        )
-    )
+    story.append(table(["Pack", "Rating", "Waterproof status", "Reason cut"],
+                       cut_rows, [55, 60, 48, 110]))
     story.append(Spacer(1, 6 * mm))
 
     story.append(Paragraph("Sources", note_b))
@@ -390,8 +303,9 @@ def build():
             "and Advnture (Osprey Transporter, Fjällräven Ulvö); OutdoorGearLab "
             "(Ortlieb Atrack 25); Pack Hacker and Halfway Anywhere (Patagonia "
             "Guidewater, YETI Panga); The Wading List (Simms Dry Creek, YETI); "
-            "Sea to Summit, REI, Chrome, Simms and Doughnut product pages. Ratings "
-            "and prices retrieved November 2026.",
+            "Reddit r/YetiCoolers (Panga liner peel); Simms and Trailspace "
+            "(delamination reports); Tom Bihn (PU hydrolysis); Sea to Summit, REI, "
+            "Chrome and Doughnut product pages. Retrieved November 2026.",
             sub,
         )
     )
@@ -401,9 +315,7 @@ def build():
         canvas.setFont("Helvetica", 6.5)
         canvas.setFillColor(MUTED)
         canvas.drawString(10 * mm, 5.5 * mm, "minimalism inventory - carry & identity")
-        canvas.drawRightString(
-            landscape(A4)[0] - 10 * mm, 5.5 * mm, "page %d" % doc_.page
-        )
+        canvas.drawRightString(landscape(A4)[0] - 10 * mm, 5.5 * mm, "page %d" % doc_.page)
         canvas.restoreState()
 
     doc.build(story, onFirstPage=footer, onLaterPages=footer)
