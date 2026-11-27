@@ -60,8 +60,7 @@ Research is an activity, not an ownership relationship. Every `replace` and
 Keeping research out of the state set prevents a decided purchase and a passing
 whim from landing in the same bucket.
 
-`replace` and `need` rows always carry `fills` and `ready`. `keep` rows carry
-neither.
+`replace` and `need` rows always carry `ready`. `keep` rows do not.
 
 ## Deletion
 
@@ -86,7 +85,7 @@ and the cadence tells me when to act.
 
 ```
 item | category | subcategory | state | qty | use case | spec criteria |
-options | budget | restock cadence | tags | notes
+options | ready | budget | restock cadence | tags | notes
 ```
 
 | Field | Applies to | Notes |
@@ -96,6 +95,7 @@ options | budget | restock cadence | tags | notes
 | `use case` | `replace`, `need` | Blank use case means the row should not exist |
 | `spec criteria` | `replace`, `need` | What "good" means for this slot |
 | `options` | `replace`, `need` | Shortlist while `ready: no`; chosen item once `ready: yes` |
+| `ready` | `replace`, `need` | `no` while comparing, `yes` once the choice is made |
 | `budget` | `replace`, `need` | Price band, not a precise figure |
 | `restock cadence` | `keep` (consumables) | Duration between purchases |
 | `tags` | all | Roles and contexts: `carry: daily`, `carry: travel`, `carry: work`, `carry: gym`, `season: winter` |
