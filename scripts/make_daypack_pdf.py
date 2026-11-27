@@ -123,6 +123,27 @@ def build():
             note,
         )
     )
+    story.append(Spacer(1, 3 * mm))
+
+    story.append(Paragraph("EDC lean: 20-25 L, under 1.1 kg", note_b))
+    story.append(Spacer(1, 1.2 * mm))
+    edc_rows = [
+        ["Ulvö Rolltop 23", "23 L; 650 g; Bergshell taped; 15 in sleeve; bike light loop; $140", "No bottle pockets"],
+        ["Ortlieb Commuter 21", "21 L; 707 g; IP64; 15.4 in sleeve + organiser; $170", "No bottle pockets"],
+        ["Simms Dry Creek Z 25", "25 L; 1.0 kg; submersible; 2 bottles; laptop sleeve; $330", "Fishing look; zip care"],
+        ["Ortlieb Atrack 25", "25 L; 1.43 kg; IP67; 2 bottles; WPO 4.5", "Heavy for EDC; no sleeve"],
+    ]
+    story.append(table(["Pack", "Case for it", "Catch"],
+                       edc_rows, [42, 150, 60]))
+    story.append(Spacer(1, 1.2 * mm))
+    story.append(
+        Paragraph(
+            "The 23 L Ulvö is the weight winner at 650 g and still takes a 15 in "
+            "laptop. The 21 L Commuter is the device-organisation winner at 707 g. "
+            "Both give up the two bottle pockets; the Simms Z keeps them at 1 kg.",
+            sub,
+        )
+    )
 
     story.append(PageBreak())
 
@@ -287,27 +308,6 @@ def build():
     ]
     story.append(table(["Pack", "Case for it", "Catch"],
                        fit_rows, [42, 150, 60]))
-    story.append(Spacer(1, 3 * mm))
-
-    story.append(Paragraph("EDC lean: 20-25 L, under 1.1 kg", note_b))
-    story.append(Spacer(1, 1.2 * mm))
-    edc_rows = [
-        ["Ulvö Rolltop 23", "23 L; 650 g; Bergshell taped; 15 in sleeve; bike light loop; $140", "No bottle pockets"],
-        ["Ortlieb Commuter 21", "21 L; 707 g; IP64; 15.4 in sleeve + organiser; $170", "No bottle pockets"],
-        ["Simms Dry Creek Z 25", "25 L; 1.0 kg; submersible; 2 bottles; laptop sleeve; $330", "Fishing look; zip care"],
-        ["Ortlieb Atrack 25", "25 L; 1.43 kg; IP67; 2 bottles; WPO 4.5", "Heavy for EDC; no sleeve"],
-    ]
-    story.append(table(["Pack", "Case for it", "Catch"],
-                       edc_rows, [42, 150, 60]))
-    story.append(Spacer(1, 1.2 * mm))
-    story.append(
-        Paragraph(
-            "The 23 L Ulvö is the weight winner at 650 g and still takes a 15 in "
-            "laptop. The 21 L Commuter is the device-organisation winner at 707 g. "
-            "Both give up the two bottle pockets; the Simms Z keeps them at 1 kg.",
-            sub,
-        )
-    )
     story.append(Spacer(1, 4 * mm))
 
     story.append(Paragraph("Scope and decision", note_b))
