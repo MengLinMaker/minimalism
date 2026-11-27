@@ -161,6 +161,39 @@ have, and does not care that the Macaroon's shell is only water-repellent.
 Submersible bags (YETI, Simms Z) are unnecessary for riding in rain; they only
 matter if the bag itself goes into water.
 
+## 1-hour rain test (home protocol)
+
+The rain-hours numbers are modelled, not measured. To turn one into evidence for
+the bag you actually buy, run this within the return window.
+
+**Calibration.** 10 mm/h over a bag's exposed area (~0.3 m²) is about **3 L per
+hour**. A shower delivers far more, so don't use a shower — use a drip.
+
+1. Load: laptop or a same-size book in the sleeve, a dry towel (~200 g) in the
+   main compartment, one sheet of A4 paper in each pocket.
+2. Weigh the towel and paper to the gram.
+3. Close: three full rolls, clip, all zips closed.
+4. Hang the bag (don't wear it — body heat confounds the result).
+5. Drip 3 L of water evenly over one hour. A 2 L bottle with pinholes above the
+   bag, refilled, works.
+6. Check: reweigh the towel and paper; inspect the laptop sleeve and internal
+   zip pocket.
+
+| Check | Pass |
+|---|---|
+| Main-compartment paper | dry, no cockling |
+| Towel weight gain | under 5 g |
+| Laptop sleeve | dry |
+| Internal zip pocket | dry |
+| External bottle/front pocket | may be wet — expected |
+
+Then repeat at **2 hours / 6 L** to find the margin. If it fails at 1 hour,
+return it. If it survives 2 hours, the modelled 4–6 h figure is credible for
+that construction.
+
+The weak points to watch: the rolltop corners, the seam tape or weld at the
+base, and any zip that crosses the main compartment.
+
 ## Usage zones (what actually gets used)
 
 Not 12 compartments. Five zones, three zips:
