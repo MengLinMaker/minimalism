@@ -37,17 +37,17 @@ water-resistant design regardless of the coating.
 
 ## Shortlist
 
-| Pack | Vol | Weight | Rain h: new → 5 y | Bottles | Laptop | Org | Longevity | Rating | Price |
-|---|---|---|---|---|---|---|---|---|---|
-| Fjällräven Ulvö 30 | 30 L | 1,040 g | 4–6 → 2–3 | 2 | 15" | 4.5 | 5 y | 4.0/5 expert | ~$170 |
-| Red Equipment Adventure 30 | 30 L | 1,570 g | 10–12 → 6–8 | 2 | 15" | 4.5 | 7 y | 4.8/5 (206) | ~$229 |
-| Ortlieb Atrack 25 | 25 L | 1,430 g | 12+ → 6–10 | 2 | None | 5.0 | 10 y | 80/100 | ~$185 |
-| Simms Dry Creek 30 | 30 L | 880 g | 8–10 → 5–7 | 2 | None | 3.0 | 6 y | 4.88/5 (17) | ~$230 |
-| ~~Ortlieb Commuter~~ | 27 L | 800 g | 8–10 → 4–6 | **0** | 15.4" | 5.0 | 8 y | 4.97/5 (36) | ~$180 |
-| ~~Osprey WP 30~~ | 30 L | 855 g | 8–10 → 5–8 | **0** | 13" | 3.5 | 7 y | 4.5/5 expert | ~$200 |
-| ~~YETI Panga~~ | 28 L | 1,800 g | 12+ → 8–12 | **0** | 15" | 3.0 | 10 y | 4.8/5 | ~$325 |
-| ~~Guidewater 29~~ | 29 L | 960 g | 12+ → 8–10 | **0** | 15" snug | 2.5 | 8 y | 8.1/10 | ~$299 |
-| ~~Big River 30~~ | 30 L | 670 g | 4–6 → 2–3 | **0** | None | 1.0 | 4 y | 4.8/5 (84) | ~$140 |
+| Pack | Vol | Weight | Rain new | Rain 5y | Rain 10y | Bottles | Laptop | Org | Longevity | Rating | Price |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Fjällräven Ulvö 30 | 30 L | 1,040 g | 4 | 2 | 1 | 2 | 15" | 4.5 | 5 y | 4.0/5 expert | ~$170 |
+| Red Equipment Adventure 30 | 30 L | 1,570 g | 10 | 6 | 4 | 2 | 15" | 4.5 | 7 y | 4.8/5 (206) | ~$229 |
+| Ortlieb Atrack 25 | 25 L | 1,430 g | 12 | 6 | 4 | 2 | None | 5.0 | 10 y | 80/100 | ~$185 |
+| Simms Dry Creek 30 | 30 L | 880 g | 8 | 5 | 4 | 2 | None | 3.0 | 6 y | 4.88/5 (17) | ~$230 |
+| ~~Ortlieb Commuter~~ | 27 L | 800 g | 8 | 4 | 3 | **0** | 15.4" | 5.0 | 8 y | 4.97/5 (36) | ~$180 |
+| ~~Osprey WP 30~~ | 30 L | 855 g | 8 | 5 | 4 | **0** | 13" | 3.5 | 7 y | 4.5/5 expert | ~$200 |
+| ~~YETI Panga~~ | 28 L | 1,800 g | 12 | 8 | 6 | **0** | 15" | 3.0 | 10 y | 4.8/5 | ~$325 |
+| ~~Guidewater 29~~ | 29 L | 960 g | 12 | 8 | 6 | **0** | 15" snug | 2.5 | 8 y | 8.1/10 | ~$299 |
+| ~~Big River 30~~ | 30 L | 670 g | 4 | 2 | 1 | **0** | None | 1.0 | 4 y | 4.8/5 (84) | ~$140 |
 
 ### Rain-hours model, new and aged
 
@@ -55,17 +55,19 @@ Modelled time to first ingress at **10 mm/h heavy rain**, three rolls, main
 compartment only. "Aged" is after five years of care: clean and dry storage,
 annual DWR, zip lubrication. Neglect halves the aged figure again.
 
-| Construction | New | Aged 5 y | What ages it |
-|---|---|---|---|
-| DWR only, zipped main | 0.5–1 h | 0.3–0.5 h | shell wets out, zips leak |
-| Water-resistant zips + coated fabric | 2–3 h | 1–2 h | zip tape, seams |
-| Taped seams + 10k laminate | 4–6 h | 2–3 h | adhesive tape lifts |
-| Welded seams + coated fabric | 10–12 h | 6–8 h | coating hydrolysis, hardware |
-| Waterproof zip / submersible | 12+ h | 8–10 h | zip gasket wear |
+| Construction | New | 5 y | 10 y | What ages it |
+|---|---|---|---|---|
+| DWR only, zipped main | 0.5 h | 0.3 h | 0.1 h | shell wets out, zips leak |
+| Water-resistant zips + coated fabric | 2 h | 1 h | 0.5 h | zip tape, seams |
+| Taped seams + 10k laminate | 4 h | 2 h | 1 h | adhesive tape lifts |
+| Welded + TPU | 10 h | 6 h | 4 h | coating hydrolysis, hardware |
+| Welded + PU | 12 h | 6 h | 4 h | PU hydrolysis is faster than TPU |
+| Waterproof zip / submersible | 12 h | 8 h | 6 h | zip gasket wear |
 
-The long-term ranking is what matters for EDC plus adventure: taped bags lose
-half their margin, welded bags lose a third, and waterproof zips lose a quarter
-if maintained.
+Conservative lower bound of each range. The 10-year column is the one that
+matters for EDC plus adventure: taped bags fall to a single commute of margin,
+welded bags keep 4 h, and a maintained waterproof zip keeps 6 h. Neglect halves
+every aged figure.
 
 
 

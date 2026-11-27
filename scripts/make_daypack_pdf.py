@@ -113,21 +113,21 @@ def build():
     )
     story.append(Spacer(1, 3.5 * mm))
 
-    headers = ["Pack", "Vol", "Weight", "Rain h: new → 5 y", "Laptop", "Bottles", "Org", "WPO",
-               "Rating", "Price", "Differs from benchmark"]
+    headers = ["Pack", "Vol", "Weight", "Rain new", "Rain 5y", "Rain 10y", "Laptop", "Bottles",
+               "Org", "WPO", "Rating", "Price", "Differs from benchmark"]
     rows = [
-        ["Macaroon Large Cordura (benchmark)", "20 L", "972 g", "0.5-1 → 0.3", '15"', "2", "5.0", "1.0", "-", "~$95", "Benchmark"],
-        ["Ortlieb Commuter Daypack City", "27 L", "800 g", "8-10 → 4-6", '15.4"', "0", "5.0", "4.0", "4.97/5 (36)", "~$180", "+7 L; -172 g; IP64; 0 bottles; +$85"],
-        ["Osprey Transporter WP 30", "30 L", "855 g", "8-10 → 5-8", '13"', "0", "3.5", "2.5", "4.5/5 expert", "~$200", "+10 L; -117 g; 0 bottles; -2 in laptop; +$105"],
-        ["Fjällräven Ulvö Rolltop 30", "30 L", "1,040 g", "4-6 → 2-3", '15"', "2", "4.5", "3.0", "4.0/5 expert", "~$170", "+10 L; +68 g; 2 bottles; -0.5 org; +$75"],
-        ["Red Equipment Adventure 30", "30 L", "1,570 g", "10-12 → 6-8", '15"', "2", "4.5", "3.5", "4.8/5 (206)", "~$229", "+10 L; +598 g; 2 dedicated bottles; +$134"],
-        ["Sea to Summit Big River 30", "30 L", "670 g", "4-6 → 2-3", "None", "0", "1.0", "0.5", "4.8/5 (84)", "~$140", "+10 L; -302 g; 0 bottles; -4 org; +$45"],
-        ["Simms Dry Creek Rolltop 30", "30 L", "880 g", "8-10 → 5-7", "None", "2", "3.0", "2.0", "4.88/5 (17)", "~$230", "+10 L; -92 g; 2 bottles; -2 org; +$135"],
-        ["Patagonia Guidewater 29", "29 L", "960 g", "12+ → 8-10", '15" snug', "0", "2.5", "1.5", "8.1/10; 3.5/5", "~$299", "+9 L; -12 g; 0 bottles; -2.5 org; +$204"],
-        ["YETI Panga 28", "28 L", "1,800 g", "12+ → 8-12", '15"', "0", "3.0", "2.5", "4.8/5 long-term", "~$325", "+8 L; +828 g; 0 bottles; -2 org; +$230"],
-        ["Ortlieb Atrack 25", "25 L", "1,430 g", "12+ → 6-10", "None", "2", "5.0", "4.5", "80/100 (OGL)", "~$185", "+5 L; +458 g; 2 bottles; org equal; +$90"],
+        ["Macaroon Large Cordura (benchmark)", "20 L", "972 g", "0.5", "0.3", "0.1", '15"', "2", "5.0", "1.0", "-", "~$95", "Benchmark"],
+        ["Ortlieb Commuter Daypack City", "27 L", "800 g", "8", "4", "3", '15.4"', "0", "5.0", "4.0", "4.97/5 (36)", "~$180", "+7 L; -172 g; IP64; 0 bottles; +$85"],
+        ["Osprey Transporter WP 30", "30 L", "855 g", "8", "5", "4", '13"', "0", "3.5", "2.5", "4.5/5 expert", "~$200", "+10 L; -117 g; 0 bottles; -2 in laptop; +$105"],
+        ["Fjällräven Ulvö Rolltop 30", "30 L", "1,040 g", "4", "2", "1", '15"', "2", "4.5", "3.0", "4.0/5 expert", "~$170", "+10 L; +68 g; 2 bottles; -0.5 org; +$75"],
+        ["Red Equipment Adventure 30", "30 L", "1,570 g", "10", "6", "4", '15"', "2", "4.5", "3.5", "4.8/5 (206)", "~$229", "+10 L; +598 g; 2 dedicated bottles; +$134"],
+        ["Sea to Summit Big River 30", "30 L", "670 g", "4", "2", "1", "None", "0", "1.0", "0.5", "4.8/5 (84)", "~$140", "+10 L; -302 g; 0 bottles; -4 org; +$45"],
+        ["Simms Dry Creek Rolltop 30", "30 L", "880 g", "8", "5", "4", "None", "2", "3.0", "2.0", "4.88/5 (17)", "~$230", "+10 L; -92 g; 2 bottles; -2 org; +$135"],
+        ["Patagonia Guidewater 29", "29 L", "960 g", "12", "8", "6", '15" snug', "0", "2.5", "1.5", "8.1/10; 3.5/5", "~$299", "+9 L; -12 g; 0 bottles; -2.5 org; +$204"],
+        ["YETI Panga 28", "28 L", "1,800 g", "12", "8", "6", '15"', "0", "3.0", "2.5", "4.8/5 long-term", "~$325", "+8 L; +828 g; 0 bottles; -2 org; +$230"],
+        ["Ortlieb Atrack 25", "25 L", "1,430 g", "12", "6", "4", "None", "2", "5.0", "4.5", "80/100 (OGL)", "~$185", "+5 L; +458 g; 2 bottles; org equal; +$90"],
     ]
-    story.append(table(headers, rows, [44, 10, 12, 34, 11, 11, 9, 9, 21, 11, 52], True))
+    story.append(table(headers, rows, [46, 10, 12, 12, 12, 12, 12, 11, 9, 9, 21, 11, 55], True))
     story.append(Spacer(1, 2 * mm))
     story.append(
         Paragraph(
@@ -141,11 +141,12 @@ def build():
     story.append(Spacer(1, 2 * mm))
     story.append(
         Paragraph(
-            "Rain hours = modelled time to first ingress at 10 mm/h, three rolls, "
-            "main compartment. Left number is new; right number is after five years "
-            "of care (clean, dry storage, annual DWR, zip lubrication). Taped seams "
-            "age fastest; welded and TPU age better; waterproof zips are limited by "
-            "the gasket. Neglect halves the aged figure again.",
+            "Rain hours = conservative lower bound of modelled time to first "
+            "ingress at 10 mm/h, three rolls, main compartment. Columns are new, "
+            "five years and ten years of care (clean, dry storage, annual DWR, zip "
+            "lubrication). By year ten taped seams lose about 75%, welded TPU about "
+            "50%, and a maintained waterproof zip about 40%. Neglect halves each "
+            "aged figure.",
             sub,
         )
     )
