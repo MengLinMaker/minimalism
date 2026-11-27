@@ -315,23 +315,27 @@ def build():
         Paragraph(
             "Only the main compartment must stay dry. External bottle pockets can "
             "be ordinary mesh; the bottle and umbrella are already wet. A one-hour "
-            "downpour needs rain-proof, not submersible: a 10k taped or welded main "
-            "plus three rolls clears it.",
+            "downpour needs rain-proof: a 10k taped or welded main plus three rolls "
+            "clears it. Brief submersion is acceptable, so submersible is allowed "
+            "but not required.",
             sub,
         )
     )
     story.append(Spacer(1, 2 * mm))
     bullets = [
-        "Best fit for a one-hour downpour: Ulvö 30. Taped 10k, two bottles, 15 in "
-        "laptop, 1,040 g, clean, $170. Compromises: 5-year durability estimate, "
-        "bottle pocket shares space with a zip.",
+        "If brief submersion is acceptable: Simms Dry Creek Z 25 is the functional "
+        "pick. TRU Zip submersible, 1.0 kg, two bottle pockets, laptop sleeve, "
+        "4.6/5 (24), $330. Catches: 25 L, zip maintenance, fishing look. A 35 L "
+        "version is referenced in reviews.",
+        "Best clean option for a one-hour downpour: Ulvö 30. Taped 10k, two "
+        "bottles, 15 in laptop, 1,040 g, $170. Compromises: 5-year estimate, "
+        "shared bottle/zip pocket.",
         "If you will add bottle cages: Ortlieb Commuter 27. 0.80 kg, IP64, WPO "
         "4.0, 15.4 in sleeve, zero built-in bottles.",
         "Margin only: Red Equipment 30. Welded, two dedicated bottles, 4.8/5 "
         "(206), but 1,570 g and a technical look.",
-        "Overkill for rain: Simms Dry Creek Z 25 and Atrack 35. Buy them for zip "
-        "access or organisation, not for waterproofing.",
-        "Submersible is for capsizing, not commuting.",
+        "Organisation king, no sleeve: Ortlieb Atrack 35. WPO 4.5, IP67, two "
+        "bottles, 1.47 kg.",
     ]
     for b in bullets:
         story.append(Paragraph("• " + b, note))

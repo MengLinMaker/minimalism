@@ -195,15 +195,20 @@ Something has to give; the question is which.
 
 ## Decision
 
-1. **Ulvö 30** — best fit for a one-hour downpour. Taped 10,000 mm main, two
-   bottle pockets, 15" sleeve, 1,040 g, clean, $170. Compromises: 5-year
-   durability estimate, bottle pocket shares space with a zip.
-2. **Ortlieb Commuter 27** — if you will add bottle cages. 0.80 kg, IP64, best
+1. **If brief submersion is acceptable: Simms Dry Creek Z 25** — submersible TRU
+   Zip, 1.0 kg, two bottle pockets, laptop sleeve, 4.6/5 (24), $330. The
+   lightest way to get immersion protection with a laptop. Catches: 25 L, zip
+   maintenance, fishing look. A 35 L version is referenced in reviews; check
+   availability.
+2. **Ulvö 30** — best fit for a one-hour downpour and the cleanest of the set.
+   Taped 10,000 mm main, two bottle pockets, 15" sleeve, 1,040 g, $170.
+   Compromises: 5-year durability estimate, bottle pocket shares space with a zip.
+3. **Ortlieb Commuter 27** — if you will add bottle cages. 0.80 kg, IP64, best
    waterproof organisation (4.0), 15.4" sleeve. Zero built-in bottles.
-3. **Red Equipment 30** — margin and welded construction, but 1,570 g and a
+4. **Red Equipment 30** — margin and welded construction, but 1,570 g and a
    technical look you have already said you do not want.
-4. **Simms Dry Creek Z 25 / Ortlieb Atrack 35** — overkill for rain. Only worth
-   it for the zip access or the organisation, not for the waterproofing.
+5. **Ortlieb Atrack 35** — the organisation king (WPO 4.5, IP67, two bottles),
+   but 1.47 kg and no laptop sleeve.
 
 Submersible bags (YETI, Simms Z) are unnecessary unless the bag goes into water.
 
