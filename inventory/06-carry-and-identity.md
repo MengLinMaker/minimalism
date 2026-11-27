@@ -80,6 +80,7 @@ older Chrome bags. Chrome did honour the lifetime warranty.
 | If | Buy |
 |---|---|
 | Laptop is 15" or smaller, mostly commuting | Ortlieb Commuter Daypack City 27L |
+| Want 30 L with a 15" laptop sleeve | Fjällräven Ulvö Rolltop 30 |
 | Must be 30 L, or you want lab-rated IPX6 | Osprey Transporter WP 30 — only if the laptop is 13" |
 | Bag will be submerged (kayak, raft, boat) | YETI Panga 28 |
 
@@ -88,17 +89,27 @@ accept the YETI's weight for true submersibility.
 
 ## Alternatives
 
-Four more that pass the strict waterproof test and hold high ratings. None is a
-direct substitute for a laptop commute, because none has a padded laptop sleeve.
+More packs that pass the strict waterproof test. Only the Ulvö has a padded
+laptop sleeve; the rest are dry bags with harnesses.
+
+Comparison table: [carry-daypack-comparison.pdf](carry-daypack-comparison.pdf)
 
 | Pack | Volume | Weight | Waterproof | Rating | Price | What it changes |
 |---|---|---|---|---|---|---|
+| Fjällräven Ulvö Rolltop | 30 L | 1,040 g | Bergshell 400D, taped seams | 4.0/5 expert, weatherproofing 5/5; 4.5/5 retail (small n) | ~$170 | 15" laptop sleeve, 2 bottle pockets; +240 g, thin waist belt |
 | Sea to Summit Big River | 30 L | 670 g | 10,000 mm, taped seams | 4.8/5 (84), 4.9/5 (89), REI 4.6/5 (26) | ~$140 | Cheapest and lightest; no organisation, no laptop sleeve |
 | Simms Dry Creek Rolltop | 30 L | 880 g | 300D PU/TPU, rolltop | 4.88/5 (17) | ~$230 | Best durability anecdotes; fishing layout, back pads abrade shirts |
 | Patagonia Guidewater | 29 L | 960 g | IPX7, submersible | Pack Hacker 8.1/10; Halfway Anywhere 3.5/5 | ~$299 | Submersible at half the YETI's weight; stiff zip, snug laptop sleeve |
 | Ortlieb Atrack 25 | 25 L | 1.43 kg | IP67, submersible | OutdoorGearLab 80/100; LFTO 72% | ~$185+ | Submersible with real organisation; rear zip is awkward on a commute |
 
 ### Anecdotes
+
+**Fjällräven Ulvö Rolltop** — three years of near-daily use plus six months as
+primary luggage while backpacking; the owner still rates it above every other bag
+tried. The plastic clips wear gradually rather than failing suddenly, and are
+replaceable. Another owner reports 18 months of daily work use and "immaculate"
+condition. Counterpoint: one owner's main buckle snapped in under a year and the
+strap seams began to loosen, so quality is not universal.
 
 **Sea to Summit Big River** — a paddleboarder's board flipped and the pack was
 fully submerged for several minutes; contents dry. Another owner carried camera
@@ -122,6 +133,9 @@ riding — Auto Bild explicitly says it is not a commuter bag.
 
 ### Verdict on the alternatives
 
+- **Fjällräven Ulvö Rolltop** if you want 30 L and a 15" laptop sleeve without
+  going Ortlieb — accept +240 g. It is the closest true alternative to the top
+  pick, and the only one here that is not a dry bag with straps.
 - **Sea to Summit Big River** if you want to spend $140 and will add a laptop
   sleeve. Best value in the category.
 - **Simms Dry Creek** if durability matters more than a laptop and you like the
