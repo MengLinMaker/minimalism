@@ -129,9 +129,10 @@ def build():
     story.append(Spacer(1, 2.5 * mm))
     story.append(
         Paragraph(
-            "If the <b>Commuter 27</b> itself is the ideal — front zip, internal "
-            "zip, laptop organiser, 800 g — the only missing piece is bottles. Two "
-            "strap-on holders get you there; it is the cleanest pocket layout here.",
+            "The <b>Commuter 27</b> is out: no integrated bottles, and strap-on "
+            "holders are a hack. No stock bag has its exact pocket set plus bottles. "
+            "The Ulvö gives up the front quick zip and the laptop organiser, adds "
+            "240 g, and buys two integrated bottle pockets, 30 L and a cleaner shape.",
             body,
         )
     )
