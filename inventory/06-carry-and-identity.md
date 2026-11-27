@@ -37,17 +37,35 @@ water-resistant design regardless of the coating.
 
 ## Shortlist
 
-| Pack | Vol | Weight | Waterproof | Bottles | Laptop | Org | Longevity | Rating | Price |
+| Pack | Vol | Weight | Rain (10 mm/h) | Bottles | Laptop | Org | Longevity | Rating | Price |
 |---|---|---|---|---|---|---|---|---|---|
-| Fjällräven Ulvö 30 | 30 L | 1,040 g | Bergshell 400D, taped, 10k | 2 | 15" | 4.5 | 5 y | 4.0/5 expert | ~$170 |
-| Red Equipment Adventure 30 | 30 L | 1,570 g | 100% welded, 420D TPU | 2 | 15" | 4.5 | 7 y | 4.8/5 (206) | ~$229 |
-| Ortlieb Atrack 25 | 25 L | 1,430 g | IP67, welded, rear zip | 2 | None | 5.0 | 10 y | 80/100 | ~$185 |
-| Simms Dry Creek 30 | 30 L | 880 g | 300D PU/TPU, rolltop | 2 | None | 3.0 | 6 y | 4.88/5 (17) | ~$230 |
-| ~~Ortlieb Commuter~~ | 27 L | 800 g | IP64, welded | **0** | 15.4" | 5.0 | 8 y | 4.97/5 (36) | ~$180 |
-| ~~Osprey WP 30~~ | 30 L | 855 g | IPX6, TPU | **0** | 13" | 3.5 | 7 y | 4.5/5 expert | ~$200 |
-| ~~YETI Panga~~ | 28 L | 1,800 g | Submersible | **0** | 15" | 3.0 | 10 y | 4.8/5 | ~$325 |
-| ~~Guidewater 29~~ | 29 L | 960 g | IPX7 | **0** | 15" snug | 2.5 | 8 y | 8.1/10 | ~$299 |
-| ~~Big River 30~~ | 30 L | 670 g | 10k, taped | **0** | None | 1.0 | 4 y | 4.8/5 (84) | ~$140 |
+| Fjällräven Ulvö 30 | 30 L | 1,040 g | 4–6 h · taped 10k | 2 | 15" | 4.5 | 5 y | 4.0/5 expert | ~$170 |
+| Red Equipment Adventure 30 | 30 L | 1,570 g | 10–12 h · welded | 2 | 15" | 4.5 | 7 y | 4.8/5 (206) | ~$229 |
+| Ortlieb Atrack 25 | 25 L | 1,430 g | 12+ h · IP67 | 2 | None | 5.0 | 10 y | 80/100 | ~$185 |
+| Simms Dry Creek 30 | 30 L | 880 g | 8–10 h · TPU | 2 | None | 3.0 | 6 y | 4.88/5 (17) | ~$230 |
+| ~~Ortlieb Commuter~~ | 27 L | 800 g | 8–10 h · IP64 | **0** | 15.4" | 5.0 | 8 y | 4.97/5 (36) | ~$180 |
+| ~~Osprey WP 30~~ | 30 L | 855 g | 8–10 h · IPX6 | **0** | 13" | 3.5 | 7 y | 4.5/5 expert | ~$200 |
+| ~~YETI Panga~~ | 28 L | 1,800 g | 12+ h · submersible | **0** | 15" | 3.0 | 10 y | 4.8/5 | ~$325 |
+| ~~Guidewater 29~~ | 29 L | 960 g | 12+ h · IPX7 | **0** | 15" snug | 2.5 | 8 y | 8.1/10 | ~$299 |
+| ~~Big River 30~~ | 30 L | 670 g | 4–6 h · taped 10k | **0** | None | 1.0 | 4 y | 4.8/5 (84) | ~$140 |
+
+### Rain-hours model
+
+Modelled time to first ingress at **10 mm/h heavy rain**, three rolls, main
+compartment only, seams in good condition. It is a comparative estimate, not a
+manufacturer rating.
+
+| Construction | Estimate | Why |
+|---|---|---|
+| DWR only, zipped main | 0.5–1 h | shell wets out, zips leak first |
+| Water-resistant zips + coated fabric | 2–3 h | zip tape and seams |
+| Taped seams + 10k laminate | 4–6 h | adhesive tape lifts, seam wicking |
+| Welded seams + coated fabric | 10–12 h | no needle holes; hardware is the limit |
+| Waterproof zip / submersible | 12+ h | rain stops being the limiting factor |
+
+The variables that move these numbers more than the bag: fewer than three rolls,
+a non-waterproof pocket used for dry goods, overfilling, and seam age.
+
 
 ## Diff vs benchmark (signed)
 
