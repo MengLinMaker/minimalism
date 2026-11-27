@@ -85,3 +85,51 @@ older Chrome bags. Chrome did honour the lifetime warranty.
 
 If the laptop is 16", the Osprey is out and the decision is Ortlieb, unless you
 accept the YETI's weight for true submersibility.
+
+## Alternatives
+
+Four more that pass the strict waterproof test and hold high ratings. None is a
+direct substitute for a laptop commute, because none has a padded laptop sleeve.
+
+| Pack | Volume | Weight | Waterproof | Rating | Price | What it changes |
+|---|---|---|---|---|---|---|
+| Sea to Summit Big River | 30 L | 670 g | 10,000 mm, taped seams | 4.8/5 (84), 4.9/5 (89), REI 4.6/5 (26) | ~$140 | Cheapest and lightest; no organisation, no laptop sleeve |
+| Simms Dry Creek Rolltop | 30 L | 880 g | 300D PU/TPU, rolltop | 4.88/5 (17) | ~$230 | Best durability anecdotes; fishing layout, back pads abrade shirts |
+| Patagonia Guidewater | 29 L | 960 g | IPX7, submersible | Pack Hacker 8.1/10; Halfway Anywhere 3.5/5 | ~$299 | Submersible at half the YETI's weight; stiff zip, snug laptop sleeve |
+| Ortlieb Atrack 25 | 25 L | 1.43 kg | IP67, submersible | OutdoorGearLab 80/100; LFTO 72% | ~$185+ | Submersible with real organisation; rear zip is awkward on a commute |
+
+### Anecdotes
+
+**Sea to Summit Big River** — a paddleboarder's board flipped and the pack was
+fully submerged for several minutes; contents dry. Another owner carried camera
+gear through salt spray and waves on a zodiac. The failure mode is the seams:
+they are taped, not welded, and one reviewer rates that below fully welded
+construction.
+
+**Simms Dry Creek Rolltop** — eight months of being kicked, dragged through mud
+and pack-rafted with no delamination at the fold points, which is where cheap
+rolltops fail. Another owner: four years of fishing and moose hunting in extreme
+weather, "held up great". One complaint: the back pads abrade soft shirts.
+
+**Patagonia Guidewater** — a month strapped to a raft in the Grand Canyon with
+only cosmetic wear; another owner thrashed it through class III rapids with "not
+one drop" inside. The 3.5/5 scores come from access and value, not waterproofing.
+
+**Ortlieb Atrack 25** — testers submerged it, knelt on the zipper in a gravel
+riverbed, and swam a river with research gear inside; no leaks, no zipper damage.
+The low scores are for weight and for the rear zip, which is slow to open while
+riding — Auto Bild explicitly says it is not a commuter bag.
+
+### Verdict on the alternatives
+
+- **Sea to Summit Big River** if you want to spend $140 and will add a laptop
+  sleeve. Best value in the category.
+- **Simms Dry Creek** if durability matters more than a laptop and you like the
+  fishing layout.
+- **Patagonia Guidewater** if you want submersibility without the YETI's 1.8 kg.
+- **Ortlieb Atrack 25** if you want submersible plus internal organisation and
+  can live with opening the bag from your back.
+- **SealLine Big Fork 30** is the other $200 welded option, but Advnture's test
+  found it uncomfortable and sweaty, with the rolltop pressing into the neck. Not
+  recommended for commuting.
+
