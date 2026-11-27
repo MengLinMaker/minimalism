@@ -37,34 +37,36 @@ water-resistant design regardless of the coating.
 
 ## Shortlist
 
-| Pack | Vol | Weight | Rain (10 mm/h) | Bottles | Laptop | Org | Longevity | Rating | Price |
+| Pack | Vol | Weight | Rain h: new → 5 y | Bottles | Laptop | Org | Longevity | Rating | Price |
 |---|---|---|---|---|---|---|---|---|---|
-| Fjällräven Ulvö 30 | 30 L | 1,040 g | 4–6 h · taped 10k | 2 | 15" | 4.5 | 5 y | 4.0/5 expert | ~$170 |
-| Red Equipment Adventure 30 | 30 L | 1,570 g | 10–12 h · welded | 2 | 15" | 4.5 | 7 y | 4.8/5 (206) | ~$229 |
-| Ortlieb Atrack 25 | 25 L | 1,430 g | 12+ h · IP67 | 2 | None | 5.0 | 10 y | 80/100 | ~$185 |
-| Simms Dry Creek 30 | 30 L | 880 g | 8–10 h · TPU | 2 | None | 3.0 | 6 y | 4.88/5 (17) | ~$230 |
-| ~~Ortlieb Commuter~~ | 27 L | 800 g | 8–10 h · IP64 | **0** | 15.4" | 5.0 | 8 y | 4.97/5 (36) | ~$180 |
-| ~~Osprey WP 30~~ | 30 L | 855 g | 8–10 h · IPX6 | **0** | 13" | 3.5 | 7 y | 4.5/5 expert | ~$200 |
-| ~~YETI Panga~~ | 28 L | 1,800 g | 12+ h · submersible | **0** | 15" | 3.0 | 10 y | 4.8/5 | ~$325 |
-| ~~Guidewater 29~~ | 29 L | 960 g | 12+ h · IPX7 | **0** | 15" snug | 2.5 | 8 y | 8.1/10 | ~$299 |
-| ~~Big River 30~~ | 30 L | 670 g | 4–6 h · taped 10k | **0** | None | 1.0 | 4 y | 4.8/5 (84) | ~$140 |
+| Fjällräven Ulvö 30 | 30 L | 1,040 g | 4–6 → 2–3 | 2 | 15" | 4.5 | 5 y | 4.0/5 expert | ~$170 |
+| Red Equipment Adventure 30 | 30 L | 1,570 g | 10–12 → 6–8 | 2 | 15" | 4.5 | 7 y | 4.8/5 (206) | ~$229 |
+| Ortlieb Atrack 25 | 25 L | 1,430 g | 12+ → 6–10 | 2 | None | 5.0 | 10 y | 80/100 | ~$185 |
+| Simms Dry Creek 30 | 30 L | 880 g | 8–10 → 5–7 | 2 | None | 3.0 | 6 y | 4.88/5 (17) | ~$230 |
+| ~~Ortlieb Commuter~~ | 27 L | 800 g | 8–10 → 4–6 | **0** | 15.4" | 5.0 | 8 y | 4.97/5 (36) | ~$180 |
+| ~~Osprey WP 30~~ | 30 L | 855 g | 8–10 → 5–8 | **0** | 13" | 3.5 | 7 y | 4.5/5 expert | ~$200 |
+| ~~YETI Panga~~ | 28 L | 1,800 g | 12+ → 8–12 | **0** | 15" | 3.0 | 10 y | 4.8/5 | ~$325 |
+| ~~Guidewater 29~~ | 29 L | 960 g | 12+ → 8–10 | **0** | 15" snug | 2.5 | 8 y | 8.1/10 | ~$299 |
+| ~~Big River 30~~ | 30 L | 670 g | 4–6 → 2–3 | **0** | None | 1.0 | 4 y | 4.8/5 (84) | ~$140 |
 
-### Rain-hours model
+### Rain-hours model, new and aged
 
 Modelled time to first ingress at **10 mm/h heavy rain**, three rolls, main
-compartment only, seams in good condition. It is a comparative estimate, not a
-manufacturer rating.
+compartment only. "Aged" is after five years of care: clean and dry storage,
+annual DWR, zip lubrication. Neglect halves the aged figure again.
 
-| Construction | Estimate | Why |
-|---|---|---|
-| DWR only, zipped main | 0.5–1 h | shell wets out, zips leak first |
-| Water-resistant zips + coated fabric | 2–3 h | zip tape and seams |
-| Taped seams + 10k laminate | 4–6 h | adhesive tape lifts, seam wicking |
-| Welded seams + coated fabric | 10–12 h | no needle holes; hardware is the limit |
-| Waterproof zip / submersible | 12+ h | rain stops being the limiting factor |
+| Construction | New | Aged 5 y | What ages it |
+|---|---|---|---|
+| DWR only, zipped main | 0.5–1 h | 0.3–0.5 h | shell wets out, zips leak |
+| Water-resistant zips + coated fabric | 2–3 h | 1–2 h | zip tape, seams |
+| Taped seams + 10k laminate | 4–6 h | 2–3 h | adhesive tape lifts |
+| Welded seams + coated fabric | 10–12 h | 6–8 h | coating hydrolysis, hardware |
+| Waterproof zip / submersible | 12+ h | 8–10 h | zip gasket wear |
 
-The variables that move these numbers more than the bag: fewer than three rolls,
-a non-waterproof pocket used for dry goods, overfilling, and seam age.
+The long-term ranking is what matters for EDC plus adventure: taped bags lose
+half their margin, welded bags lose a third, and waterproof zips lose a quarter
+if maintained.
+
 
 
 ## Diff vs benchmark (signed)
@@ -277,3 +279,17 @@ Chrome Urban Ex (4.0/5 with 1-star coating failures), Mission Workshop Rambler
 (water-resistant zips), SealLine Big Fork 30 (sweaty, neck pressure).
 
 PDF with all tables: [carry-daypack-comparison.pdf](carry-daypack-comparison.pdf)
+
+## Product links
+
+- [Doughnut Macaroon Large Cordura](https://doughnutofficial.com/products/macaroon-large-cordura-backpack)
+- [Ortlieb Commuter Daypack](https://us.ortlieb.com/products/commuter-daypack)
+- [Osprey Transporter WP 30](https://www.rei.com/product/C14028/osprey-transporter-waterproof-30-l-pack)
+- [Fjällräven Ulvö Rolltop 30](https://www.fjallraven.com/us/en-us/bags-gear/backpacks-bags/daypacks/ulvo-rolltop-30)
+- [Red Equipment Adventure 30](https://red.equipment/products/waterproof-backpack)
+- [Sea to Summit Big River 30](https://seatosummit.com/products/big-river-dry-backpack)
+- [Simms Dry Creek Rolltop 30](https://www.simmsfishing.com/products/dry-creek-rolltop-backpack)
+- [Simms Dry Creek Z 25](https://www.simmsfishing.com/products/dry-creek-z-backpack)
+- [Patagonia Guidewater 29](https://www.patagonia.com/product/guidewater-backpack-29-liters/49155.html)
+- [YETI Panga 28](https://www.rei.com/product/145115/yeti-panga-pack-28)
+- [Ortlieb Atrack](https://us.ortlieb.com/products/atrack)
