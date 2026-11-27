@@ -79,7 +79,9 @@ def build():
             "Benchmark: Doughnut Macaroon Large Cordura, already owned. Hard "
             "requirements: rolltop over welded or taped coated fabric, 15 in "
             "laptop, two side pockets for a bottle plus an umbrella or stuffed "
-            "Torrentshell. Bottle count is a hard filter, not a preference.",
+            "Torrentshell. Bottle count is a hard filter. Scope: only "
+            "main-compartment contents must stay dry; external pockets may be "
+            "non-waterproof.",
             sub,
         )
     )
@@ -92,6 +94,7 @@ def build():
         ["Ortlieb Commuter Daypack City", "27 L", "800 g", "IP64, welded, rolltop", '15.4"', "0", "5.0", "4.97/5 (36)", "~$180", "+7 L; -172 g; IP64; 0 bottles; +$85"],
         ["Osprey Transporter WP 30", "30 L", "855 g", "IPX6, TPU, rolltop", '13"', "0", "3.5", "4.5/5 expert", "~$200", "+10 L; -117 g; 0 bottles; -2 in laptop; +$105"],
         ["Fjällräven Ulvö Rolltop 30", "30 L", "1,040 g", "Bergshell, taped, rolltop", '15"', "2", "4.5", "4.0/5 expert", "~$170", "+10 L; +68 g; 2 bottles; -0.5 org; +$75"],
+        ["Red Equipment Adventure 30", "30 L", "1,570 g", "100% welded, 420D TPU", '15"', "2", "4.5", "4.8/5 (206)", "~$229", "+10 L; +598 g; 2 dedicated bottles; +$134"],
         ["Sea to Summit Big River 30", "30 L", "670 g", "10,000 mm, taped, rolltop", "None", "0", "1.0", "4.8/5 (84)", "~$140", "+10 L; -302 g; 0 bottles; -4 org; +$45"],
         ["Simms Dry Creek Rolltop 30", "30 L", "880 g", "300D PU/TPU, rolltop", "None", "2", "3.0", "4.88/5 (17)", "~$230", "+10 L; -92 g; 2 bottles; -2 org; +$135"],
         ["Patagonia Guidewater 29", "29 L", "960 g", "IPX7, waterproof zip", '15" snug', "0", "2.5", "8.1/10; 3.5/5", "~$299", "+9 L; -12 g; 0 bottles; -2.5 org; +$204"],
@@ -112,10 +115,11 @@ def build():
     story.append(Spacer(1, 2 * mm))
     story.append(
         Paragraph(
-            "Only the Ulvö passes every hard requirement: 30 L, 15 in laptop, two "
-            "bottle pockets, taped waterproof fabric. Its weakness is durability "
-            "confidence, not features. The Atrack 25 matches the bottle and "
-            "waterproof requirements but has no laptop sleeve and is 458 g heavier.",
+            "Two packs pass every hard requirement. The Ulvö is the light option "
+            "(1,040 g, taped, 4.0/5 expert). The Red Equipment is the strongly "
+            "rated option (welded, 4.8/5 from 206 reviews, two dedicated bottle "
+            "pockets) but weighs 1,570 g. The Atrack 25 also passes on bottles and "
+            "waterproofing but has no laptop sleeve.",
             note,
         )
     )
@@ -138,6 +142,7 @@ def build():
         ["Ortlieb Commuter Daypack City", "+7 L", "-172 g", "0.0", '+0.4"', "-2", "+3 y", "+$85", "+", "+", "+6 / -2"],
         ["Osprey Transporter WP 30", "+10 L", "-117 g", "-1.5", '-2.0"', "-2", "+2 y", "+$105", "+", "+", "+5 / -4"],
         ["Fjällräven Ulvö Rolltop 30", "+10 L", "+68 g", "-0.5", "0.0\"", "0", "0 y", "+$75", "+", "=", "+2 / -3"],
+        ["Red Equipment Adventure 30", "+10 L", "+598 g", "-0.5", "0.0\"", "0", "+2 y", "+$134", "+", "+", "+4 / -3"],
         ["Sea to Summit Big River 30", "+10 L", "-302 g", "-4.0", '-15"', "-2", "-1 y", "+$45", "+", "-", "+3 / -6"],
         ["Simms Dry Creek Rolltop 30", "+10 L", "-92 g", "-2.0", '-15"', "0", "+1 y", "+$135", "+", "+", "+5 / -3"],
         ["Patagonia Guidewater 29", "+9 L", "-12 g", "-2.5", "0.0\"", "-2", "+3 y", "+$204", "+", "+", "+5 / -3"],
@@ -193,6 +198,7 @@ def build():
         ["Ortlieb Commuter Daypack City", "2.0", "1.0", "1.0", "1.0", "5.0"],
         ["Osprey Transporter WP 30", "1.0", "1.0", "1.0", "0.5", "3.5"],
         ["Fjällräven Ulvö Rolltop 30", "2.0", "1.0", "1.0", "0.5", "4.5"],
+        ["Red Equipment Adventure 30", "2.0", "1.0", "1.0", "0.5", "4.5"],
         ["Sea to Summit Big River 30", "0.0", "0.0", "0.0", "1.0", "1.0"],
         ["Simms Dry Creek Rolltop 30", "1.0", "0.0", "1.0", "1.0", "3.0"],
         ["Patagonia Guidewater 29", "1.0", "0.5", "0.0", "1.0", "2.5"],
@@ -223,6 +229,7 @@ def build():
         ["Ortlieb Commuter Daypack City", "PU-coated nylon", "3.5", "5", "8 y", "Medium-high", "PU delamination; welded seam"],
         ["Osprey Transporter WP 30", "400D TPU", "3.5", "4.5", "7 y", "Low (new)", "Laminate; front zip"],
         ["Fjällräven Ulvö Rolltop 30", "400D Bergshell", "4", "4", "5 y", "Medium", "Taped seam lift; buckle/strap"],
+        ["Red Equipment Adventure 30", "420D TPU", "3.5", "5", "7 y", "Medium-high", "Welded seam or TPU delamination"],
         ["Sea to Summit Big River 30", "420D ripstop", "3.5", "3.5", "4 y", "Medium", "Seam tape lift"],
         ["Simms Dry Creek Rolltop 30", "300D PU/TPU", "3", "4.5", "6 y", "Medium", "Seam delamination (duffel reports)"],
         ["Patagonia Guidewater 29", "14.4 oz nylon", "4.5", "5", "8 y", "Medium", "Waterproof zip wear"],
@@ -248,18 +255,58 @@ def build():
 
     story.append(PageBreak())
 
-    story.append(Paragraph("Decision", note_b))
+    story.append(Paragraph("Devil's advocate", note_b))
+    story.append(Spacer(1, 1.5 * mm))
+    challenges = [
+        "The bottle rule is a proxy. A $20 strap-on cage restores the Ortlieb "
+        "Commuter, which still has the best commuter evidence. Built-in pockets "
+        "are convenience, not physics.",
+        "The axes are unweighted. Weight, durability and organisation trade "
+        "differently; a weighted model can pick any of three bags.",
+        "The candidate pool was too narrow. The first pass missed the Red "
+        "Equipment and Simms Dry Creek Z, and adding them changed the answer.",
+        "Longevity is a judgement, not data. The confidence label matters more "
+        "than the year count.",
+    ]
+    for c in challenges:
+        story.append(Paragraph("• " + c, note))
+        story.append(Spacer(1, 1.0 * mm))
+    story.append(Spacer(1, 3 * mm))
+
+    story.append(Paragraph("Better fits found", note_b))
+    story.append(Spacer(1, 1.2 * mm))
+    fit_rows = [
+        ["Red Equipment Adventure 30", "30 L; welded 420D TPU; 2 dedicated bottle pockets; 15 in sleeve; 4.8/5 (206); $229", "1,570 g; top-only access"],
+        ["Simms Dry Creek Z 25", "25 L; TRU Zip submersible; 2 bottle pockets; laptop sleeve; 1.0 kg; 4.6/5 (24); $330", "25 L; zipper needs care"],
+        ["Filson Dry 28", "28 L; 840D TPU, RF-welded, submersible; 992 g; $210", "No bottle pockets"],
+        ["Kilometer Spin 30", "30 L; heat-welded; 16 in laptop; 1.25 kg; 4.7/5; $161-229", "External bottle pockets unconfirmed"],
+    ]
+    story.append(table(["Pack", "Case for it", "Catch"],
+                       fit_rows, [42, 150, 60]))
+    story.append(Spacer(1, 4 * mm))
+
+    story.append(Paragraph("Scope and decision", note_b))
+    story.append(
+        Paragraph(
+            "Only the main compartment must stay dry. External bottle pockets can "
+            "be ordinary mesh; the bottle and umbrella are already wet. The "
+            "requirement is therefore a dry main compartment, not a waterproof bag.",
+            sub,
+        )
+    )
     story.append(Spacer(1, 2 * mm))
     bullets = [
-        "Passes every hard requirement: Fjällräven Ulvö Rolltop 30. 30 L, 15 in "
-        "laptop, two bottle pockets, taped waterproof, 4.5 org. But est. 5 y is "
-        "not a durability upgrade over the Macaroon; the gain is waterproofing.",
-        "Durability first, laptop in a sleeve: Ortlieb Atrack 35 (not 25). Two "
-        "mesh pockets, IP67, welded, est. 10 y, but +0.5 kg and rear access.",
-        "Two bottles, no laptop: Simms Dry Creek 30. Est. 6 y, best backpack "
-        "reports, but the duffel seam failure is a warning.",
-        "Disqualified by bottle count: Ortlieb Commuter, Osprey WP 30, Big River, "
-        "Guidewater, YETI Panga. All have zero external bottle pockets.",
+        "Best value: keep the Macaroon and add a 20 L dry bag liner. ~$25. Main "
+        "compartment stays dry, two bottle pockets take the wet gear, 5.0 "
+        "organisation stays. The laptop must go inside the liner.",
+        "Best buy: Ulvö 30. 1,040 g, taped main, two bottle pockets, 15 in laptop, "
+        "$170. Its non-waterproof side zip no longer matters.",
+        "Best rain confidence: Red Equipment 30. Welded 420D TPU main, two "
+        "dedicated bottle pockets, 4.8/5 (206), $229 — but 1,570 g.",
+        "If no laptop sleeve is needed: Ortlieb Atrack 35. IP67, welded, two "
+        "pockets, est. 10 y.",
+        "Submersible bags (YETI, Simms Z) are unnecessary unless the bag goes "
+        "into water.",
     ]
     for b in bullets:
         story.append(Paragraph("• " + b, note))

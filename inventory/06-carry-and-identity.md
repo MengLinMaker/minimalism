@@ -40,6 +40,7 @@ water-resistant design regardless of the coating.
 | Pack | Vol | Weight | Waterproof | Bottles | Laptop | Org | Longevity | Rating | Price |
 |---|---|---|---|---|---|---|---|---|---|
 | Fjällräven Ulvö 30 | 30 L | 1,040 g | Bergshell 400D, taped, 10k | 2 | 15" | 4.5 | 5 y | 4.0/5 expert | ~$170 |
+| Red Equipment Adventure 30 | 30 L | 1,570 g | 100% welded, 420D TPU | 2 | 15" | 4.5 | 7 y | 4.8/5 (206) | ~$229 |
 | Ortlieb Atrack 25 | 25 L | 1,430 g | IP67, welded, rear zip | 2 | None | 5.0 | 10 y | 80/100 | ~$185 |
 | Simms Dry Creek 30 | 30 L | 880 g | 300D PU/TPU, rolltop | 2 | None | 3.0 | 6 y | 4.88/5 (17) | ~$230 |
 | ~~Ortlieb Commuter~~ | 27 L | 800 g | IP64, welded | **0** | 15.4" | 5.0 | 8 y | 4.97/5 (36) | ~$180 |
@@ -56,6 +57,7 @@ to destruction.
 | Pack | Δ Vol | Δ Weight | Δ Org | Δ Laptop | Δ Bottles | Δ Life | Δ Price | Net |
 |---|---|---|---|---|---|---|---|---|
 | Ulvö 30 | +10 L | +68 g | −0.5 | 0.0" | 0 | 0 y | +$75 | +2 / −3 |
+| Red Equipment 30 | +10 L | +598 g | −0.5 | 0.0" | 0 | +2 y | +$134 | +4 / −3 |
 | Atrack 25 | +5 L | +458 g | 0.0 | −15" | 0 | +5 y | +$90 | +4 / −3 |
 | Simms Dry Creek 30 | +10 L | −92 g | −2.0 | −15" | 0 | +1 y | +$135 | +5 / −3 |
 | Ortlieb Commuter | +7 L | −172 g | 0.0 | +0.4" | −2 | +3 y | +$85 | +6 / −2 |
@@ -77,6 +79,7 @@ peel, especially stored damp or hot. DWR needs re-treatment every 2–5 years.
 | Ortlieb Commuter | PU nylon | 3.5 | 5 | 8 y | Medium-high | PU delamination; weld |
 | Osprey WP 30 | 400D TPU | 3.5 | 4.5 | 7 y | Low (new) | Laminate; front zip |
 | Ulvö 30 | 400D Bergshell | 4 | 4 | 5 y | Medium | Taped seam lift; buckle |
+| Red Equipment 30 | 420D TPU | 3.5 | 5 | 7 y | Medium-high | Welded seam or TPU delamination |
 | Big River 30 | 420D ripstop | 3.5 | 3.5 | 4 y | Medium | Seam tape lift |
 | Simms Dry Creek 30 | 300D PU/TPU | 3 | 4.5 | 6 y | Medium | Seam delamination |
 | Guidewater 29 | 14.4 oz nylon | 4.5 | 5 | 8 y | Medium | Waterproof zip wear |
@@ -97,20 +100,64 @@ Counter-evidence to the marketing:
 So "1000D" is not the same as "will not leak". Denier buys abrasion resistance;
 welds and laminates buy waterproofness; repairability buys years.
 
+## Devil's advocate
+
+- **The bottle rule is a proxy.** A $20 strap-on cage restores the Ortlieb
+  Commuter, which still has the best commuter evidence. Built-in pockets are
+  convenience, not physics.
+- **The axes are unweighted.** Weight, durability and organisation trade
+  differently; a weighted model can pick any of three bags.
+- **The candidate pool was too narrow.** The first pass missed the Red Equipment
+  and Simms Dry Creek Z. Adding them changed the answer.
+- **Longevity is a judgement, not data.** The confidence label matters more than
+  the year count.
+
+## Better fits found
+
+| Pack | Case for it | Catch |
+|---|---|---|
+| Red Equipment Adventure 30 | 30 L; welded 420D TPU; 2 dedicated bottle pockets; 15" sleeve; 4.8/5 (206); $229 | 1,570 g; top-only access |
+| Simms Dry Creek Z 25 | 25 L; TRU Zip submersible; 2 bottle pockets; laptop sleeve; 1.0 kg; 4.6/5 (24); $330 | 25 L; zipper needs care |
+| Filson Dry 28 | 28 L; 840D TPU, RF-welded, submersible; 992 g; $210 | No bottle pockets |
+| Kilometer Spin 30 | 30 L; heat-welded; 16" laptop; 1.25 kg; 4.7/5; $161–229 | External bottle pockets unconfirmed |
+
+## Scope: main compartment only
+
+Only the main compartment has to stay dry. External bottle pockets can be
+ordinary mesh — the bottle and umbrella are already wet. That changes the
+requirement from "waterproof bag" to **"dry main compartment"**, which can be
+achieved three ways:
+
+| Approach | Cost | How it works | Catch |
+|---|---|---|---|
+| Dry bag liner in the current bag | $20–30 | 20 L rolltop liner inside the Macaroon; laptop and clothes go inside | Extra step; bag exterior still soaks and gains weight |
+| Waterproof main compartment | Included in bag price | Welded/taped rolltop shell (Ulvö, Red, Atrack) | Pay for weight and coating |
+| Rain cover | $15–25 | Cover over the whole bag | Flaps in wind, seams leak, hides reflectives |
+
+A liner is the rational minimalists' answer: it solves the only real failure
+mode for about $25, keeps the 2 bottle pockets and 5.0 organisation you already
+have, and does not care that the Macaroon's shell is only water-repellent.
+
+Submersible bags (YETI, Simms Z) are unnecessary for riding in rain; they only
+matter if the bag itself goes into water.
+
 ## Decision
 
-1. **Ulvö 30** — the only pack that passes every hard requirement: 30 L, 15"
-   laptop, two bottles, taped waterproof, 4.5 organisation. But its 5-year
-   estimate is *not* a durability upgrade over the Macaroon; the gain is
-   waterproofing and volume.
-2. **Ortlieb Atrack 35** — if durability comes first and the laptop can live in a
-   sleeve. Two mesh pockets, IP67, welded, est. 10 y. +0.5 kg versus the
-   benchmark and rear-zip access.
-3. **Simms Dry Creek 30** — two bottles, est. 6 y, strongest backpack durability
-   reports, but no laptop sleeve and the duffel seam failure is a warning.
+1. **Best value: keep the Macaroon + a 20 L dry bag liner.** ~$25. Main
+   compartment stays dry, the two bottle pockets take the wet bottle and
+   umbrella, and the 5.0 organisation stays. The laptop must go inside the liner.
+2. **Best buy: Ulvö 30.** 1,040 g, taped main compartment, two bottle pockets,
+   15" laptop, $170. Its non-waterproof side zip no longer matters under this
+   scope.
+3. **Best rain confidence: Red Equipment 30.** Welded 420D TPU main, two
+   dedicated bottle pockets, 4.8/5 from 206 reviews, $229 — but 1,570 g.
+4. **If no laptop sleeve is needed: Ortlieb Atrack 35.** IP67, welded, two
+   pockets, est. 10 y.
 
-Disqualified on bottle count: Ortlieb Commuter, Osprey WP 30, Big River,
-Guidewater, YETI Panga.
+Submersible bags (YETI, Simms Z) are unnecessary unless the bag goes into water.
+
+Disqualified on bottle count: Ortlieb Commuter, Osprey, Big River, Guidewater,
+YETI.
 
 ## What to verify before buying
 
