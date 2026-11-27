@@ -141,18 +141,53 @@ have, and does not care that the Macaroon's shell is only water-repellent.
 Submersible bags (YETI, Simms Z) are unnecessary for riding in rain; they only
 matter if the bag itself goes into water.
 
+## Waterproof organisation is the scarce input
+
+A liner does not just add a step; it collapses the main compartment into one
+cavity. Waterproof pods are sacks with a rolltop, so the organisation you get
+from 12 sewn compartments cannot be recreated by putting a bag inside a bag.
+
+The market splits in two: water-sports buckets (waterproof, one cavity) and
+commuter organisers (many pockets, not waterproof). The intersection is small:
+
+| Bag | Org | WPO | Gap | Waterproof | Laptop | Bottles | Weight |
+|---|---|---|---|---|---|---|---|
+| Ortlieb Atrack 35 | 5.0 | 4.5 | 0.5 | IP67 | Sleeve needed | 2 | 1.47 kg |
+| Ortlieb Commuter 27 | 5.0 | 4.0 | 1.0 | IP64 | 15.4" | 0 | 0.80 kg |
+| Red Equipment 30 | 4.5 | 3.5 | 1.0 | Welded | 15" | 2 | 1.57 kg |
+| Ulvö 30 | 4.5 | 3.0 | 1.5 | Taped | 15" | 2 | 1.04 kg |
+| Simms Dry Creek Z 25 | 3.5 | 3.0 | 0.5 | Submersible | 15" | 2 | 1.00 kg |
+| Macaroon Large | 5.0 | 1.0 | 4.0 | None | 15" | 2 | 0.97 kg |
+
+**WPO** counts only storage usable for dry items in sustained rain: inside the
+waterproof main, or in external pockets rated IPX5+. It excludes water-resistant
+zips and bottle pockets (wet storage). **Gap = Org − WPO.**
+
+This is the answer to the liner objection: the Macaroon's 12 compartments are
+5.0 organisation and 1.0 waterproof organisation. A liner does not restore the
+gap; it replaces sewn categories with one cavity. Pods help, but a pod is still
+a sack.
+
+No bag here delivers Macaroon organisation, full waterproofing, two bottles, a
+15" sleeve and under 1.2 kg. That combination does not exist at this price.
+Something has to give; the question is which.
+
+- Give up the laptop sleeve → Atrack 35.
+- Give up bottle pockets → Ortlieb Commuter.
+- Give up 0.5 organisation and some weight → Ulvö 30.
+- Give up the new bag → Macaroon plus pods.
+
 ## Decision
 
-1. **Best value: keep the Macaroon + a 20 L dry bag liner.** ~$25. Main
-   compartment stays dry, the two bottle pockets take the wet bottle and
-   umbrella, and the 5.0 organisation stays. The laptop must go inside the liner.
-2. **Best buy: Ulvö 30.** 1,040 g, taped main compartment, two bottle pockets,
-   15" laptop, $170. Its non-waterproof side zip no longer matters under this
-   scope.
-3. **Best rain confidence: Red Equipment 30.** Welded 420D TPU main, two
-   dedicated bottle pockets, 4.8/5 from 206 reviews, $229 — but 1,570 g.
-4. **If no laptop sleeve is needed: Ortlieb Atrack 35.** IP67, welded, two
-   pockets, est. 10 y.
+1. **Best waterproof organisation: Ortlieb Atrack 35 + padded laptop sleeve.**
+   WPO 4.5, IP67, flat-open, four internal zip pockets, two bottle pockets,
+   1.47 kg. The sleeve is the only missing piece.
+2. **Best with a built-in laptop sleeve and two bottles: Red Equipment 30**
+   (WPO 3.5, welded, 1.57 kg) or **Ulvö 30** (WPO 3.0, taped, 1.04 kg).
+3. **Best with a laptop but no bottles: Ortlieb Commuter 27** (WPO 4.0,
+   0.80 kg).
+4. **Keep the Macaroon only if fair-weather organisation matters more than
+   rain:** Org 5.0, WPO 1.0. A liner or pods do not close that gap.
 
 Submersible bags (YETI, Simms Z) are unnecessary unless the bag goes into water.
 
