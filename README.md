@@ -83,7 +83,7 @@ and the cadence tells me when to act.
 
 ```
 item | category | subcategory | state | qty | use case | spec criteria |
-options | budget | restock cadence | notes
+options | budget | restock cadence | tags | notes
 ```
 
 | Field | Applies to | Notes |
@@ -95,6 +95,7 @@ options | budget | restock cadence | notes
 | `options` | `replace`, `need` | Shortlist while `ready: no`; chosen item once `ready: yes` |
 | `budget` | `replace`, `need` | Price band, not a precise figure |
 | `restock cadence` | `keep` (consumables) | Duration between purchases |
+| `tags` | all | Roles and contexts: `carry: daily`, `carry: travel`, `carry: work`, `carry: gym`, `season: winter` |
 | `notes` | all | Free text |
 
 ## Transitions
