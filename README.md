@@ -4,6 +4,9 @@ A list of what I own and what I intend to acquire. Every row is one item (or
 one slot, when quantity matters). The list describes the present and the intent —
 not history. Removed items are deleted, not archived.
 
+Physical goods are the exception, not the default. Where a digital form does the
+same job, the list tracks the licence or subscription instead of an object.
+
 ## The three states
 
 Every row has exactly one state: `keep`, `replace`, or `need`.
