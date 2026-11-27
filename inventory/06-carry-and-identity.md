@@ -141,7 +141,26 @@ have, and does not care that the Macaroon's shell is only water-repellent.
 Submersible bags (YETI, Simms Z) are unnecessary for riding in rain; they only
 matter if the bag itself goes into water.
 
-## Exposure envelope: one hour in a downpour
+## Usage zones (what actually gets used)
+
+Not 12 compartments. Five zones, three zips:
+
+| Zone | Contents | Ulvö 30 | Simms Z 25 |
+|---|---|---|---|
+| Quick access | pouch: sanitiser, tissues, hydration tablets, insect repellent, multi-tool | Side zip pocket | Exterior zip pocket |
+| Laptop | laptop/tablet | 15" sleeve | Internal sleeve |
+| Bottles | bottle + umbrella/Torrentshell | 2 side pockets | 2 side pockets |
+| Secure | cash, cards, keys | Internal mesh zip | Internal zip |
+| Main | clothes, lunch, jacket | Rolltop | Full-face zip |
+
+One small zip pouch for the quick-access items is better than five built-in
+pockets: it keeps them together, moves between bags, and lets the bag stay
+simple. That is why a 4.5 organisation score is enough and a 5.0 compartment
+count is unnecessary.
+
+The Ulvö maps almost exactly to this list with only three zips. The Simms Z does
+the same with one exterior pocket and a full-face main zip, at the cost of zip
+maintenance and the fishing look.
 
 A one-hour ride in heavy rain is roughly 10–20 mm of rain plus wind-driven spray.
 A 10,000 mm laminate with taped seams and a properly rolled top handles that. It
@@ -195,20 +214,17 @@ Something has to give; the question is which.
 
 ## Decision
 
-1. **If brief submersion is acceptable: Simms Dry Creek Z 25** — submersible TRU
-   Zip, 1.0 kg, two bottle pockets, laptop sleeve, 4.6/5 (24), $330. The
-   lightest way to get immersion protection with a laptop. Catches: 25 L, zip
-   maintenance, fishing look. A 35 L version is referenced in reviews; check
-   availability.
-2. **Ulvö 30** — best fit for a one-hour downpour and the cleanest of the set.
-   Taped 10,000 mm main, two bottle pockets, 15" sleeve, 1,040 g, $170.
-   Compromises: 5-year durability estimate, bottle pocket shares space with a zip.
-3. **Ortlieb Commuter 27** — if you will add bottle cages. 0.80 kg, IP64, best
-   waterproof organisation (4.0), 15.4" sleeve. Zero built-in bottles.
-4. **Red Equipment 30** — margin and welded construction, but 1,570 g and a
-   technical look you have already said you do not want.
-5. **Ortlieb Atrack 35** — the organisation king (WPO 4.5, IP67, two bottles),
-   but 1.47 kg and no laptop sleeve.
+1. **Ulvö 30** — the lightest bag that keeps every requirement: 1,040 g, taped
+   10,000 mm, two bottles, 15" sleeve, clean, $170. Compromises: 5-year
+   durability estimate, bottle pocket shares space with a zip.
+2. **Simms Dry Creek Z 25** — 40 g lighter and submersible: 1.0 kg, TRU Zip,
+   two bottles, laptop sleeve, $330. But 25 L, zip maintenance, fishing look.
+3. **Ulvö 23** — 650 g if you drop the two bottle pockets. 23 L, taped, 15"
+   sleeve, clean, ~$140. Carry the bottle inside or add a strap holder.
+4. **Ortlieb Commuter 21** — 707 g, IP64, best device organisation, 15.4"
+   sleeve. Zero bottle pockets.
+5. **Red Equipment 30 / Atrack 35** — out on weight: 1.57 kg and 1.47 kg for
+   capability a one-hour ride does not need.
 
 Submersible bags (YETI, Simms Z) are unnecessary unless the bag goes into water.
 
