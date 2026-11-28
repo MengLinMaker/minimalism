@@ -84,6 +84,26 @@ mostly first-impression or short-term.
 genuine long-term evidence the Ulvö is currently ahead, with a five-year owner
 report. That is still one data point, not proof.
 
+## Proxy models
+
+A smaller sibling is a valid proxy for the **shell, coating and seam**
+construction, but not for hardware, straps or volume-specific wear.
+
+- **Ulvö 23:** same Bergshell 400D and taped seams, on sale since 2019. Reviews
+  found are first-month or first-year; no five-year report. The 30 already has a
+  five-year owner, so the proxy adds little.
+- **Red 12L:** launched recently for kids, so it cannot proxy five years of use.
+  The **Red Original 30L** is the right proxy — same 420D double TPU and welded
+  seams — but the longest tests found are about one year. The v2.0 changed the
+  pockets and organiser more than the shell, so the Original's evidence transfers
+  for construction, not for time.
+- **Ortlieb:** the strongest proxy chain. Panniers and dry bags have ten-year
+  owner reports, and the Commuter uses the same welded PU approach.
+- **Simms:** the Dry Creek line has four-year reports, including the backpack.
+
+Proxies confirm the character of a construction; they do not extend the time
+horizon. Only the Ulvö 30 currently has a five-year owner report.
+
 ## Evidence quality
 
 | | Red 30 | Ulvö 30 |
