@@ -190,7 +190,8 @@ def build():
         Paragraph(
             "Green = improvement, red = regression, grey = unchanged. Price is "
             "inverted. No laptop sleeve is shown as -15 in. Net counts axes, "
-            "unweighted. Life is years to first leak, not to destruction.",
+            "unweighted. Δ Life is structural years to first leak; the main table's "
+            "rain columns are the waterproof years.",
             sub,
         )
     )
@@ -223,7 +224,7 @@ def build():
         return same
 
     ddata = [[Paragraph(x, h) for x in ["Pack", "Δ Vol", "Δ Weight", "Δ Org", "Δ Laptop",
-                                        "Δ Bottles", "Δ Life", "Δ Price", "WP", "Dur", "Net"]]]
+                                        "Δ Bottles", "Δ Life (struct.)", "Δ Price", "WP", "Dur", "Net"]]]
     for row in diff_rows:
         out = [Paragraph(row[0], cell_b)]
         for c, val in enumerate(row[1:], start=1):
