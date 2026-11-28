@@ -59,27 +59,52 @@ hundreds.
 is at least one specific buckle failure. No long-term taped-seam failure reports
 were found.
 
+## Very long term (3+ years)
+
+**Ulvö 30 — the only genuine multi-year owner report found.** Laure Wanders,
+"Fjällräven Ulvö 30 Backpack: An Honest Review" (updated June 2026): owned since
+December 2021, used full-time as a daypack for 2.5 years across Sri Lanka, India,
+Cambodia, Vietnam, Bangladesh, Pakistan, Afghanistan and Tajikistan. Usage
+timeline: 3 months, 6 months, 1 year and 5 years all "excellent condition,
+slightly damaged logo". Heavy rain: contents dry. Caveats from the same review:
+
+- The rear zipper is **not waterproof**, only covered by a Bergshell flap. If it
+  opens the main compartment, it is a long-term leak path worth checking in
+  person.
+- Smaller bottles can fall out of the stretch side pockets.
+- A Reddit thread reports shoulder straps slipping over time; the reviewer had
+  not experienced it.
+
+**Red 30 — no 3+ year reports found.** The Adventure v2.0 is too new. The closest
+is the previous Original 30L, tested by Advnture for almost a year, plus PBO's
+four-month test and the one-month Clipper yacht anecdote. The 195 reviews are
+mostly first-impression or short-term.
+
+**Correction to the earlier conclusion:** on review volume the Red wins; on
+genuine long-term evidence the Ulvö is currently ahead, with a five-year owner
+report. That is still one data point, not proof.
+
 ## Evidence quality
 
 | | Red 30 | Ulvö 30 |
 |---|---|---|
 | Review volume | 195 | a handful |
 | Expert tests | PBO 4 months, Paddler | LFTO |
-| Longest real exposure | 1 month at sea | 3 years daily |
-| Failure reports | weight, no internal zip | buckle snap, seams |
+| Longest real exposure | 1 month at sea | 5 years owner |
+| Failure reports | weight, no internal zip | buckle snap, rear zip |
 | Waterproof test | 20-min submersion | simulated rain |
 
 ## What it means
 
-The Red's durability and waterproofing claims rest on a much larger and more
-varied evidence base, including a submersion test and a month at sea. The Ulvö's
-reputation rests on one expert test and a few owner reports, one of which records
-a buckle failure.
+The Red's durability and waterproofing claims rest on a large but mostly
+short-term evidence base: a submersion test, a four-month expert test, a month at
+sea, and 195 reviews. The Ulvö has fewer reviews but the only five-year owner
+report, with the bag still in excellent condition apart from the logo.
 
-Neither has five-to-ten-year field data. The "10-12 y" and "6-8 y" structural
-estimates remain construction inference. But if durability is the deciding axis,
-the Red is the better-supported bet; the Ulvö's advantage is weight and looks,
-not evidence.
+Neither has five-to-ten-year data across many owners. The "10-12 y" and "6-8 y"
+structural estimates remain construction inference. On durability construction
+the Red is the better bet; on observed longevity the Ulvö currently has the
+better evidence.
 
 ## Sources
 
