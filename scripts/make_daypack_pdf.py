@@ -70,7 +70,7 @@ def build():
     ]
 
     rows = [
-        ["Ulvö 30", "30 L", "1,040 g", "4", "2", "1", "2", '15"', "A$365"],
+        ["Ulvö 30", "30 L", "1,040 g", "4", "2", "1", "2", '15"', "A$320"],
         ["Simms Dry Creek Z 25", "25 L", "1,000 g", "12", "8", "6", "2", '15"', "A$510"],
         ["Red Equipment 30", "30 L", "1,570 g", "10", "6", "4", "2", '15"', "A$199"],
         ["Ortlieb Atrack 35", "35 L", "1,470 g", "12", "6", "4", "2", "None", "A$300"],
@@ -122,7 +122,7 @@ def build():
         Paragraph(
             "<b>Ulvö 30</b> is the closest stock bag to the ideal: Commuter-level "
             "simplicity, plus two bottle pockets and a 15 in sleeve, at 1,040 g and "
-            "A$365. The trade is taped seams: rain margin falls from 4 h to 1 h by "
+            "A$320. The trade is taped seams: rain margin falls from 4 h to 1 h by "
             "year ten.",
             body,
         )

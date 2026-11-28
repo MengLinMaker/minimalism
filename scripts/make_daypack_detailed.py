@@ -119,7 +119,7 @@ def build():
         ["Macaroon Large Cordura (benchmark)", "20 L", "972 g", "0.5", "0.3", "0.1", '15"', "2", "5.0", "1.0", "-", "~A$165", "Benchmark"],
         ["Ortlieb Commuter Daypack City", "27 L", "800 g", "8", "4", "3", '15.4"', "0", "5.0", "4.0", "4.97/5 (36)", "~A$280", "+7 L; -172 g; IP64; 0 bottles; +A$115"],
         ["Osprey Transporter WP 30", "30 L", "855 g", "8", "5", "4", '13"', "0", "3.5", "2.5", "4.5/5 expert", "~A$300", "+10 L; -117 g; 0 bottles; -2 in laptop; +A$135"],
-        ["Fjällräven Ulvö Rolltop 30", "30 L", "1,040 g", "4", "2", "1", '15"', "2", "4.5", "3.0", "4.0/5 expert", "~A$365", "+10 L; +68 g; 2 bottles; -0.5 org; +A$200"],
+        ["Fjällräven Ulvö Rolltop 30", "30 L", "1,040 g", "4", "2", "1", '15"', "2", "4.5", "3.0", "4.0/5 expert", "~A$320", "+10 L; +68 g; 2 bottles; -0.5 org; +A$155"],
         ["Red Equipment Adventure 30", "30 L", "1,570 g", "10", "6", "4", '15"', "2", "4.5", "3.5", "4.8/5 (206)", "~A$199", "+10 L; +598 g; 2 dedicated bottles; +A$34"],
         ["Sea to Summit Big River 30", "30 L", "670 g", "4", "2", "1", "None", "0", "1.0", "0.5", "4.8/5 (84)", "~A$170", "+10 L; -302 g; 0 bottles; -4 org; +A$5"],
         ["Simms Dry Creek Rolltop 30", "30 L", "880 g", "8", "5", "4", "None", "2", "3.0", "2.0", "4.88/5 (17)", "~A$355", "+10 L; -92 g; 2 bottles; -2 org; +A$190"],
@@ -200,7 +200,7 @@ def build():
         ["Macaroon Large Cordura (benchmark)", "-", "-", "-", "-", "-", "-", "-", "=", "=", "-"],
         ["Ortlieb Commuter Daypack City", "+7 L", "-172 g", "0.0", '+0.4"', "-2", "+3 y", "+A$115", "+", "+", "+6 / -2"],
         ["Osprey Transporter WP 30", "+10 L", "-117 g", "-1.5", '-2.0"', "-2", "+2 y", "+A$135", "+", "+", "+5 / -4"],
-        ["Fjällräven Ulvö Rolltop 30", "+10 L", "+68 g", "-0.5", "0.0\"", "0", "0 y", "+A$200", "+", "=", "+2 / -3"],
+        ["Fjällräven Ulvö Rolltop 30", "+10 L", "+68 g", "-0.5", "0.0\"", "0", "0 y", "+A$155", "+", "=", "+2 / -3"],
         ["Red Equipment Adventure 30", "+10 L", "+598 g", "-0.5", "0.0\"", "0", "+2 y", "+A$34", "+", "+", "+4 / -3"],
         ["Sea to Summit Big River 30", "+10 L", "-302 g", "-4.0", '-15"', "-2", "-1 y", "+A$5", "+", "-", "+3 / -6"],
         ["Simms Dry Creek Rolltop 30", "+10 L", "-92 g", "-2.0", '-15"', "0", "+1 y", "+A$190", "+", "+", "+5 / -3"],
@@ -366,7 +366,7 @@ def build():
         "4.6/5 (24), A$510. Catches: 25 L, zip maintenance, fishing look. A 35 L "
         "version is referenced in reviews.",
         "Best clean option for a one-hour downpour: Ulvö 30. Taped 10k, two "
-        "bottles, 15 in laptop, 1,040 g, A$365. Compromises: 5-year estimate, "
+        "bottles, 15 in laptop, 1,040 g, A$320. Compromises: 5-year estimate, "
         "shared bottle/zip pocket.",
         "If you will add bottle cages: Ortlieb Commuter 27. 0.80 kg, IP64, WPO "
         "4.0, 15.4 in sleeve, zero built-in bottles.",
