@@ -1,5 +1,8 @@
 # 06 — Carry & identity
 
+Prices: the PDFs quote AUD RRP (Nov 2026). This working file keeps the original
+research figures where traceability matters.
+
 Containers and the things that prove or grant access.
 
 | Item | Subcategory | State | Qty | Use case | Spec criteria | Options | Ready | Budget | Cadence | Tags | Notes |

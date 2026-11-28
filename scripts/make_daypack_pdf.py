@@ -61,20 +61,21 @@ def build():
         Paragraph("Waterproof daypack shortlist", title),
         Paragraph(
             "Benchmark: Macaroon Large, 20 L. Needs: 25 L+, 15 in laptop, two "
-            "bottle pockets, a one-hour downpour, low weight. Pack names link to "
-            "product pages.",
+            "bottle pockets, a one-hour downpour, low weight. Prices in AUD, RRP "
+            "Nov 2026 (converted where no local RRP). Pack names link to product "
+            "pages.",
             sub,
         ),
         Spacer(1, 6 * mm),
     ]
 
     rows = [
-        ["Ulvö 30", "30 L", "1,040 g", "4", "2", "1", "2", '15"', "$170"],
-        ["Simms Dry Creek Z 25", "25 L", "1,000 g", "12", "8", "6", "2", '15"', "$330"],
-        ["Red Equipment 30", "30 L", "1,570 g", "10", "6", "4", "2", '15"', "$229"],
-        ["Ortlieb Atrack 35", "35 L", "1,470 g", "12", "6", "4", "2", "None", "$195"],
-        ["Ortlieb Commuter 27", "27 L", "800 g", "8", "4", "3", "0", '15.4"', "$180"],
-        ["Macaroon Large", "20 L", "972 g", "0.5", "0.3", "0.1", "2", '15"', "$95"],
+        ["Ulvö 30", "30 L", "1,040 g", "4", "2", "1", "2", '15"', "A$365"],
+        ["Simms Dry Creek Z 25", "25 L", "1,000 g", "12", "8", "6", "2", '15"', "A$510"],
+        ["Red Equipment 30", "30 L", "1,570 g", "10", "6", "4", "2", '15"', "A$199"],
+        ["Ortlieb Atrack 35", "35 L", "1,470 g", "12", "6", "4", "2", "None", "A$300"],
+        ["Ortlieb Commuter 27", "27 L", "800 g", "8", "4", "3", "0", '15.4"', "A$280"],
+        ["Macaroon Large", "20 L", "972 g", "0.5", "0.3", "0.1", "2", '15"', "A$165"],
     ]
 
     data = [
@@ -121,7 +122,7 @@ def build():
         Paragraph(
             "<b>Ulvö 30</b> is the closest stock bag to the ideal: Commuter-level "
             "simplicity, plus two bottle pockets and a 15 in sleeve, at 1,040 g and "
-            "$170. The trade is taped seams: rain margin falls from 4 h to 1 h by "
+            "A$365. The trade is taped seams: rain margin falls from 4 h to 1 h by "
             "year ten.",
             body,
         )
@@ -140,8 +141,8 @@ def build():
     story.append(
         Paragraph(
             "<b>Simms Dry Creek Z 25</b> if you want the zip and immersion: 6 h at "
-            "year ten, 1.0 kg, but 25 L, $330 and a fishing look. <b>Red 30</b> is "
-            "the welded alternative at 1,570 g.",
+            "year ten, 1.0 kg, but 25 L, A$510 and a fishing look. <b>Red 30</b> is "
+            "the welded alternative at 1,570 g and A$199.",
             body,
         )
     )
