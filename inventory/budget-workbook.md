@@ -3,19 +3,22 @@
 The working file is **`inventory/yearly-budget.xlsx`**. A pre-edit backup is at
 **`~/Downloads/Australia yearly budget.backup-2026-12-06.xlsx`**.
 
-The workbook is now five pages:
+The workbook is now seven pages: a detail sheet and a summary sheet for each
+category, plus a total.
 
 | Tab | What it holds |
 |---|---|
-| `Detailed budget` | Consumables and small repeat purchases. Existing sheet. |
-| `Consumables summary` | The original Google-Sheets `QUERY` summary. Kept for reference. |
+| `Consumables` | Repeat purchases: toiletries, cleaning, paper, filters, upkeep. Food is excluded. |
+| `Consumables summary` | Totals by major category and subcategory. |
 | `Wardrobe` | Clothing, footwear and accessories: owned rows plus needs. |
-| `Appliances & furniture` | Old appliance/furniture notes, cleaned up, plus the current tech items. |
-| `Summary` | Combined annual replacement budget, major categories, subcategory budgets, wardrobe status and one-off purchases. |
+| `Wardrobe summary` | Status, subcategory totals and one-off purchases. |
+| `Appliances & furniture` | Old appliance/furniture notes plus current tech items. |
+| `Appliances summary` | Totals by major category and subcategory. |
+| `Total summary` | Adds the category summaries, plus a single Food line. |
 
 ## How the numbers work
 
-Both detail sheets use the same columns:
+The detail sheets use the same columns:
 
 | Column | Meaning |
 |---|---|
@@ -36,7 +39,8 @@ replacement cost and `Need` only for one-off purchases.
 
 ## Status view
 
-The Summary translates the detail statuses into the three practical groups:
+The `Wardrobe summary` translates the detail statuses into the three practical
+groups:
 
 | Summary label | Detail status | Meaning |
 |---|---|---|
@@ -52,16 +56,21 @@ A$1,290 one-off wardrobe cost.
 
 | Source | Annual |
 |---|---:|
-| Consumables | ~A$745 |
-| Wardrobe (Keep + Need) | ~A$1,026 |
-| Appliances & furniture | ~A$1,621 |
-| **Total** | **~A$3,392** |
-| Monthly | ~A$283 |
+| Consumables (non-food) | ~A$745 |
+| Wardrobe (Keep + Need) | ~A$736 |
+| Appliances & furniture | ~A$1,213 |
+| Food (single variable line) | ~A$2,000 |
+| **Total** | **~A$4,694** |
+| Monthly | ~A$391 |
 | Wardrobe one-off needs | ~A$1,290 |
 
-The old `Consumables summary` starts at row 5 and omits the first
-`Detailed budget` row; the new `Summary` sums from row 3, so consumables are
-about A$13 higher than the old tab.
+Food is deliberately a single line, not an itemised category: it is too variable
+to inventory. The category summaries cover the stable products and durables.
+
+The lifespans were stretched from generic intervals to more realistic ownership:
+laptop 7 years, phone 5, clothing 7–10, coats/shoes 10, belts/bags 10–20,
+whitegoods 12. That is why wardrobe and appliances are lower than the earlier
+figures.
 
 ## Corrections captured
 
@@ -81,12 +90,16 @@ about A$13 higher than the old tab.
 - The BOOX Note Air4 C is the old "Notes" line: A$699, five years.
 - Futon mattress and clothes-store prices are still TBD in the appliance sheet.
 
-`scripts/build_budget_workbook.py` rebuilds the `Appliances & furniture` and
-`Summary` tabs from the current workbook. The workbook is edited through the
-XLSX XML rather than openpyxl, because openpyxl drops cached formula values,
-drawings and other parts when re-saving this Google-Sheets export.
+`scripts/build_category_workbook.py` rebuilds the category summary sheets and
+the total, and applies the revised lifespans. `scripts/add_food_line.py` adds the
+single Food line to the total; run it after the category builder. The older
+`scripts/build_budget_workbook.py` is retained as the appliance/summary builder.
+
+The workbook is edited through the XLSX XML rather than openpyxl, because
+openpyxl drops cached formula values, drawings and other parts when re-saving
+this Google-Sheets export.
 
 Formula cells include cached values so previewers that do not calculate formulas
-— VS Code Office Viewer, Quick Look — still show the numbers. If you rebuild the
-appliance or summary tabs with the script, open the workbook once in Excel or
-Numbers and save it to regenerate those cached values.
+— VS Code Office Viewer, Quick Look — still show the numbers. If you rebuild any
+sheet, open the workbook once in Excel or Numbers and save it to regenerate those
+cached values.
