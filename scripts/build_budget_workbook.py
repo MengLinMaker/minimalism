@@ -233,7 +233,7 @@ def build_summary_sheet() -> str:
     ], 20))
     rows.append(row_xml(5, [
         c_str("A5", S_LABEL, "One-off needs"),
-        c_formula("B5", S_CUR, "Wardrobe!H4+'Appliances & furniture'!H4"),
+        c_formula("B5", S_CUR, "Wardrobe!H4+'Appliances & furniture'!B5"),
         c_str("C5", S_LABEL, "Combined monthly"),
         c_formula("D5", S_CUR, 'IFERROR(H4/12,"")'),
         c_str("E5", S_LABEL, "Items tracked"),
@@ -473,6 +473,8 @@ def main() -> None:
                 zout.writestr(name, content_types_xml)
             elif name == "xl/worksheets/sheet4.xml":
                 zout.writestr(name, summary_xml)
+            elif name == "xl/worksheets/sheet5.xml":
+                continue
             else:
                 zout.writestr(name, data)
         zout.writestr("xl/worksheets/sheet5.xml", app_sheet_xml)

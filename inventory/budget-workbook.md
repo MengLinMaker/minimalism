@@ -71,3 +71,8 @@ about A$13 higher than the old tab.
 `Summary` tabs from the current workbook. The workbook is edited through the
 XLSX XML rather than openpyxl, because openpyxl drops cached formula values,
 drawings and other parts when re-saving this Google-Sheets export.
+
+Formula cells include cached values so previewers that do not calculate formulas
+— VS Code Office Viewer, Quick Look — still show the numbers. If you rebuild the
+appliance or summary tabs with the script, open the workbook once in Excel or
+Numbers and save it to regenerate those cached values.
