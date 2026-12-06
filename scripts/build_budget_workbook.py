@@ -11,10 +11,11 @@ from __future__ import annotations
 import os
 import zipfile
 import xml.etree.ElementTree as ET
+from pathlib import Path
 from xml.sax.saxutils import escape
 
-SRC = "/Users/menglinmaker/Downloads/Australia yearly budget.xlsx"
-TMP = "/Users/menglinmaker/Downloads/Australia yearly budget.all.tmp.xlsx"
+SRC = Path(__file__).resolve().parent.parent / "inventory" / "yearly-budget.xlsx"
+TMP = SRC.with_name("yearly-budget.all.tmp.xlsx")
 
 NS_MAIN = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
 NS_R = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"

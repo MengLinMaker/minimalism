@@ -1,7 +1,7 @@
 # Budget workbook
 
-The working file is **`~/Downloads/Australia yearly budget.xlsx`**. A pre-edit
-backup is at **`Australia yearly budget.backup-2026-12-06.xlsx`**.
+The working file is **`inventory/yearly-budget.xlsx`**. A pre-edit backup is at
+**`~/Downloads/Australia yearly budget.backup-2026-12-06.xlsx`**.
 
 The workbook is now five pages:
 
