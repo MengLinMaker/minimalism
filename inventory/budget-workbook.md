@@ -34,6 +34,20 @@ rows are to buy. `Replace` rows are owned but leaving. `Idea` rows are candidate
 and are not budgeted. The Summary counts `Keep + Need` as the planned annual
 replacement cost and `Need` only for one-off purchases.
 
+## Status view
+
+The Summary translates the detail statuses into the three practical groups:
+
+| Summary label | Detail status | Meaning |
+|---|---|---|
+| `Owned` | `Keep` | owned and staying; includes all appliances |
+| `Resell` | `Replace` | owned, but leaving the wardrobe |
+| `Buy` | `Need` | not owned; to buy |
+| `Idea (not committed)` | `Idea` | candidate only; not budgeted |
+
+Current status count: 30 owned, 2 resell, 8 buy, 1 idea. The buy group carries the
+A$1,290 one-off wardrobe cost.
+
 ## Current estimate
 
 | Source | Annual |

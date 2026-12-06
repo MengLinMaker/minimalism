@@ -312,21 +312,35 @@ def build_summary_sheet() -> str:
         c_str("H38", S_LABEL, ""),
     ], 22))
 
-    # Section 3: wardrobe status
-    rows.append(row_xml(40, [c_str("A40", S_HEAD, "3. Wardrobe status")], 22))
+    # Section 3: durable-goods status
+    rows.append(row_xml(40, [c_str("A40", S_HEAD, "3. Status - owned / resell / buy (durable goods)")], 22))
     header3 = ["Status", "Rows", "Annual", "One-off", "Share of annual", "Notes"]
     rows.append(row_xml(41, [c_str(f"{chr(64 + i)}41", S_HEAD, h) for i, h in enumerate(header3, start=1)], 30))
-    for r, (status, note) in enumerate([
-        ("Keep", "Owned; replacement reserve"),
-        ("Need", "To buy"),
-        ("Replace", "Excluded from planned cost"),
-        ("Idea", "Not budgeted"),
+    for r, (label, key, note) in enumerate([
+        ("Owned", "Keep", "Wardrobe Keep + appliances"),
+        ("Resell", "Replace", "Wardrobe Replace"),
+        ("Buy", "Need", "Wardrobe Need"),
+        ("Idea (not committed)", "Idea", "Wardrobe Idea"),
     ], start=42):
         cells = [
-            c_str(f"A{r}", S_STATUS, status),
-            c_formula(f"B{r}", S_QTY, f"COUNTIF(Wardrobe!$O$8:$O$34,$A{r})"),
-            c_formula(f"C{r}", S_BDCUR, f"SUMIFS(Wardrobe!$J$8:$J$34,Wardrobe!$O$8:$O$34,$A{r})"),
-            c_formula(f"D{r}", S_BDCUR, f"SUMIFS(Wardrobe!$Q$8:$Q$34,Wardrobe!$O$8:$O$34,$A{r})"),
+            c_str(f"A{r}", S_STATUS, label),
+            c_formula(
+                f"B{r}", S_QTY,
+                f'COUNTIF(Wardrobe!$O$8:$O$34,"{key}")+'
+                f'COUNTIF(\'Appliances & furniture\'!$O$8:$O$21,"{key}")',
+            ),
+            c_formula(
+                f"C{r}", S_BDCUR,
+                f'SUMIFS(Wardrobe!$J$8:$J$34,Wardrobe!$O$8:$O$34,"{key}")+'
+                f'SUMIFS(\'Appliances & furniture\'!$J$8:$J$21,'
+                f'\'Appliances & furniture\'!$O$8:$O$21,"{key}")',
+            ),
+            c_formula(
+                f"D{r}", S_BDCUR,
+                f'SUMIFS(Wardrobe!$Q$8:$Q$34,Wardrobe!$O$8:$O$34,"{key}")+'
+                f'SUMIFS(\'Appliances & furniture\'!$Q$8:$Q$21,'
+                f'\'Appliances & furniture\'!$O$8:$O$21,"{key}")',
+            ),
             c_formula(f"E{r}", S_PCT, f"IFERROR(C{r}/$C$46,0)"),
             c_str(f"F{r}", S_BODY, note),
         ]
@@ -365,7 +379,8 @@ def build_summary_sheet() -> str:
     note = (
         "Annual figures combine consumables (Detailed budget J), wardrobe planned replacement "
         "(Wardrobe J, Keep+Need), and appliances/furniture (Appliances & furniture J). "
-        "One-off purchases are wardrobe Need only. The old Consumables summary starts at row 5 and "
+        "One-off purchases are wardrobe Need only. Status covers durable goods (wardrobe + appliances); "
+        "consumables are not status-tracked. The old Consumables summary starts at row 5 and "
         "omits the first Detailed budget entry; this Summary sums from row 3. The bag line in the old "
         "appliance notes was not the actual bag; see Wardrobe / Carry & identity."
     )
