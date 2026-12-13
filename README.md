@@ -120,3 +120,22 @@ options | ready | budget | restock cadence | tags | notes
 ```
 
 Only `replace` and `need` can be purchased. Only a purchase creates a new `keep`.
+
+## Examples
+
+`examples/` holds reference models and a category playbook — structures to borrow
+from, not templates to copy. Start with
+[`examples/README.md`](examples/README.md).
+
+- `01` personal inventory and possessions
+- `02` consumables, pack sizes and cadence
+- `03` household budgets, sharing and scaling
+- `04` replacement reserve and total cost of ownership
+- `05` wardrobe and cost per wear
+- `06` merged schema and formulas
+- `07` category playbook (all categories)
+- `sample-rows.csv` — a small worked dataset
+- `sources.md` — curated links
+
+Build the combined PDF with `python3 scripts/build_examples_pdf.py`, or keep it
+updating with `python3 scripts/build_examples_pdf.py --watch`.

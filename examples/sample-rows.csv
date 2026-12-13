@@ -1,0 +1,9 @@
+item,category,subcategory,state,type,sharing,pack_size,price,best_price,annual_usage,lifespan_years,annual_cost,annual_reserve,notes
+Lip balm,Personal care,Consumables,keep,consumable,personal,0.00425,7.45,4.39,0.02,,35.06,,Burt's Bees 4.25g
+Toothpaste,Personal care,Consumables,keep,consumable,personal,0.21,5.00,4.00,0.40,,9.52,,Colgate 210g
+CeraVe 1L,Personal care,Consumables,keep,consumable,personal,1,39.00,26.00,1,,39.00,,Daily Moisturising Lotion
+Sunscreen,Personal care,Consumables,keep,consumable,shared,0.2,15.99,10.75,2,,159.90,,Sensitive Protect 200ml
+Goat milk soap,Personal care,Consumables,keep,consumable,personal,0.2,5.00,5.00,1,,25.00,,200g bar
+Laundry powder,Household,Consumables,keep,consumable,shared,10,69.00,55.00,3,,20.70,,Euca concentrate
+Fridge,Home & household,Appliances,keep,durable,fixed,1,1699,,,,,169.90,Bosch/Mitsubishi
+Jeans,Clothing & footwear,Bottoms,keep,durable,personal,1,150,,,7,,21.43,Replacement reserve
