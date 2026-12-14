@@ -69,7 +69,7 @@ to inventory. The category summaries cover the stable products and durables.
 
 ## Projection model
 
-The annual figures are a theoretical projection, not a cash-flow forecast. Every
+Zero values are hidden in every sheet; blank cells are zero. The annual figures are a theoretical projection, not a cash-flow forecast. Every
 item is annualised as `price ÷ lifespan`; a one-off purchase is expected and is
 spread over the years it will last. The separate one-off columns are kept only
 as reference. The headline totals therefore use annual cost, not one-off cost.
