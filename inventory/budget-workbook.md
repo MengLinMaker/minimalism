@@ -62,10 +62,17 @@ A$1,290 one-off wardrobe cost.
 | Food (single variable line) | ~A$2,400 |
 | **Total** | **~A$5,130 raw / ~A$5,127 paid** |
 | Monthly | ~A$428 raw / ~A$427 paid |
-| One-off needs | ~A$2,290 |
+| One-off reference (not the projection) | ~A$2,290 |
 
 Food is deliberately a single line, not an itemised category: it is too variable
 to inventory. The category summaries cover the stable products and durables.
+
+## Projection model
+
+The annual figures are a theoretical projection, not a cash-flow forecast. Every
+item is annualised as `price ÷ lifespan`; a one-off purchase is expected and is
+spread over the years it will last. The separate one-off columns are kept only
+as reference. The headline totals therefore use annual cost, not one-off cost.
 
 One-off needs include the wardrobe need list (~A$1,290) and the all-in phone budget
 (A$1,000: phone, case, screen protectors, minor accessories and repair reserve). The old Oppo Find X2 Pro is marked
