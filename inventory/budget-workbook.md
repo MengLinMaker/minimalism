@@ -57,11 +57,11 @@ A$1,290 one-off wardrobe cost.
 | Source | Annual |
 |---|---:|
 | Consumables (non-food) | ~A$767 |
-| Wardrobe (Keep + Need) | ~A$747 |
+| Wardrobe (Keep + Need) | ~A$750 (raw) |
 | Appliances & furniture | ~A$1,213 |
 | Food (single variable line) | ~A$2,400 |
-| **Total** | **~A$5,127** |
-| Monthly | ~A$427 |
+| **Total** | **~A$5,130 raw / ~A$5,127 paid** |
+| Monthly | ~A$428 raw / ~A$427 paid |
 | One-off needs | ~A$2,290 |
 
 Food is deliberately a single line, not an itemised category: it is too variable
@@ -100,7 +100,8 @@ figures.
 - The phone line is an all-in A$1,000 budget: Galaxy A57 or similar, case, screen
   protectors, minor accessories and a repair reserve. The broken Oppo Find X2 Pro
   is `Replace` / recycle.
-- The Skilhunt EC200 torch is owned (`Keep`): A$107 including battery, 10 years.
+- The Skilhunt EC200 torch is owned (`Keep`): raw A$140, paid A$107 including
+  battery, 10 years. Both figures are kept so the replacement price is visible.
 - Futon mattress and clothes-store prices are still TBD in the appliance sheet.
 
 `scripts/build_category_workbook.py` rebuilds the category summary sheets and
