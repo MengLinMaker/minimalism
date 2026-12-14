@@ -56,16 +56,26 @@ A$1,290 one-off wardrobe cost.
 
 | Source | Annual |
 |---|---:|
-| Consumables (non-food) | ~A$745 |
-| Wardrobe (Keep + Need) | ~A$736 |
+| Consumables (non-food) | ~A$767 |
+| Wardrobe (Keep + Need) | ~A$750 |
 | Appliances & furniture | ~A$1,213 |
-| Food (single variable line) | ~A$2,000 |
-| **Total** | **~A$4,694** |
-| Monthly | ~A$391 |
-| Wardrobe one-off needs | ~A$1,290 |
+| Food (single variable line) | ~A$2,400 |
+| **Total** | **~A$5,130** |
+| Monthly | ~A$428 |
+| One-off needs | ~A$2,430 |
 
 Food is deliberately a single line, not an itemised category: it is too variable
 to inventory. The category summaries cover the stable products and durables.
+
+One-off needs include the wardrobe need list (~A$1,290), the all-in phone budget
+(A$1,000: phone, case, screen protectors, minor accessories and repair reserve)
+and the Skilhunt EC200 torch (A$140). The old Oppo Find X2 Pro is marked
+`Replace`; repair is not recommended.
+
+The lifespans were stretched from generic intervals to more realistic ownership:
+laptop 7 years, phone 5, clothing 7–10, coats/shoes 10, belts/bags 10–20,
+whitegoods 12. That is why wardrobe and appliances are lower than the earlier
+figures.
 
 The lifespans were stretched from generic intervals to more realistic ownership:
 laptop 7 years, phone 5, clothing 7–10, coats/shoes 10, belts/bags 10–20,
@@ -88,6 +98,10 @@ figures.
 - The old appliance note's bag (Fjällräven Raven 28L) is not the actual bag; the
   real bag lives in `Wardrobe` / `Carry & identity`.
 - The BOOX Note Air4 C is the old "Notes" line: A$699, five years.
+- The phone line is an all-in A$1,000 budget: Galaxy A57 or similar, case, screen
+  protectors, minor accessories and a repair reserve. The broken Oppo Find X2 Pro
+  is `Replace` / recycle.
+- The Skilhunt EC200 torch is a `Buy` accessory: A$140, 10 years.
 - Futon mattress and clothes-store prices are still TBD in the appliance sheet.
 
 `scripts/build_category_workbook.py` rebuilds the category summary sheets and
