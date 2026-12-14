@@ -18,7 +18,7 @@ category, plus a total.
 
 ## How the numbers work
 
-The detail sheets use the same columns:
+The `Consumables` and `Wardrobe` detail sheets use the same A–M layout: header row 1, data from row 2, currency, annual quantity and yearly cost. `Wardrobe` adds lifespan, status and notes; its qty-to-buy and one-off columns are hidden reference columns. Its summary lives on the separate `Wardrobe summary` sheet.
 
 | Column | Meaning |
 |---|---|
