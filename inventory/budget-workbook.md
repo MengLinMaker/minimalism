@@ -11,77 +11,72 @@ category, plus a total.
 | `Consumables` | Repeat purchases: toiletries, cleaning, paper, filters, upkeep. Food is excluded. |
 | `Consumables summary` | Totals by major category and subcategory. |
 | `Wardrobe` | Clothing, footwear and accessories: owned rows plus needs. |
-| `Wardrobe summary` | Status, subcategory totals and one-off purchases. |
+| `Wardrobe summary` | Buy/resell/owned movement and subcategory totals. |
 | `Appliances & furniture` | Old appliance/furniture notes plus current tech items. |
 | `Appliances summary` | Totals by major category and subcategory. |
 | `Total summary` | Adds the category summaries, plus a single Food line. |
 
 ## How the numbers work
 
-The `Consumables` and `Wardrobe` detail sheets use the same A–M layout: header row 1, data from row 2, currency, annual quantity and yearly cost. `Wardrobe` adds lifespan, status and notes; its qty-to-buy and one-off columns are hidden reference columns. Its summary lives on the separate `Wardrobe summary` sheet.
+`Consumables` is a flow model: quantity is package size or usage, and annual
+quantity is how much is consumed per year.
+
+`Wardrobe` is a stock model. The three quantity columns sit together:
 
 | Column | Meaning |
 |---|---|
-| `F` | Target quantity |
-| `G` | Price for that quantity |
+| `F` | Target qty |
+| `G` | Owned qty |
+| `H` | Diff qty = `F - G` |
+| `I` | Price (unit) |
+| `J` | Annual units = `F / N` |
+| `K` | Yearly cost = `I * J` |
+| `L` | Discounted (unit) |
+| `M` | Yearly discounted |
 | `N` | Lifespan in years |
-| `H` | Unit price = `G / F` |
-| `I` | Annual units = `F / N` |
-| `J` | Yearly cost = `H * I` |
-| `O` | `Keep`, `Need`, `Replace` or `Idea` |
-| `P` | Quantity still to buy |
-| `Q` | One-off cost = unit price × quantity to buy |
+| `O` | Notes (hidden reference) |
 
-`Keep` rows are owned and staying; their `J` is the replacement reserve. `Need`
-rows are to buy. `Replace` rows are owned but leaving. `Idea` rows are candidates
-and are not budgeted. The Summary counts `Keep + Need` as the planned annual
-replacement cost and `Need` only for one-off purchases.
+`Diff +2` means buy 2. `Diff -1` means get rid of 1. `Diff 0` means correct.
+Annual cost uses **target qty**, so resell rows naturally drop to zero.
 
-## Status view
+## Movement view
 
-The `Wardrobe summary` translates the detail statuses into the three practical
-groups:
+The `Wardrobe summary` derives the movement buckets from `Diff`:
 
-| Summary label | Detail status | Meaning |
-|---|---|---|
-| `Owned` | `Keep` | owned and staying; includes all appliances |
-| `Resell` | `Replace` | owned, but leaving the wardrobe |
-| `Buy` | `Need` | not owned; to buy |
-| `Idea (not committed)` | `Idea` | candidate only; not budgeted |
+| Summary label | Meaning |
+|---|---|
+| `Buy` | `Diff > 0`; units to buy |
+| `Resell` | `Diff < 0`; units to get rid of |
+| `Owned` | `Diff = 0`; units in the plan |
 
-Current status count: 30 owned, 2 resell, 8 buy, 1 idea. The buy group carries the
-A$1,290 one-off wardrobe cost.
+Current movement: 30 buy units, 2 resell units, 25 owned units; planned annual
+A$750.02 across 28 rows.
 
 ## Current estimate
 
 | Source | Annual |
 |---|---:|
 | Consumables (non-food) | ~A$767 |
-| Wardrobe (Keep + Need) | ~A$750 (raw) |
+| Wardrobe | ~A$750 (raw) |
 | Appliances & furniture | ~A$1,213 |
 | Food (single variable line) | ~A$2,400 |
 | **Total** | **~A$5,130 raw / ~A$5,127 paid** |
 | Monthly | ~A$428 raw / ~A$427 paid |
-| One-off reference (not the projection) | ~A$2,290 |
 
 Food is deliberately a single line, not an itemised category: it is too variable
 to inventory. The category summaries cover the stable products and durables.
 
 ## Projection model
 
-Zero values are hidden in every sheet; blank cells are zero. The annual figures are a theoretical projection, not a cash-flow forecast. Every
-item is annualised as `price ÷ lifespan`; a one-off purchase is expected and is
-spread over the years it will last. The separate one-off columns are kept only
-as reference. The headline totals therefore use annual cost, not one-off cost.
+Zero values are hidden in every sheet; blank cells are zero. The annual figures
+are a theoretical projection, not a cash-flow forecast. Every item is annualised
+as `price ÷ lifespan`; a one-off purchase is expected and is spread over the
+years it will last. The headline totals therefore use annual cost, not one-off
+cost.
 
-One-off needs include the wardrobe need list (~A$1,290) and the all-in phone budget
-(A$1,000: phone, case, screen protectors, minor accessories and repair reserve). The old Oppo Find X2 Pro is marked
-`Replace`; repair is not recommended.
-
-The lifespans were stretched from generic intervals to more realistic ownership:
-laptop 7 years, phone 5, clothing 7–10, coats/shoes 10, belts/bags 10–20,
-whitegoods 12. That is why wardrobe and appliances are lower than the earlier
-figures.
+The phone budget is all-in at A$1,000: phone, case, screen protectors, minor
+accessories and repair reserve. The old Oppo Find X2 Pro is replaced; repair is
+not recommended.
 
 The lifespans were stretched from generic intervals to more realistic ownership:
 laptop 7 years, phone 5, clothing 7–10, coats/shoes 10, belts/bags 10–20,
