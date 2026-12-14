@@ -62,14 +62,13 @@ A$1,290 one-off wardrobe cost.
 | Food (single variable line) | ~A$2,400 |
 | **Total** | **~A$5,130** |
 | Monthly | ~A$428 |
-| One-off needs | ~A$2,430 |
+| One-off needs | ~A$2,290 |
 
 Food is deliberately a single line, not an itemised category: it is too variable
 to inventory. The category summaries cover the stable products and durables.
 
-One-off needs include the wardrobe need list (~A$1,290), the all-in phone budget
-(A$1,000: phone, case, screen protectors, minor accessories and repair reserve)
-and the Skilhunt EC200 torch (A$140). The old Oppo Find X2 Pro is marked
+One-off needs include the wardrobe need list (~A$1,290) and the all-in phone budget
+(A$1,000: phone, case, screen protectors, minor accessories and repair reserve). The old Oppo Find X2 Pro is marked
 `Replace`; repair is not recommended.
 
 The lifespans were stretched from generic intervals to more realistic ownership:
@@ -101,7 +100,7 @@ figures.
 - The phone line is an all-in A$1,000 budget: Galaxy A57 or similar, case, screen
   protectors, minor accessories and a repair reserve. The broken Oppo Find X2 Pro
   is `Replace` / recycle.
-- The Skilhunt EC200 torch is a `Buy` accessory: A$140, 10 years.
+- The Skilhunt EC200 torch is owned (`Keep`): A$140, 10 years.
 - Futon mattress and clothes-store prices are still TBD in the appliance sheet.
 
 `scripts/build_category_workbook.py` rebuilds the category summary sheets and
