@@ -3,6 +3,24 @@
 Succinct record of purchase research and why an item was accepted or declined.
 Newest first.
 
+## 2026-12-28 — Braun Series 3 replacement head 32S (ready)
+
+- **Context:** owned Braun Series 3 shaver needs a new foil-and-cutter cassette; Braun recommends replacing the head every 18 months. This is a consumable for a `keep` item, not a new shaver.
+- **Fit confirmed:** shaver takes **32S** (silver Series 3/ProSkin cassette); 32B is the same fit in black.
+- **Fit check first:** the Series 3 head code changed across models and generations. Read the part number moulded on the old cassette (or the model/type number on the shaver) before ordering; do not choose by the "Series 3" name or colour alone.
+  - **21B (black):** Braun lists 300s, 300TS, 301s, 301BT, 302s, plus type 5415 models (320r-4, 320s-4, 330s-4, 320s-5, 330s-5, 3000s, 3020s, 3030s, 3000BT, CruZer5).
+  - **32B (black) / 32S (silver):** same fit, colour only. Braun lists 310TS, 340s-4/-5, 345s-4/-5, 3000s, 3010/3010BT/3010s, CruZer6, 390cc-4/-5, 3090cc, plus the type 5415 group; Shaver Shop lists 32S for 300, 320-3, 330-3, 340-3, 380, 390cc.
+  - **Rule:** if the old cassette says 21B, buy 21B; if it says 32B or 32S, match that code (32B/32S differ only in colour). If unmarked, check the model/type number against Braun's list.
+- **Options (AUD, checked Dec 2026):**
+  - **Genuine 21B:** ~A$34–37 on Amazon AU (A$34.20 FitMatch 26 Oct; A$34.90 mid-Dec; low A$13.90 in Jun).
+  - **Genuine 32B:** ~A$31–51 on Amazon AU (A$30.70 FitMatch 26 Oct; A$50.63 Home2Have/Amazon AU listing).
+  - **Genuine 32S:** Amazon AU from ~A$24–33 (FitMatch A$24.22 on 26 Oct; Above The Collar A$29), Shaver Shop A$44.10 online (10% off RRP A$49) / ~A$32.99 via its eBay store, MR Shaver A$49.95, JB Hi-Fi A$59. The Shaver Shop AU search lists 32S only, not 21B/32B.
+  - **Compatible/aftermarket 21B/32B/32S:** ~A$15–32 (Amazon AU, eBay, Kogan). Mixed fit/comfort reports and tolerances; the saving over an 18-month head is not worth the risk.
+  - **Avoid:** old 30B/31B cassettes (they fit 5000/6000/7000-series bodies, not current Series 3), listings without the exact model/type list, and imports without AU returns.
+  - **Listing check:** eBay AU item 358477220251 ("Braun-Series 3-Electric Shaver Replacement Head, ProSkin Electric Shavers Black") is the wrong part (black 32B) and **not original** — its item specifics list **Brand: Unbranded**, the title is keyword-stuffed with a stray backtick, and the "Made in Germany" line is copied Braun marketing copy. Genuine listings name Braun as brand and give the part code (21B/32B/32S).
+- **Why genuine:** genuine is ~A$20 more per 18 months (~A$1/month) and avoids loose-cassette, pulling and irritation risk. A genuine 32S at A$24–44 is roughly 20–35% of the A$129 Shaver Shop Series 3 Wet & Dry, so the swap stays under the half-price repair threshold — keep the shaver.
+- **Status:** ready; buy genuine Braun 32S (silver). Avoid the Unbranded eBay listing.
+
 ## 2026-12-27 — Sun cap and sun sleeves (shortlisted)
 
 - **Context:** bike commute + standalone use; Melbourne UV; weather profile added at `inventory/clothing-weather-profile.md`. All climate modes covered; no open gear gaps. Umbrella chosen: Balios auto open/close.
