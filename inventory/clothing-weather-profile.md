@@ -4,6 +4,8 @@ Working reference for the wardrobe. The point is not to own a different outfit p
 city; it is to know the climate envelope each place creates, then cover it with the
 fewest layers that combine.
 
+Colour and outfit palette: [Clothing colour profile](clothing-colour-profile.md).
+
 Rule of thumb:
 
 - **Where I live** — profile fully; this sets the core wardrobe.

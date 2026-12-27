@@ -49,19 +49,19 @@ The `Wardrobe summary` derives the movement buckets from `Diff`:
 | `Resell` | `Diff < 0`; units to get rid of |
 | `Owned` | `Diff = 0`; units in the plan |
 
-Current movement: 30 buy units, 2 resell units, 25 owned units; planned annual
-A$750.02 across 28 rows.
+Current movement: 29 buy units, 2 resell units, 25 owned units; planned annual
+A$742.02 across 28 rows.
 
 ## Current estimate
 
 | Source | Annual |
 |---|---:|
 | Consumables (non-food) | ~A$767 |
-| Wardrobe | ~A$750 (raw) |
+| Wardrobe | ~A$742 (raw) |
 | Appliances & furniture | ~A$1,213 |
 | Food (single variable line) | ~A$2,400 |
-| **Total** | **~A$5,130 raw / ~A$5,127 paid** |
-| Monthly | ~A$428 raw / ~A$427 paid |
+| **Total** | **~A$5,122 raw / ~A$5,119 paid** |
+| Monthly | ~A$427 raw / ~A$426 paid |
 
 Food is deliberately a single line, not an itemised category: it is too variable
 to inventory. The category summaries cover the stable products and durables.
@@ -85,6 +85,9 @@ figures.
 
 ## Corrections captured
 
+- The polo slot is **Uniqlo AIRism Cotton Pique** (standard or Full Open):
+  target 2 (off-white/ecru + olive/dark green/natural), owned 1, buy 1; no
+  merino, linen, DRY-EX or blue-led polos.
 - The Anvil Hide Oak Bark belt is the benchmark; the Minimum Co belt is
   secondary and is replaced only when it fails.
 - Kmart dark blue and black jeans replace the planned A$150 dress jean; one
