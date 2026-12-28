@@ -159,7 +159,7 @@ Remaining items are optional, deferred, or declined.
 | Need | Current / planned | Status | Notes |
 |---|---|---|---|
 | Melbourne rain/wind | Torrentshell 3L | Covered | Umbrella chosen: **Balios auto open/close** |
-| Summer heat / UV | Tees, polos, shorts | Covered | **Sun cap selected: Surblue Neck Face Flap cap** (~A$27, light grey; semi-brim, ~26 cm neck flap, removable mesh face mask; use cap + neck flap for cycling, face mask optional). Waterproof not needed |
+| Summer heat / UV | Tees, polos, shorts | Covered | **Sun cap selected: Surblue Neck Face Flap cap** (~A$27, sage/olive green preferred, light grey fallback; semi-brim, ~26 cm neck flap, removable mesh face mask; use cap + neck flap for cycling, face mask optional). Waterproof not needed |
 | Melbourne winter | Pea coat, 2 sweaters, scarf | Covered | **Beanie declined**; **gloves optional/undecided** |
 | Cool-change layer | Sweaters, Raven candidate | Covered | Raven replaces motorcycle jacket unless riding |
 | Quick-dry / humid / swim | Tees, shorts, runners | Covered | **Tees deferred** (Uniqlo Dry EX polo candidate); **no swimwear** — Dry EX is enough |
@@ -182,7 +182,7 @@ still cover only the arms — face/neck/legs need cap + sunscreen.
 
 ### Sun cap research (wear with or without helmet)
 
-**Selected (2026-12-28): Surblue Neck Face Flap Outdoor Cap — light grey, ~A$27.**
+**Selected (2026-12-28): Surblue Neck Face Flap Outdoor Cap — sage/olive green (light grey fallback), ~A$27.**
 Semi-brim (~10–11 cm), removable ~20 cm mesh face mask, ~26 cm neck flap, chin
 strap, 4.4★/~988 ratings. Use cap + neck flap for cycling; face mask is optional
 for extreme UV/off-bike (mesh is not reliable primary UV protection). Appears
