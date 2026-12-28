@@ -158,8 +158,8 @@ Remaining items are optional, deferred, or declined.
 
 | Need | Current / planned | Status | Notes |
 |---|---|---|---|
-| Melbourne rain/wind | Torrentshell 3L | Covered | Umbrella chosen: **Balios auto open/close** |
-| Summer heat / UV | Tees, polos, shorts | Covered | **Sun cap selected: Surblue Neck Face Flap cap** (~A$27, sage/olive green preferred, light grey fallback; semi-brim, ~26 cm neck flap, removable mesh face mask; use cap + neck flap for cycling, face mask optional). Waterproof not needed |
+| Melbourne rain/wind | Torrentshell 3L | Covered | Off-bike/travel umbrella shortlisted: **Balios double canopy** — good compact pick but heavier/larger (15.5 oz, 14 in), inverts ~25 mph; see [Balios note](../research/2026/2026-12-28-umbrella-balios.md) |
+| Summer heat / UV | Tees, polos, shorts | Covered | **Sun cap selected: [Surblue Neck Face Flap cap](https://www.amazon.com.au/dp/B0727W6J99)** (~A$27, sage/olive green preferred, light grey fallback; semi-brim, ~26 cm neck flap, removable mesh face mask; use cap + neck flap for cycling, face mask optional). Waterproof not needed. **Sunglasses gap:** Bollé tinted Cat 3 shortlisted ([note](../research/2026/2026-12-28-sunglasses-bolle.md)) |
 | Melbourne winter | Pea coat, 2 sweaters, scarf | Covered | **Beanie declined**; **gloves optional/undecided** |
 | Cool-change layer | Sweaters, Raven candidate | Covered | Raven replaces motorcycle jacket unless riding |
 | Quick-dry / humid / swim | Tees, shorts, runners | Covered | **Tees deferred** (Uniqlo Dry EX polo candidate); **no swimwear** — Dry EX is enough |

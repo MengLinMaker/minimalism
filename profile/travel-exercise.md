@@ -24,8 +24,10 @@ a place, not a separate session to schedule.
 | R1 | Sunscreen for exposed skin on long outdoor days | must | Broad-spectrum SPF50+, owned and restocked for regular use | Nivea Sun Protect & Moisture SPF50+ 1L | Covered |
 | R2 | UV hat for face, neck and ears, on the bike and on foot | must | Light-coloured UPF fabric; brim plus neck/ear flap; soft low crown that fits under a helmet; secure in wind | Surblue Neck Face Flap cap (light grey) | Selected — buy; fit-test with helmet |
 | R3 | Arm UV cover without constant sunscreen reapplication | should | UPF50+ light-coloured sleeves that stay up; arms only | Uniqlo Arm Cover / SP Arms shortlisted | Optional — deferred |
+| R3b | Eye UV cover for riding/walking/travel | should | 100% UV, Cat 3 tinted grey/brown, low-profile frame, secure on bike | Bollé Merit TNS / Holman photochromic shortlisted | Gap — model/fit to choose |
 | R4 | Rain shell for walking and riding | must | Packable, wind- and rain-proof, hooded | Patagonia Torrentshell 3L | Covered |
 | R5 | Footwear for mixed walking and riding days | should | Comfortable on foot for a full day; works on flat pedals | Asics GT-2000 | Covered |
+| R6 | Waterproof day carry for bike commute, laptop and travel days | must | 27–30 L rolltop, welded or taped coated fabric, no zipped main compartment, two external bottle pockets, padded 15"+ laptop sleeve, 5-year+ warranty | Fjällräven Ulvö Rolltop 30 | Covered — bought ~A$200; fit-test bottles + run 1-hour rain test |
 
 Status: `covered` (owned), `selected` (chosen, not yet bought), `gap`,
 `optional`.
@@ -49,5 +51,5 @@ Status: `covered` (owned), `selected` (chosen, not yet bought), `gap`,
 - Travel-size sunscreen or decant from the 1L Nivea bottle?
 - Sun sleeves now, or wait until a long sun-exposed ride/walk shows they are
   needed?
-- Day carry on foot and bike: is one bag enough, or does a travel-use daypack
-  deserve a `carry: travel` requirement?
+- Day carry on foot and bike: resolved — Fjällräven Ulvö Rolltop 30 covers bike
+  commute and travel day carry; no separate travel daypack.

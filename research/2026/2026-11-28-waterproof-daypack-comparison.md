@@ -3,8 +3,8 @@ date: 2026-11-28
 title: "Waterproof daypack comparison"
 category: "Carry & identity"
 item: "Waterproof daypack"
-status: "shortlisted"
-verdict: "Ulvö 30 top pick (~$170, 1.04 kg, 2 bottles, 15\" sleeve); Red 30 has stronger construction evidence but weighs 1.57 kg."
+status: "selected"
+verdict: "Fjällräven Ulvö Rolltop 30 bought (~A$200); 30 L, 1.04 kg, two bottle pockets, 15\" sleeve."
 tags: [daypack, waterproof, rolltop, comparison, shortlist, red-equipment, fjallraven, ortlieb, simms]
 related: ["research/2026/2026-11-28-daypack-evidence-red-30-vs-ulvo-30.md"]
 ---
@@ -14,12 +14,11 @@ related: ["research/2026/2026-11-28-daypack-evidence-red-30-vs-ulvo-30.md"]
 Prices: the PDFs quote AUD RRP (Nov 2026). Reviews and durability evidence are
 in the [evidence note](2026-11-28-daypack-evidence-red-30-vs-ulvo-30.md).
 
-**Inventory target:** `Waterproof daypack` · Bags · `need` · qty 1 · bike
-commute in rain, laptop, errands · 27–30 L, rolltop, welded or taped coated
-fabric, no zipped main compartment, two external bottle pockets, padded 15"+
-laptop sleeve, bike light loop, 5-year+ warranty · options: Fjällräven Ulvö 30 ·
-Ortlieb Atrack 35 · Simms Dry Creek 30 · `ready: no` · budget 150–350 · tags:
-`carry: daily`.
+**Outcome:** **Fjällräven Ulvö Rolltop 30 bought (~A$200).** Replaces the
+Macaroon Large for rain/bike commute and covers travel day carry. Owned 1;
+replacement price ~A$200 over 10 years (~A$20/yr) in the Wardrobe workbook.
+Still fit-test bottles + stuffed Torrentshell and run the 1-hour rain test
+within the return window.
 
 ## Benchmark: Doughnut Macaroon Large Cordura
 

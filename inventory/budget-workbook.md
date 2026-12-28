@@ -49,19 +49,19 @@ The `Wardrobe summary` derives the movement buckets from `Diff`:
 | `Resell` | `Diff < 0`; units to get rid of |
 | `Owned` | `Diff = 0`; units in the plan |
 
-Current movement: 29 buy units, 2 resell units, 25 owned units; planned annual
-A$742.02 across 28 rows.
+Current movement: 30 buy units, 2 resell units, 26 owned units; planned annual
+A$767.42 across 30 rows.
 
 ## Current estimate
 
 | Source | Annual |
 |---|---:|
-| Consumables (non-food) | ~A$767 |
-| Wardrobe | ~A$742 (raw) |
+| Consumables (non-food) | ~A$787 |
+| Wardrobe | ~A$767 |
 | Appliances & furniture | ~A$1,213 |
 | Food (single variable line) | ~A$2,400 |
-| **Total** | **~A$5,122 raw / ~A$5,119 paid** |
-| Monthly | ~A$427 raw / ~A$426 paid |
+| **Total** | **~A$5,167 raw** |
+| Monthly | ~A$431 raw |
 
 Food is deliberately a single line, not an itemised category: it is too variable
 to inventory. The category summaries cover the stable products and durables.
@@ -88,6 +88,9 @@ figures.
 - The polo slot is **Uniqlo AIRism Cotton Pique** (standard or Full Open):
   target 2 (off-white/ecru + olive/dark green/natural), owned 1, buy 1; no
   merino, linen, DRY-EX or blue-led polos.
+- The **Fjällräven Ulvö Rolltop 30** is owned (~A$200); the **Surblue** sun cap
+  is selected to buy; the **Braun 32S** head is a tracked consumable. Sunglasses
+  and Balios umbrella remain shortlisted, not budgeted.
 - The Anvil Hide Oak Bark belt is the benchmark; the Minimum Co belt is
   secondary and is replaced only when it fails.
 - Kmart dark blue and black jeans replace the planned A$150 dress jean; one
@@ -100,7 +103,11 @@ figures.
   Fjällräven Raven is the everyday candidate.
 - The Torrentshell is the rain shell benchmark.
 - The old appliance note's bag (Fjällräven Raven 28L) is not the actual bag; the
-  real bag lives in `Wardrobe` / `Carry & identity`.
+  real bag is the owned Cordura bag plus the **Fjällräven Ulvö Rolltop 30**
+  daypack (bought ~A$200), both in `Wardrobe`.
+- Added the **Surblue Neck Face Flap cap** (A$27, buy) and **Ulvö Rolltop 30**
+  (owned, A$200) to `Wardrobe`; added a genuine **Braun 32S shaver head**
+  (A$28.83 × 2/3 per year = A$19.22/yr) to `Consumables`.
 - The BOOX Note Air4 C is the old "Notes" line: A$699, five years.
 - The phone line is an all-in A$1,000 budget: Galaxy A57 or similar, case, screen
   protectors, minor accessories and a repair reserve. The broken Oppo Find X2 Pro

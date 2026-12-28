@@ -4,7 +4,7 @@ title: "Daypack evidence: Red 30 vs Ulvö 30"
 category: "Carry & identity"
 item: "Waterproof daypack"
 status: "info"
-verdict: "Red wins on review volume and construction; Ulvö has the only 5-year owner report; both remain need."
+verdict: "Red wins on review volume and construction; Ulvö has the only 5-year owner report; Ulvö bought (~A$200)."
 tags: [daypack, waterproof, durability, evidence, red-equipment, fjallraven]
 related: ["research/2026/2026-11-28-waterproof-daypack-comparison.md"]
 ---
