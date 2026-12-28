@@ -140,6 +140,12 @@ from, not templates to copy. Start with
 Build the combined PDF with `python3 scripts/build_examples_pdf.py`, or keep it
 updating with `python3 scripts/build_examples_pdf.py --watch`.
 
+## Profile
+
+Goals, constraints and derived requirements live in [`profile/`](profile/README.md).
+The profile is the brief an item is tested against; inventory holds the current
+answer and research holds the reasoning.
+
 ## Research
 
 Purchase research and reasoning history lives in [`research/`](research/README.md),
