@@ -4,23 +4,26 @@ title: "Sun cap and sun sleeves"
 category: "Clothing & footwear"
 item: "Sun cap / sun sleeves"
 status: "selected"
-verdict: "Surblue Neck Face Flap cap selected (~A$27); buy; use cap + neck flap for cycling, face mask optional. Sun sleeves optional."
+verdict: "Surblue Neck Face Flap cap selected (sage/olive, ~A$27); buy; use cap + neck flap for cycling, face mask optional. Sun sleeves optional."
 tags: [sun-protection, cycling, cap, sleeves, amazon, face-cover]
 related: ["profile/clothing-weather-profile.md"]
 ---
 
 # Sun cap and sun sleeves
 
-## 2026-12-28 update — Amazon face-cover cap research; Surblue selected
+## 2026-12-28 update — Amazon/Uniqlo/Decathlon research; Surblue selected
 
-- **Requirement shift:** cap/semi-brim (no wide bucket brim), front face cover desirable, long neck flap, good review history, practical for cycling. Face cover is optional rather than strict.
-- **Selected:** **Surblue Neck Face Flap Outdoor Cap**, light grey, ~**A$27** on Amazon AU. ~10–11 cm semi-brim, removable ~20 cm **mesh** face mask, ~26 cm neck flap, chin strap, quick-dry polyester, one size 56–60 cm, **4.4★ / ~988 ratings**. Appears to be the same OEM pattern as Connectyle B09ZVK6XGX (4.5★/245), but Surblue has the larger review base and better colour choice.
-- **Use:** cap + solid neck flap for cycling; mesh face mask only for extreme UV/walking/off-bike. Mesh is breathable but not reliable primary UV protection; use sunscreen/sunglasses on exposed face.
-- **Amazon shortlist:** Surblue (selected); ELLEWIN B07CV5R6WG (4.4★/3,269, mesh face + neck, long cap brim); Connectyle B09ZVK6XGX (4.5★/245, same pattern as Surblue); Jormatt B07K2F27HK (4.3★/1,379, ~7.1 cm brim, ~25 cm neck flap); CRISTGEE B087632CRL (4.2★/1.3K, ~8.3 cm brim, budget backup).
-- **Premium fallback:** Solbari Ultimate Sun Hat UPF50+ (~A$60–89; 7 cm brim, side panels press-stud for chin/mouth, ~21.5–22 cm rear, wicking band; reportedly works under helmet). Better fit/helmet compatibility, but 3× price and no hygiene returns; revisit only if Surblue disappoints.
-- **Rejected:** wide-brim buckets (Bassdash, FLYEARTH, Jormatt B0876Z9NVT); AIMALL B0C1BXBY1M (only 4 reviews); KXF B0HDCHV5XK visor (~2 reviews, less scalp coverage); mesh face as primary UV protection; Solbari at full price.
-- **Caveats:** cheap hat bad reviews are mostly fit/face-panel/flimsy-material complaints, not UV; buy with free returns and test mask gaps, flap length, chin strap and glasses fogging.
-- **Status:** selected; buy Surblue light grey. No purchase recorded yet. Sun sleeves remain optional/deferred.
+- **Requirement shift:** cap/semi-brim (no wide bucket brim), front face cover desirable but optional, long neck flap, chin security, good review history, practical for cycling and general use.
+- **Selected:** **Surblue Neck Face Flap Outdoor Cap**, **sage/olive green preferred** (light grey fallback), ~**A$27** on [Amazon AU](https://www.amazon.com.au/dp/B0727W6J99). ~10–11 cm semi-brim, removable ~20 cm **mesh** face mask, ~26 cm neck flap, chin strap, quick-dry polyester, one size 56–60 cm, **4.4★ / ~988 ratings**. Appears to be the same OEM pattern as Connectyle B09ZVK6XGX (4.5★/245), but Surblue has the larger review base and colour choice.
+- **Why Surblue:** chin strap + long neck flap + optional face cover + semi-brim + detachable/convertible. Use cap + solid neck flap for cycling; mesh face mask only for extreme UV/off-bike. Mesh over hair is acceptable; mesh over face is not reliable primary UV — use sunscreen/sunglasses.
+- **Uniqlo Shade Cap rejected for cycling:** $39.90–49.90, UPF50+ (JIS L 1925), detachable neck shade, water-repellent, solid fabric, no logo, cream looks clean/socially normal. But **no chin strap**, shallow fit, female one-size 55–59 cm, Japan reviews 4.1★/207 report it blows off in wind; no face cover. Good fair-weather walking/fashion alternative, not cycling-first.
+- **3-in-1 balaclava research (live Amazon AU ratings/reviews):** Hymeiluely B0DCDR5Q7C **4.4★/316, $24.36** (highest-reviewed 3-in-1; mixed fit—some baggy, some too small, thin, warm/restrictive in heat, chemical smell/QC); BSYLOO B0DZ6T9CLR **4.4★/150, $9.20** (women’s/ponytail cut, runs small/tight, thread/QC, colour mismatch, ninja look); CAZYTOYZ B0D46H83RV **4.4★/110, $17.35** (tight, ear loops too small, slips, itchy/flops into eyes); Rockbros B0GYRVTW68 **4.1★/21, $28.43** (known brand, few reviews, expensive); xipixiao B0F8BZFR57 **4.1★/19, $10.28**; B0HQ649QZX no reviews. Full face/head coverage is hot, fogs glasses, and looks extreme; **rejected as primary**.
+- **Neck gaiter / buff research:** forums prefer cap + buff/gaiter for wind/heat, but worn loose reads casual scarf and pulled up over face looks sporty/mask-like; buffs slide down and can be uncomfortable all day. Buff CoolNet UV+ (~$32–38, UPF50, cooling/Polygiene) and Kathmandu SUN-Stopper Olive ($29.98, UPF50) are the good certified options; Rockbros/West Biking ($10–15) are cheap unverified gambles. **Deferred** — Surblue covers neck without buff social awkwardness.
+- **Decathlon:** Quechua HIKE 100 buff **$10** (4.7★/4,000+) is cheap but **does not publish UPF** — beater only; Forclaz **Cap Desert 500** **$30.99** (4.8★/603, long flaps to shoulders + press-stud face cover, UPF-protective labelling) is the best cheap functional alternative but **out of stock** at check; Forclaz MT500 cap $16.99 (no neck flap); Forclaz wide-brims $26.99–31.99 (rejected, wide); Van Rysel UV arm sleeves $14.99 (optional add-on).
+- **Other Amazon shortlist:** ELLEWIN B07CV5R6WG (4.4★/3,269, mesh face + neck, long cap brim); Connectyle B09ZVK6XGX (4.5★/245, same pattern as Surblue); Jormatt B07K2F27HK (4.3★/1,379, ~7.1 cm brim, ~25 cm neck flap); CRISTGEE B087632CRL (4.2★/1.3K, ~8.3 cm brim, budget). **Premium fallback:** Solbari Ultimate Sun Hat UPF50+ (~$60–89; 7 cm brim, press-stud side/face panels, ~21.5–22 cm rear; reportedly helmet-compatible; expensive/no hygiene returns).
+- **Rejected:** wide-brim buckets (Bassdash, FLYEARTH, Jormatt B0876Z9NVT, Decathlon wide-brim); AIMALL B0C1BXBY1M (4 reviews); KXF B0HDCHV5XK visor (2 reviews, less scalp coverage); full balaclavas as primary; Solbari at full price.
+- **Forum consensus:** full balaclavas too hot/socially awkward; buffs slide and can look sporty; **detachable-flap cap with chin strap** is the practical compromise; shade caps without chin straps are fair-weather only. Macpac/XTM/OR Sun Runner/Tilley get praise for secure chin cords; fashion is secondary to actually wearing it.
+- **Status:** selected (chosen 2026-12-28); buy **Surblue sage/olive green** (light grey fallback). No purchase recorded yet. Sun sleeves remain optional/deferred.
 
 ## Original research — 2026-12-27
 
