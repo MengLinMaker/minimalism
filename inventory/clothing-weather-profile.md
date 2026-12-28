@@ -159,7 +159,7 @@ Remaining items are optional, deferred, or declined.
 | Need | Current / planned | Status | Notes |
 |---|---|---|---|
 | Melbourne rain/wind | Torrentshell 3L | Covered | Umbrella chosen: **Balios auto open/close** |
-| Summer heat / UV | Tees, polos, shorts | Covered | **Sun cap deferred** — low-profile UPF cap with detachable neck/ear flap that works standalone and under helmet (see below); waterproof not needed |
+| Summer heat / UV | Tees, polos, shorts | Covered | **Sun cap selected: Surblue Neck Face Flap cap** (~A$27, light grey; semi-brim, ~26 cm neck flap, removable mesh face mask; use cap + neck flap for cycling, face mask optional). Waterproof not needed |
 | Melbourne winter | Pea coat, 2 sweaters, scarf | Covered | **Beanie declined**; **gloves optional/undecided** |
 | Cool-change layer | Sweaters, Raven candidate | Covered | Raven replaces motorcycle jacket unless riding |
 | Quick-dry / humid / swim | Tees, shorts, runners | Covered | **Tees deferred** (Uniqlo Dry EX polo candidate); **no swimwear** — Dry EX is enough |
@@ -181,6 +181,15 @@ still cover only the arms — face/neck/legs need cap + sunscreen.
 - **Premium:** Castelli UPF50+ Light Arm Sleeves **A$53.99** (67 g, white); Assos Arm Foil ~A$50.
 
 ### Sun cap research (wear with or without helmet)
+
+**Selected (2026-12-28): Surblue Neck Face Flap Outdoor Cap — light grey, ~A$27.**
+Semi-brim (~10–11 cm), removable ~20 cm mesh face mask, ~26 cm neck flap, chin
+strap, 4.4★/~988 ratings. Use cap + neck flap for cycling; face mask is optional
+for extreme UV/off-bike (mesh is not reliable primary UV protection). Appears
+to be the same OEM pattern as Connectyle B09ZVK6XGX, but Surblue has the bigger
+review base. The
+Macpac/XTM research below remains the certified fallback if Surblue fit or
+quality disappoints. See `research/2026/2026-12-27-sun-cap-sun-sleeves.md`.
 
 Target: a low-profile, soft cap with a side/neck flap that works standalone and
 under the bike helmet. Most soft five-panel caps fit under a helmet; structured
@@ -244,11 +253,12 @@ hood/helmet cover for rain. **Fit test:** helmet must stay level/snug and brim
 must not block vision; avoid stiff crowns, hard buttons or thick seams; buy where
 returns are easy.
 
-**Recommendation:** try **Macpac Legionnaire** first (certified UPF50+, removable
-flap, in-store fit test, best value, Reddit-endorsed) and **XTM Legionnaire** if
-ordering online for better ventilation, DWR, snap neck closure, cord-lock, two
-sizes and lifetime warranty. Consider **Columbia Cachalot III** for the strongest
-retail review record and chin strap. Treat Fractel cautiously at full price
+**Fallback recommendation (if Surblue disappoints):** try **Macpac Legionnaire**
+first (certified UPF50+, removable flap, in-store fit test, best value,
+Reddit-endorsed) and **XTM Legionnaire** if ordering online for better
+ventilation, DWR, snap neck closure, cord-lock, two sizes and lifetime
+warranty. Consider **Columbia Cachalot III** for the strongest retail review
+record and chin strap. Treat Fractel cautiously at full price
 (Reddit heat/brim/quality complaints). Not out: Fractel is very comfortable with
 strong ~270° neck coverage, sized S/M–L/XL and washable, but costs ~2× Macpac,
 has a short brim (face exposure), reports of buttons popping and mixed Reddit QC
