@@ -1,13 +1,25 @@
-# 06 — Carry & identity
+---
+date: 2026-11-28
+title: "Waterproof daypack comparison"
+category: "Carry & identity"
+item: "Waterproof daypack"
+status: "shortlisted"
+verdict: "Ulvö 30 top pick (~$170, 1.04 kg, 2 bottles, 15\" sleeve); Red 30 has stronger construction evidence but weighs 1.57 kg."
+tags: [daypack, waterproof, rolltop, comparison, shortlist, red-equipment, fjallraven, ortlieb, simms]
+related: ["research/2026/2026-11-28-daypack-evidence-red-30-vs-ulvo-30.md"]
+---
 
-Prices: the PDFs quote AUD RRP (Nov 2026). This working file keeps the original
-research figures where traceability matters.
+# Waterproof daypack comparison
 
-Containers and the things that prove or grant access.
+Prices: the PDFs quote AUD RRP (Nov 2026). Reviews and durability evidence are
+in the [evidence note](2026-11-28-daypack-evidence-red-30-vs-ulvo-30.md).
 
-| Item | Subcategory | State | Qty | Use case | Spec criteria | Options | Ready | Budget | Cadence | Tags | Notes |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Waterproof daypack | Bags | need | 1 | Bike commute in rain, laptop, errands | 27–30 L · rolltop · welded or taped coated fabric · **no zipped main compartment** · **two external bottle pockets** (bottle + umbrella/Torrentshell) · padded 15"+ laptop sleeve · bike light loop · 5-year+ warranty | Fjällräven Ulvö 30 · Ortlieb Atrack 35 · Simms Dry Creek 30 | no | 150–350 | — | carry: daily | Benchmark: Macaroon Large Cordura, 20 L, 2 bottles, water-repellent |
+**Inventory target:** `Waterproof daypack` · Bags · `need` · qty 1 · bike
+commute in rain, laptop, errands · 27–30 L, rolltop, welded or taped coated
+fabric, no zipped main compartment, two external bottle pockets, padded 15"+
+laptop sleeve, bike light loop, 5-year+ warranty · options: Fjällräven Ulvö 30 ·
+Ortlieb Atrack 35 · Simms Dry Creek 30 · `ready: no` · budget 150–350 · tags:
+`carry: daily`.
 
 ## Benchmark: Doughnut Macaroon Large Cordura
 
@@ -71,8 +83,6 @@ Conservative lower bound of each range. The 10-year column is the one that
 matters for EDC plus adventure: taped bags fall to a single commute of margin,
 welded bags keep 4 h, and a maintained waterproof zip keeps 6 h. Neglect halves
 every aged figure.
-
-
 
 ## Diff vs benchmark (signed)
 
@@ -316,8 +326,6 @@ YETI.
 Chrome Urban Ex (4.0/5 with 1-star coating failures), Mission Workshop Rambler
 (water-resistant zips), SealLine Big Fork 30 (sweaty, neck pressure).
 
-PDF with all tables: [carry-daypack-comparison.pdf](carry-daypack-comparison.pdf)
-
 ## Product links
 
 - [Doughnut Macaroon Large Cordura](https://doughnutofficial.com/products/macaroon-large-cordura-backpack)
@@ -331,3 +339,8 @@ PDF with all tables: [carry-daypack-comparison.pdf](carry-daypack-comparison.pdf
 - [Patagonia Guidewater 29](https://www.patagonia.com/product/guidewater-backpack-29-liters/49155.html)
 - [YETI Panga 28](https://www.rei.com/product/145115/yeti-panga-pack-28)
 - [Ortlieb Atrack](https://us.ortlieb.com/products/atrack)
+
+## Comparison PDFs
+
+- [Shortlist comparison](2026-11-28-daypack-comparison.pdf)
+- [Detailed comparison](2026-11-28-daypack-comparison-detailed.pdf)

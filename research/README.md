@@ -19,3 +19,5 @@ Status values: `shortlisted`, `selected`, `ready`, `revisit`, `declined`, `info`
 | 2026-12-27 | Sun cap (Surblue selected) and sun sleeves | selected | Surblue Neck Face Flap cap selected (~A$27); face mask optional; sleeves optional | [note](2026/2026-12-27-sun-cap-sun-sleeves.md) |
 | 2026-12-27 | DermaVeen sunscreen / CeraVe moisturiser swaps | declined | Keep CeraVe 1L + Nivea 1L; no workbook changes | [note](2026/2026-12-27-dermaveen-sunscreen-skincare.md) |
 | 2026-12-27 | Rovyvon A8 keychain light | declined | EC200 covers needs; A3 if a keychain light is later wanted | [note](2026/2026-12-27-rovyvon-a8-keychain-light.md) |
+| 2026-11-28 | Waterproof daypack comparison | shortlisted | Ulvö 30 top pick (~$170, 1.04 kg); Red 30 stronger construction evidence but 1.57 kg | [note](2026/2026-11-28-waterproof-daypack-comparison.md) |
+| 2026-11-28 | Daypack evidence: Red 30 vs Ulvö 30 | info | Red wins on review volume and construction; Ulvö has the only 5-year owner report; both remain `need` | [note](2026/2026-11-28-daypack-evidence-red-30-vs-ulvo-30.md) |

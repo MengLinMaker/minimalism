@@ -1,7 +1,7 @@
 """Build the detailed daypack comparison PDF.
 
 Run: python3 scripts/make_daypack_detailed.py
-Output: inventory/carry-daypack-comparison-detailed.pdf
+Output: research/2026/2026-11-28-daypack-comparison-detailed.pdf
 """
 
 from reportlab.lib import colors
@@ -17,7 +17,7 @@ from reportlab.platypus import (
     TableStyle,
 )
 
-OUT = "inventory/carry-daypack-comparison-detailed.pdf"
+OUT = "research/2026/2026-11-28-daypack-comparison-detailed.pdf"
 INK = colors.HexColor("#111827")
 MUTED = colors.HexColor("#6b7280")
 RULE = colors.HexColor("#d1d5db")

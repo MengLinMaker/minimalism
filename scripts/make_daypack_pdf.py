@@ -1,7 +1,7 @@
 """Build the minimal daypack shortlist PDF.
 
 Run: python3 scripts/make_daypack_pdf.py
-Output: inventory/carry-daypack-comparison.pdf
+Output: research/2026/2026-11-28-daypack-comparison.pdf
 """
 
 from reportlab.lib import colors
@@ -10,7 +10,7 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
 from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
-OUT = "inventory/carry-daypack-comparison.pdf"
+OUT = "research/2026/2026-11-28-daypack-comparison.pdf"
 INK = colors.HexColor("#111827")
 MUTED = colors.HexColor("#6b7280")
 RULE = colors.HexColor("#e5e7eb")
