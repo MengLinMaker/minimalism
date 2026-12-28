@@ -142,9 +142,10 @@ updating with `python3 scripts/build_examples_pdf.py --watch`.
 
 ## Profile
 
-Goals, constraints and derived requirements live in [`profile/`](profile/README.md).
-The profile is the brief an item is tested against; inventory holds the current
-answer and research holds the reasoning.
+Goals, constraints and derived requirements live in [`profile/`](profile/README.md),
+along with the clothing weather and colour profiles. The profile is the brief an
+item is tested against; inventory holds the current answer and research holds the
+reasoning.
 
 ## Research
 

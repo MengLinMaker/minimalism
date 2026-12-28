@@ -44,5 +44,5 @@ A requirement is sharp enough when it can accept or reject a specific product:
 
 - [Travel exercise](travel-exercise.md) — cycling and walking as the default way
   to travel; derived sun and rain requirements
-- [Clothing weather profile](../inventory/clothing-weather-profile.md)
-- [Clothing colour profile](../inventory/clothing-colour-profile.md)
+- [Clothing weather profile](clothing-weather-profile.md)
+- [Clothing colour profile](clothing-colour-profile.md)

@@ -12,10 +12,10 @@ a place, not a separate session to schedule.
 - **Minimal gear change:** walking and riding should work in the same clothing
   and shoes for the day, adding only a shell or layer for weather.
 - **Low-profile:** kit should not read as loud technical sportswear; see the
-  [colour profile](../inventory/clothing-colour-profile.md).
+  [colour profile](clothing-colour-profile.md).
 - **Melbourne base + travel:** must handle changeable Melbourne weather and pack
   for destinations; see the
-  [weather profile](../inventory/clothing-weather-profile.md).
+  [weather profile](clothing-weather-profile.md).
 
 ## Requirements
 

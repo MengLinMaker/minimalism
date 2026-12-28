@@ -6,12 +6,12 @@ item: "Wardrobe / Uniqlo AIRism polo"
 status: "selected"
 verdict: "AIRism Cotton Pique selected; buy 1 more to reach 2."
 tags: [wardrobe, polo, airism, colour-profile]
-related: ["inventory/clothing-colour-profile.md"]
+related: ["profile/clothing-colour-profile.md"]
 ---
 
 # Wardrobe colour profile + inner-layer polo
 
-- **Context:** wardrobe audit / capsule for Melbourne cycling and low-sweat warm-first wear, with a relaxed, minimal Korean-fashion north star. Full colour/style reference: `inventory/clothing-colour-profile.md`.
+- **Context:** wardrobe audit / capsule for Melbourne cycling and low-sweat warm-first wear, with a relaxed, minimal Korean-fashion north star. Full colour/style reference: `profile/clothing-colour-profile.md`.
 - **Selected inner-layer polo:** **Uniqlo AIRism Cotton Pique ×2** (or 1 standard + 1 Full Open), ~A$39.90 each. Standard is 57% cotton / 43% nylon micro-pique, cool-touch and matte; Full Open is 54% cotton / 46% recycled polyester with shirt-style collar and full button front (A$39.90, 4.7/50, White/Black/Natural/Dark Green/Light Blue). Target colours: off-white/ecru + olive/dark green/natural; open collar; relaxed-regular or size up.
 - **Why:** warm-first strict inner layer (alone when hot, base under layers when cool), local availability/returns, muted palette and smart-casual range at low cost. Existing owned polo counts as 1 → target 2, buy 1 more; optional Full Open trial before committing both.
 - **Declined / deferred:**

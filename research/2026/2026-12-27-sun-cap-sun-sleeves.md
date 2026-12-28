@@ -6,7 +6,7 @@ item: "Sun cap / sun sleeves"
 status: "selected"
 verdict: "Surblue Neck Face Flap cap selected (~A$27); buy; use cap + neck flap for cycling, face mask optional. Sun sleeves optional."
 tags: [sun-protection, cycling, cap, sleeves, amazon, face-cover]
-related: ["inventory/clothing-weather-profile.md"]
+related: ["profile/clothing-weather-profile.md"]
 ---
 
 # Sun cap and sun sleeves
@@ -24,7 +24,7 @@ related: ["inventory/clothing-weather-profile.md"]
 
 ## Original research — 2026-12-27
 
-- **Context:** bike commute + standalone use; Melbourne UV; weather profile added at `inventory/clothing-weather-profile.md`. All climate modes covered; no open gear gaps. Umbrella chosen: Balios auto open/close.
+- **Context:** bike commute + standalone use; Melbourne UV; weather profile added at `profile/clothing-weather-profile.md`. All climate modes covered; no open gear gaps. Umbrella chosen: Balios auto open/close.
 - **Cap target:** low-profile soft cap, light colour, certified UPF50+, ~7 cm flexible brim, detachable neck/ear flap, wicking band, rear adjuster + chin cord if possible; no waterproof membrane.
 - **Cap shortlist:**
   - **Macpac Legionnaire Khaki** — A$44.99 (member ~A$36), AS4399 UPF50+, removable flap, wicking band, 80 g, 60-day returns; Reddit-endorsed. Best value; try in store with helmet.
