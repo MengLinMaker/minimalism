@@ -139,3 +139,10 @@ from, not templates to copy. Start with
 
 Build the combined PDF with `python3 scripts/build_examples_pdf.py`, or keep it
 updating with `python3 scripts/build_examples_pdf.py --watch`.
+
+## Research
+
+Purchase research and reasoning history lives in [`research/`](research/README.md),
+one dated note per topic with a thin index. Research is not inventory: current
+facts live in `inventory/` and the workbook; research notes record what was
+compared and why something was accepted, deferred or declined.

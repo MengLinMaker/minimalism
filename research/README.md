@@ -1,0 +1,21 @@
+# Research
+
+History of purchase research and reasoning — **not inventory**. Current facts
+and decisions live in `inventory/` and the budget workbook; these notes record
+what was compared, prices checked, and why something was accepted, deferred or
+declined.
+
+Newest first. One note per topic under `YYYY/YYYY-MM-DD-slug.md`. Each file has
+YAML frontmatter (`date`, `title`, `category`, `item`, `status`, `verdict`,
+`tags`, `related`) so it can be indexed or queried later, e.g. by an MCP tool.
+
+Status values: `shortlisted`, `selected`, `ready`, `revisit`, `declined`, `info`.
+
+| Date | Topic | Status | Verdict | Note |
+|---|---|---|---|---|
+| 2026-12-28 | BOOX Note Air 4C case + screen protector | shortlisted | Case shortlisted; protector declined | [note](2026/2026-12-28-boox-note-air-4c-case.md) |
+| 2026-12-28 | Wardrobe colour profile + inner-layer polo | selected | AIRism Cotton Pique selected; buy 1 more to reach 2 | [note](2026/2026-12-28-wardrobe-colour-profile-polo.md) |
+| 2026-12-28 | Braun Series 3 32S replacement head vs new shaver | revisit | Head ~A$19–29/yr; new 300s ~A$33/yr all-in; decide battery vs convenience | [note](2026/2026-12-28-braun-series-3-32s-shaver.md) |
+| 2026-12-27 | Sun cap and sun sleeves | shortlisted | Cap and sleeves shortlisted; no purchase recorded | [note](2026/2026-12-27-sun-cap-sun-sleeves.md) |
+| 2026-12-27 | DermaVeen sunscreen / CeraVe moisturiser swaps | declined | Keep CeraVe 1L + Nivea 1L; no workbook changes | [note](2026/2026-12-27-dermaveen-sunscreen-skincare.md) |
+| 2026-12-27 | Rovyvon A8 keychain light | declined | EC200 covers needs; A3 if a keychain light is later wanted | [note](2026/2026-12-27-rovyvon-a8-keychain-light.md) |
