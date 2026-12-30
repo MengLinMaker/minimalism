@@ -77,11 +77,11 @@ TOP_PROVIDERS = {
 
 FOCUS_INFO = {
     "Genesis Health and Fitness Dandenong": (
-        "Sat morning classes (e.g. 8am) + weekdays 6-7pm; 24/7 gym",
+        "Sat classes confirmed (e.g. 8:00 CZ Fitness, 9:00 Reformer, 9:15 HYROX) + weekdays 6-7pm; 24/7 gym",
         "Walkable 0.6 km; BodyPump/BodyCombat/HYROX/Boxing + pool; Saturday classes confirmed",
     ),
     "Dandenong Oasis": (
-        "Sat/Sun 8am-6pm (check class timetable)",
+        "Sat/Sun 8am-6pm; class times in live portal (check Classes list)",
         "Local & cheap; BodyPump/Boxing/HIIT/Aqua Fit + pool",
     ),
     "Shuzoku Martial Arts": (
@@ -89,13 +89,21 @@ FOCUS_INFO = {
         "Cheapest full-body group class; martial-arts community",
     ),
     "Capoeira Senzala Melbourne": (
-        "Tue/Thu 7:30-9pm",
+        "Tue & Thu 7:30-9pm (90 min)",
         "Best artistic + social + full-body toning; PT 45 min edge / 15 min drive",
     ),
     "Energy Badminton Centre": (
-        "Sat 8-11pm; Sun 8-10pm / 10am-12pm",
+        "Sat 8-11pm; Sun 8-10pm; Sun 10am-12pm; Fri 6-8pm",
         "Saturday-night social; cheap; shoulders/grip/core; moderate toning",
     ),
+}
+
+FOCUS_LINKS = {
+    "Genesis Health and Fitness Dandenong": "https://member.clubware.com.au/GenesisDandenong/timetable",
+    "Dandenong Oasis": "https://southeastleisure.perfectgym.com.au/ClientPortal2/#/Classes/2/List",
+    "Shuzoku Martial Arts": "https://karatenarrewarren.com.au/",
+    "Capoeira Senzala Melbourne": "https://capoeirasenzalamelbourne.com/contact",
+    "Energy Badminton Centre": "https://lovemybadminton.com/badminton-socials",
 }
 
 # Each row follows HEADERS order.
@@ -906,6 +914,7 @@ def main():
     focus_headers = [
         "Toning tier", "Option", "Activity", "Best time / slot",
         "Low yearly (AUD)", "High yearly (AUD)", "Upper-body areas", "Why it fits",
+        "Timetable / booking",
     ]
     focus_rows = []
     for provider in FOCUS_PROVIDERS:
@@ -915,7 +924,7 @@ def main():
         best_time, why = FOCUS_INFO.get(provider, (fr[4], fr[25]))
         focus_rows.append([
             fr[0], fr[2], fr[1], best_time, fr[13], fr[14],
-            upper_short(fr[7:13]), why,
+            upper_short(fr[7:13]), why, FOCUS_LINKS.get(provider, ""),
         ])
     focus_rows.sort(key=lambda r: (
         tier_order.get(r[0], 9),
@@ -923,10 +932,15 @@ def main():
     ))
     ws_focus = wb.create_sheet("Focus")
     end_focus = write_table(ws_focus, focus_headers, focus_rows, "FocusTable")
-    focus_widths = [12, 38, 30, 38, 14, 14, 34, 58]
+    focus_widths = [12, 38, 30, 44, 14, 14, 34, 58, 50]
     for i, w in enumerate(focus_widths, 1):
         ws_focus.column_dimensions[get_column_letter(i)].width = w
     ws_focus.row_dimensions[1].height = 42
+    for r in range(2, end_focus + 1):
+        cell = ws_focus.cell(row=r, column=9)
+        if cell.value:
+            cell.hyperlink = cell.value
+            cell.font = Font(color="0563C1", underline="single")
     for col in (5, 6):
         for r in range(2, end_focus + 1):
             ws_focus.cell(row=r, column=col).number_format = '"$"#,##0'
