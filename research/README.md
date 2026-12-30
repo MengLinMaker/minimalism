@@ -13,6 +13,8 @@ Status values: `shortlisted`, `selected`, `ready`, `revisit`, `declined`, `info`
 
 | Date | Topic | Status | Verdict | Note |
 |---|---|---|---|---|
+| 2026-12-30 | Handlebar grips for EasyDo RM15E bar-end mirrors | declined | Keep owned West Biking 3D honeycomb grips; over-tightened clamp leaves only slight slip — declined replacement ring/grips and SQlab 710 2.0 (A$74.90 delivered). Use tape/aluminium shim + snug retighten if needed; grips can’t fix up/down gravel harshness (tyres/pressure). Remove plugs and test-fit RM15E | [note](2026/2026-12-30-grips-rm15e.md) |
+| 2026-12-30 | EasyDo bike mirrors: weight, mount and feature map | info | E (bar-end) preferred. Orderable: RM-15E (widely), RM-13E (third-party), RM-12E (Amazon), RM-18E (official), RM-09 (official, non-E). RM-08E old stock only; RM-16E unobtainable. E-pick RM-15E | [note](2026/2026-12-30-easydo-bike-mirrors.md) |
 | 2026-12-28 | Bike mirror for a Brompton-style folder | revisit | Skip for now; Zéfal Dooback 2 first if a traffic/front-bag trigger appears; AliExpress trial only | [note](2026/2026-12-28-bike-mirror-brompton.md) |
 | 2026-12-28 | Bollé tinted sunglasses | shortlisted | Tinted Cat 3 + 100% UV is enough; Merit TNS (~A$84–120) or Holman photochromic (~A$139–162) | [note](2026/2026-12-28-sunglasses-bolle.md) |
 | 2026-12-28 | Balios double-canopy umbrella | shortlisted | Good off-bike/travel compact; heavier/larger (15.5 oz, 14 in), inverts ~25 mph; not for bike | [note](2026/2026-12-28-umbrella-balios.md) |
