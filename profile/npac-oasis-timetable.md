@@ -131,13 +131,13 @@ resistance they give.
 | **Les Mills SHAPES** | **NPAC 8:25am** (45m, cap 15) | Low-impact sculpt/Pilates/barre/power-yoga fusion; light plates (1–2.5 kg), sculpt band, sliders | Toning endurance, lots of pulses/holds; targets **core, glutes, legs** with upper body integrated; light loads only | Medium-high intensity but **low impact** | Group class, instructor-led; earlier start | Controlled, low-impact sculpting/toning without jumping or heavy lifting |
 | *Reference:* **BODYPUMP** | **NPAC 9:15am** (seasonal normal-term only) | Barbell + plates, high-rep full-body resistance | **Best pure upper-body/full-body resistance** | Medium-high strength endurance | Group (cap 25), instructor-led | Heaviest/cleanest resistance stimulus; only when normal-term timetable runs |
 
-**Ranking for your goal (upper-body toning, not boring, legs already cycling-covered):**
-1. **BODYPUMP 9:15am NPAC** — best pure resistance, but seasonal/normal-term only; confirm it is running.
-2. **LES MILLS CEREMONY 9:30am NPAC** — best *consistent* all-round Saturday: real upper-body/full-body strength + cardio, coached, team energy, varied equipment.
-3. **SELcius 9:00am Oasis** — good nearby small-group functional option; stack **Core 9:50am** only if you want extra core (not upper-body).
-4. **SHAPES 8:25am NPAC** — good low-impact/controlled toning and core/glute/leg burn, but lighter upper-body load (1–2.5 kg plates/bands) and leg/core biased — less ideal given cycling already covers legs.
+**Ranking for upper-body emphasis (cycling already gives toned legs; no Saturday class at NPAC/Oasis is pure upper-body):**
+1. **BODYPUMP 9:15am NPAC** (seasonal/normal-term only) — best upper-body **weighted resistance**: the barbell track list has chest, back, shoulders, biceps and triceps tracks plus squats/lunges/core; load the upper-body tracks heavier and keep leg tracks lighter. Confirm it is running.
+2. **LES MILLS CEREMONY 9:30am NPAC** (consistent) — best **consistent** upper-body option: battle ropes, ski erg, rowers, Olympic barbells, carries/presses, kettlebells; tell the coach you want upper-body emphasis, pick heavy on upper-body stations, go lighter/modify on leg/cardio stations (sleds, air bikes). Still full-body + cardio, not a pure upper-body class.
+3. **SELcius 9:00am Oasis** (consistent) — small-group functional circuit; convenient, but upper-body emphasis varies by session/coach — ask the coach to bias upper body; **Core 9:50am** only adds core, not upper body.
+4. **SHAPES 8:25am NPAC** — legs/glutes/core biased with light 1–2.5 kg plates/bands; **weakest fit for upper-body emphasis** (best if you want low-impact controlled toning instead).
 
-**Saturday practical pick:** **CEREMONY 9:30am NPAC** (consistent) as the anchor; if you want pure barbell work and it is on, swap in **BODYPUMP 9:15am**. Closer alternative: **Oasis SELcius 9:00am** (+ optional Core 9:50am). Pool/sauna after: NPAC pool open to 7pm weekends, Oasis open to 6pm.
+**Saturday practical pick for upper-body focus:** use **BODYPUMP 9:15am NPAC** whenever normal term runs; otherwise **LES MILLS CEREMONY 9:30am NPAC** and tell the coach "upper-body emphasis, upper tracks heavier." Closer alternative: **Oasis SELcius 9:00am** with upper-body bias requested. If BodyPump/Ceremony still feel leg/cardio-heavy, add an optional 10–15 min upper-body bodyweight/dumbbell finisher at home or a second weekday class — but one carefully loaded upper-body-biased session is the priority. Pool/sauna after: NPAC open to 7pm, Oasis to 6pm.
 
 ## Full live strength-class snapshot (unfiltered)
 
@@ -267,4 +267,5 @@ through the week but is kept separate pending access/surcharge confirmation.
   (Sat NPAC BODYPUMP, Tue 6pm CEREMONY, Fri 6pm Oasis SELcius–Box, Fri 5pm
   BODYCOMBAT, Wed 6pm Oasis SELcius [3/4]) and pop-ups (BODYPUMP HEAVY).
 - **2026-12-30** — Saturday class comparison added: SELcius vs Core vs
-  LES MILLS CEREMONY vs Les Mills SHAPES (plus BODYPUMP reference).
+  LES MILLS CEREMONY vs Les Mills SHAPES (plus BODYPUMP reference); ranking
+  adjusted for upper-body emphasis (cycling already covers legs).
