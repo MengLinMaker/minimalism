@@ -3,8 +3,8 @@
 The working file is **`inventory/yearly-budget.xlsx`**. A pre-edit backup is at
 **`~/Downloads/Australia yearly budget.backup-2026-12-06.xlsx`**.
 
-The workbook is now seven pages: a detail sheet and a summary sheet for each
-category, plus a total.
+The workbook is now eight pages: a detail sheet and a summary sheet for each
+category, a Sport budget sheet, plus a total.
 
 | Tab | What it holds |
 |---|---|
@@ -14,7 +14,8 @@ category, plus a total.
 | `Wardrobe summary` | Buy/resell/owned movement and subcategory totals. |
 | `Appliances & furniture` | Old appliance/furniture notes plus current tech items. |
 | `Appliances summary` | Totals by major category and subcategory. |
-| `Total summary` | Adds the category summaries, plus a single Food line. |
+| `Sport` | A$1,500/yr sport envelope: NPAC/Oasis membership, occasional Boulder Lab 10-pass, equipment/bike reserve. |
+| `Total summary` | Adds the category summaries, plus a single Food line and the Sport envelope. |
 
 ## How the numbers work
 
@@ -65,6 +66,22 @@ A$767.42 across 30 rows.
 
 Food is deliberately a single line, not an itemised category: it is too variable
 to inventory. The category summaries cover the stable products and durables.
+
+## Sport budget (A$1,500/yr cap)
+
+The `Sport` sheet tracks the fitness activity envelope — **hard cap A$1,500/yr**:
+
+| Item | Annual | Notes |
+|---|---:|---|
+| NPAC/Oasis Gym & Aquatic membership | $1,089 | $20.95/wk × 52; group fitness + gym + pool at NPAC and Oasis; joining fee confirm |
+| Boulder Lab Clayton South 10-visit pass (occasional) | $190 | 1 pass/yr, 10 visits, valid 12 months; ~$19/visit; upper-body pulling/grip bonus; gear hire extra |
+| Equipment / bike reserve (unallocated margin) | $221 | Bike cover/bag, lights, puncture-resistant tyres, lock, swim kit, optional resistance bands — spend only as needed |
+| **Total allocated** | **$1,500** | Planned spend $1,279; margin $221 |
+
+Rules: membership is recurring; the 10-pass is once a year (a second pass would
+exceed the cap); use the reserve for the joining fee if charged and for
+equipment/bike upgrades; don't stack another membership (e.g. second bouldering
+membership) on top.
 
 ## Projection model
 
@@ -118,7 +135,9 @@ figures.
 
 `scripts/build_category_workbook.py` rebuilds the category summary sheets and
 the total, and applies the revised lifespans. `scripts/add_food_line.py` adds the
-single Food line to the total; run it after the category builder. The older
+single Food line to the total; run it after the category builder.
+`scripts/add_sport_line.py` adds the Sport sheet and Sport line to the total;
+run it after the food line (it is idempotent). The older
 `scripts/build_budget_workbook.py` is retained as the appliance/summary builder.
 
 The workbook is edited through the XLSX XML rather than openpyxl, because
