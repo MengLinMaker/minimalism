@@ -587,6 +587,15 @@ ROWS = [
      None, None, None, None, "Medium", "High", "Good/young adults", "No",
      "Fun outdoor/social; toning is medium and weather/gear dependent; not a cheap structured weekly class",
      "Generic category - local groups not verified"],
+    # Squash / other racquet sports
+    ["Medium", "Squash (casual court / club social)", "Dandenong Oasis Squash Courts", "Dandenong",
+     "Cnr Heatherton Rd & Cleeland St, Dandenong", "Partial - casual pair or club social/pennant (not drop-in class)",
+     "Court hire during centre hours (Mon-Thu 5:30am-9pm, Fri to 8:30pm, Sat/Sun 8am-5pm); local players twice weekly - check current club times",
+     "Partial", "High-intensity intervals: legs, core, shoulders/arms, grip; upper moderate-high, great cardio",
+     410, 819, "No", "Court hire $31.50/hr: ~$819/yr per player for 2 players weekly; ~$410/yr each for 4 players rotating; club/pennant fees confirm; booking 2 weeks ahead",
+     2.6, 4, 10, 20, "Low", "Medium", "Mixed", "No",
+     "3 courts; local squash/racquetball players twice weekly; caution: Oasis site redevelopment planned - squash courts campaigning for retention, confirm future availability",
+     "Official Dandenong Oasis facility/casual prices + Dandenong Star Journal 2026 articles; confirm court availability/club"],
     # Pickleball
     ["Medium", "Social pickleball", "Pickleball 365 / Noble Park Tennis & Pickleball Club", "Noble Park",
      "Parkfield Reserve, Ellendale Rd, Noble Park; indoor sessions at Noble Park Community Centre",
