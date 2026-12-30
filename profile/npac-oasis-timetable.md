@@ -28,7 +28,7 @@ casual), and whether access carries into the new Oasis when it opens.
 Filtered for assumed work **Mon–Fri 8:00am–4:30pm or 8:30am–5:00pm**, Sunday
 church, and bike travel (Oasis ~10 min, NPAC ~18 min).
 
-Priority order: **P1 BODYPUMP** (incl. HEAVY) > **P2 BOXING** (BODYCOMBAT /
+Priority order: **P1 BODYPUMP** (incl. HEAVY) > **P3 BOXING** (BODYCOMBAT /
 SELcius–Box) > **P3 LES MILLS CEREMONY** > **P4 SELcius** > **P5 SUPPORT**
 (SHAPES / Core). Ranked by upper-body preference/emphasis; note boxing is
 upper-body endurance/cardio with less progressive load than BodyPump/Ceremony.
@@ -55,18 +55,18 @@ are excluded as work clashes.
 | Priority | Day | Time | Class | Notes |
 |---|---|---|---|---|
 | **P1 BODYPUMP** | Wed | 6:00pm | BODYPUMP | 4/4 weeks; after work; load upper-body tracks heavier |
-| **P2 BOXING** | Mon | 6:30pm | BODYCOMBAT | 4/4 weeks; upper-body/core/cardio endurance |
-| **P3 CEREMONY** | Mon | 5:30pm | LES MILLS CEREMONY | 4/4 weeks; cap 16; only if finish 4:30 (tight if 5:00) |
-| **P3 CEREMONY** | Wed | 6:00pm | LES MILLS CEREMONY | 4/4 weeks; cap 16; after work |
-| **P3 CEREMONY** | Thu | 6:00pm | LES MILLS CEREMONY | 4/4 weeks; cap 16; after work |
-| **P3 CEREMONY** | Sat | 9:30am | LES MILLS CEREMONY | 4/4 weeks; cap 16; consistent weekend anchor |
+| **P3 BOXING** | Mon | 6:30pm | BODYCOMBAT | 4/4 weeks; upper-body/core/cardio endurance |
+| **P2 CEREMONY** | Mon | 5:30pm | LES MILLS CEREMONY | 4/4 weeks; cap 16; only if finish 4:30 (tight if 5:00) |
+| **P2 CEREMONY** | Wed | 6:00pm | LES MILLS CEREMONY | 4/4 weeks; cap 16; after work |
+| **P2 CEREMONY** | Thu | 6:00pm | LES MILLS CEREMONY | 4/4 weeks; cap 16; after work |
+| **P2 CEREMONY** | Sat | 9:30am | LES MILLS CEREMONY | 4/4 weeks; cap 16; consistent weekend anchor |
 | **P5 SUPPORT** | Sat | 8:25am | Les Mills SHAPES | 4/4 weeks; leg/glute/core biased; light upper load |
 
 ### Seasonal — Oasis
 
 | Priority | Day | Time | Class | Notes |
 |---|---|---|---|---|
-| **P2 BOXING** | Fri | 6:00pm | SELcius–Box | Normal-term only (present 22 Jan; absent holiday weeks 8/15 Jan) |
+| **P3 BOXING** | Fri | 6:00pm | SELcius–Box | Normal-term only (present 22 Jan; absent holiday weeks 8/15 Jan) |
 | **P4 SELcius** | Wed | 6:00pm | SELcius | 3/4 weeks checked (missed 6 Jan holiday week); re-check |
 
 ### Seasonal — NPAC
@@ -76,8 +76,8 @@ are excluded as work clashes.
 | **P1 BODYPUMP** | Mon | 5:35pm | BODYPUMP HEAVY | Pop-up; normal-term only; confirm; only if finish 4:30 |
 | **P1 BODYPUMP** | Thu | 6:20pm | BODYPUMP HEAVY | Pop-up; normal-term only; confirm |
 | **P1 BODYPUMP** | Sat | 9:15am | BODYPUMP | Normal-term only (present 23 Jan; absent holiday weeks); confirm each term |
-| **P2 BOXING** | Fri | 5:00pm | BODYCOMBAT | Normal-term only; only if finish 4:30 & ride direct |
-| **P3 CEREMONY** | Tue | 6:00pm | LES MILLS CEREMONY | Normal-term only (present 19/26 Jan; absent 5/12 Jan); cap 16 |
+| **P3 BOXING** | Fri | 5:00pm | BODYCOMBAT | Normal-term only; only if finish 4:30 & ride direct |
+| **P2 CEREMONY** | Tue | 6:00pm | LES MILLS CEREMONY | Normal-term only (present 19/26 Jan; absent 5/12 Jan); cap 16 |
 
 **Class notes:**
 - **SELcius** — 45 min, cap 12, coached; MyZone functional training combining
@@ -99,8 +99,8 @@ are excluded as work clashes.
 
 **Suggested anchor (upper-body preference):** **P1 BODYPUMP** — Sat 9:15am
 NPAC when normal term runs, or Wed 6:00pm NPAC (consistent); load upper-body
-tracks heavier. If BodyPump is off: **P2 BOXING** — NPAC BODYCOMBAT Mon 6:30pm
-(consistent) or Oasis SELcius–Box Fri 6:00pm (seasonal); or **P3 CEREMONY** —
+tracks heavier. If BodyPump is off: **P3 BOXING** — NPAC BODYCOMBAT Mon 6:30pm
+(consistent) or Oasis SELcius–Box Fri 6:00pm (seasonal); or **P2 CEREMONY** —
 Sat 9:30am NPAC (consistent), then easy pool/sauna. Support only: Oasis Core
 9:50am, NPAC SHAPES 8:25am.
 
@@ -279,5 +279,5 @@ through the week but is kept separate pending access/surcharge confirmation.
   LES MILLS CEREMONY vs Les Mills SHAPES (plus BODYPUMP reference); ranking
   adjusted for upper-body emphasis (cycling already covers legs).
 - **2026-12-30** — Priority order finalised: P1 BODYPUMP (incl. HEAVY) >
-  P2 BOXING (BODYCOMBAT / SELcius–Box) > P3 LES MILLS CEREMONY > P4 SELcius >
+  P3 BOXING (BODYCOMBAT / SELcius–Box) > P3 LES MILLS CEREMONY > P4 SELcius >
   P5 SUPPORT (SHAPES / Core); target sheets sorted by rank.
