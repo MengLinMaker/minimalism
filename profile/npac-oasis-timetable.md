@@ -230,6 +230,21 @@ through the week but is kept separate pending access/surcharge confirmation.
   fitness program/timetable is not yet published — ask South East Leisure
   whether BodyPump/Boxing return after opening.
 
+### Oasis website vs live portal cross-check (30 Dec 2026)
+
+- Oasis **Gym** page says the weights area has pin-loaded equipment, dumbbells
+  and barbells, plus a functional training zone using free weights/no weights
+  compound exercises.
+- Oasis **SELcius** page says functional training with "all new equipment" and
+  sessions to improve strength, power and cardio; included for full-access
+  members. Description in portal = functional movements + high-intensity
+  intervals (45 min, cap 12) — not confirmed progressive upper-body resistance.
+- Oasis **Group Fitness** page still describes BodyPump, Boxing and HIIT, but
+  these are **not on the live Jan 2027 portal** (legacy/static class descriptions).
+- Conclusion: Oasis has gym weights, a functional zone and SELcius circuits,
+  but currently **no verified loaded progressive upper-body resistance group
+  class** on the live timetable; NPAC remains the strength venue.
+
 ## How to re-check (5–10 min)
 
 1. **Live portal — Oasis:** https://southeastleisure.perfectgym.com.au/ClientPortal2/#/Classes/1/List
