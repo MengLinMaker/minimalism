@@ -224,36 +224,31 @@ cost and everyday routine matter more than artistic expression or weekend
 classes. **Energy Badminton** is
 the best pure Saturday-night social option, with moderate toning.
 
-## Target timetable — split by venue + consistency (work-filtered, Jan 2027)
+## Target timetable — upper-body resistance only (work-filtered, Jan 2027)
 
-Assumes **work Mon–Fri 8:00am–4:30pm or 8:30am–5:00pm**, Sunday church, and bike travel (Oasis ~10 min, NPAC ~18 min). Only live group strength/upper-body toning classes worth targeting. **Consistent** = listed in every week checked across 4, 11, 18, 25 Jan 2027; **Seasonal** = normal-term only, missed holiday weeks, or pop-up. Priority order: **P1 BODYPUMP** (incl. HEAVY) > **P2 LES MILLS CEREMONY** > **P3 BOXING** (BODYCOMBAT / SELcius–Box) > **P4 SELcius** > **P5 SUPPORT** (SHAPES / Core). Tables sorted by rank then day/time; boxing is upper-body endurance/cardio with less progressive load than BodyPump/Ceremony. Weekday 6am/daytime classes excluded as work clashes; Sunday excluded (church). Same $20.95/wk Gym & Aquatic membership covers both centres; re-check live portal before relying on a slot.
+Assumes **work Mon–Fri 8:00am–4:30pm or 8:30am–5:00pm**, Sunday church, and bike travel (Oasis ~10 min, NPAC ~18 min). The aim is to **complement cycling cardio/endurance with upper-body resistance**, so only classes with meaningful loaded upper-body resistance are included: **P1 BODYPUMP (incl. HEAVY) > P2 LES MILLS CEREMONY**. Boxing (BODYCOMBAT/SELcius–Box), SELcius functional HIIT, SHAPES, Core, Mat Pilates, Aqua, Yoga and Zumba are excluded as cardio/core-only/insufficient upper-body resistance. Oasis currently has **no verified upper-body resistance class**; re-check the portal or wait for BodyPump to return/new Oasis 2027. **Consistent** = listed every week checked across 4, 11, 18, 25 Jan 2027; **Seasonal** = normal-term only / missed holiday weeks / pop-up.
 
 ### Consistent — Oasis
 
 | Priority | Day | Time | Class | Notes |
 |---|---|---|---|---|
-| **P4 SELcius** | Mon | 6:15pm | SELcius | 4/4 weeks; cap 12; after work |
-| **P4 SELcius** | Sat | 9:00am | SELcius | 4/4 weeks; cap 12; weekend anchor |
-| **P5 SUPPORT** | Sat | 9:50am | Core | 4/4 weeks; core only, cap 9 |
+| **NONE** | — | — | — | No verified upper-body resistance class on current Oasis timetable; re-check portal / new Oasis 2027 |
 
 ### Consistent — NPAC
 
 | Priority | Day | Time | Class | Notes |
 |---|---|---|---|---|
-| **P1 BODYPUMP** | Wed | 6:00pm | BODYPUMP | 4/4 weeks; after work; load upper-body tracks heavier |
-| **P3 BOXING** | Mon | 6:30pm | BODYCOMBAT | 4/4 weeks; upper-body/core/cardio endurance |
+| **P1 BODYPUMP** | Wed | 6:00pm | BODYPUMP | 4/4 weeks; after work; load upper-body tracks heavier, leg tracks lighter |
 | **P2 CEREMONY** | Mon | 5:30pm | LES MILLS CEREMONY | 4/4 weeks; cap 16; only if finish 4:30 (tight if 5:00) |
 | **P2 CEREMONY** | Wed | 6:00pm | LES MILLS CEREMONY | 4/4 weeks; cap 16; after work |
 | **P2 CEREMONY** | Thu | 6:00pm | LES MILLS CEREMONY | 4/4 weeks; cap 16; after work |
 | **P2 CEREMONY** | Sat | 9:30am | LES MILLS CEREMONY | 4/4 weeks; cap 16; consistent weekend anchor |
-| **P5 SUPPORT** | Sat | 8:25am | Les Mills SHAPES | 4/4 weeks; leg/glute/core biased; light upper load |
 
 ### Seasonal — Oasis
 
 | Priority | Day | Time | Class | Notes |
 |---|---|---|---|---|
-| **P3 BOXING** | Fri | 6:00pm | SELcius–Box | Normal-term only (present 22 Jan; absent holiday weeks 8/15 Jan) |
-| **P4 SELcius** | Wed | 6:00pm | SELcius | 3/4 weeks checked (missed 6 Jan holiday week); re-check |
+| **NONE** | — | — | — | No verified upper-body resistance class currently at Oasis; re-check portal / new Oasis 2027 |
 
 ### Seasonal — NPAC
 
@@ -262,10 +257,9 @@ Assumes **work Mon–Fri 8:00am–4:30pm or 8:30am–5:00pm**, Sunday church, an
 | **P1 BODYPUMP** | Mon | 5:35pm | BODYPUMP HEAVY | Pop-up; normal-term only; confirm; only if finish 4:30 |
 | **P1 BODYPUMP** | Thu | 6:20pm | BODYPUMP HEAVY | Pop-up; normal-term only; confirm |
 | **P1 BODYPUMP** | Sat | 9:15am | BODYPUMP | Normal-term only (present 23 Jan; absent holiday weeks); confirm each term |
-| **P3 BOXING** | Fri | 5:00pm | BODYCOMBAT | Normal-term only; only if finish 4:30 & ride direct |
 | **P2 CEREMONY** | Tue | 6:00pm | LES MILLS CEREMONY | Normal-term only (present 19/26 Jan; absent 5/12 Jan); cap 16 |
 
-**Suggested anchor (upper-body priority):** **P1 BODYPUMP** — Sat 9:15am NPAC when normal term runs, or Wed 6:00pm NPAC (consistent). If BodyPump is off: **P2 CEREMONY** — Sat 9:30am NPAC (consistent); or **P3 BOXING** — NPAC BODYCOMBAT Mon 6:30pm (consistent) / Oasis SELcius–Box Fri 6:00pm (seasonal), then easy pool/sauna. Support only: Core 9:50am Oasis, SHAPES 8:25am NPAC. (Also in **Consistent Oasis**, **Consistent NPAC**, **Seasonal Oasis**, **Seasonal NPAC** sheets; snapshot + re-check guide in [npac-oasis-timetable.md](npac-oasis-timetable.md).)
+**Suggested anchor (upper-body resistance):** **P1 BODYPUMP** — Sat 9:15am NPAC when normal term runs, or Wed 6:00pm NPAC (consistent). If BodyPump is off: **P2 CEREMONY** — Sat 9:30am NPAC (consistent) or weekday Mon 5:30pm / Wed 6pm / Thu 6pm NPAC, then easy pool/sauna. (Also in **Consistent Oasis**, **Consistent NPAC**, **Seasonal Oasis**, **Seasonal NPAC** sheets; snapshot + re-check guide in [npac-oasis-timetable.md](npac-oasis-timetable.md).)
 
 ## Upper-body strength
 
