@@ -72,6 +72,28 @@ Class details:
 - **Reformer Pilates (live)** — exists at NPAC; official page says included for
   "Full Access memberships", casual $25/class — confirm the $20.95 plan.
 
+## Is Saturday consistently on? (checked 4 consecutive Saturdays)
+
+Queried Sat 2 Jan, 9 Jan, 16 Jan (holiday-period), and 23 Jan 2027 (normal
+timetable resumes after 17 Jan):
+
+| Saturday class | Jan 2 | Jan 9 | Jan 16 | Jan 23 | Verdict |
+|---|---|---|---|---|---|
+| **Oasis SELcius 9:00am** | yes | yes | yes | yes | **Consistent weekly** |
+| **Oasis Core 9:50am** | yes | yes | yes | yes | **Consistent weekly** |
+| **NPAC LES MILLS CEREMONY 9:30am** | yes | yes | yes | yes | **Consistent weekly** |
+| **NPAC Les Mills SHAPES 8:25am** | yes | yes | yes | yes | Consistent weekly |
+| **NPAC BODYPUMP 9:15am** | no (Virtual only at 9:15) | no | no | **yes** | Normal-week class; not live during holiday schedule — re-check each term |
+
+So **Saturday is the most reliable day**: Oasis SELcius/Core and NPAC
+CEREMONY ran every Saturday checked, including through the holiday period.
+**NPAC BodyPump 9:15am** appears on the normal timetable (resumes from the week
+of 18 Jan) — treat it as expected-but-seasonal and confirm once holiday/term
+changes settle. (Portal horizon was ~3 weeks: Sat 30 Jan+ returned no data on
+30 Dec 2026.) Book ~7 days ahead; caps apply (BodyPump 25, Ceremony 16,
+SELcius 12, Core 9). Public holidays/instructor leave can still cancel
+individual classes — check the portal the day before.
+
 ## Full live strength-class snapshot (unfiltered)
 
 Useful if work hours change or for a weekend/early-morning session.
@@ -191,3 +213,6 @@ through the week but is kept separate pending access/surcharge confirmation.
 - **2026-12-30** — Initial verified snapshot from live portal (normal week
   18–24 Jan 2027); class descriptions checked; work-hours + church filters
   applied to target sheets.
+- **2026-12-30** — Saturday consistency check across 2, 9, 16, 23 Jan 2027:
+  Oasis SELcius/Core + NPAC CEREMONY/SHAPES listed every Saturday; NPAC live
+  BODYPUMP 9:15am normal-term only (not live during holiday schedule).
