@@ -40,29 +40,19 @@ Cadence definitions: **Weekly** = listed every week checked (4, 11, 18, 25 Jan
 schedule); **Popup** = POP-UP Program Special / limited-run class, confirm it is
 running. Consistency is still not a guarantee — check the portal the day before.
 
-### Weekly — NPAC
+### NPAC target classes (single table — filter by Cadence and Priority)
 
-| Priority | Day | Time | Class | Notes |
-|---|---|---|---|---|
-| **P1 BODYPUMP** | Wed | 6:00pm | BODYPUMP | 4/4 weeks; after work; load upper-body tracks heavier, leg tracks lighter |
-| **P2 CEREMONY** | Mon | 5:30pm | LES MILLS CEREMONY | 4/4 weeks; cap 16; only if finish 4:30 (tight if 5:00) |
-| **P2 CEREMONY** | Wed | 6:00pm | LES MILLS CEREMONY | 4/4 weeks; cap 16; after work |
-| **P2 CEREMONY** | Thu | 6:00pm | LES MILLS CEREMONY | 4/4 weeks; cap 16; after work |
-| **P2 CEREMONY** | Sat | 9:30am | LES MILLS CEREMONY | 4/4 weeks; cap 16; weekly weekend anchor |
-
-### Term — NPAC
-
-| Priority | Day | Time | Class | Notes |
-|---|---|---|---|---|
-| **P1 BODYPUMP** | Sat | 9:15am | BODYPUMP | Normal-term timetable only (present 23 Jan; absent 2/9/16 Jan holiday weeks); confirm each term |
-| **P2 CEREMONY** | Tue | 6:00pm | LES MILLS CEREMONY | Normal-term only (present 19/26 Jan; absent 5/12 Jan); cap 16 |
-
-### Popup — NPAC
-
-| Priority | Day | Time | Class | Notes |
-|---|---|---|---|---|
-| **P1 BODYPUMP** | Mon | 5:35pm | BODYPUMP HEAVY | POP-UP Program Special; limited run; confirm; only if finish 4:30 |
-| **P1 BODYPUMP** | Thu | 6:20pm | BODYPUMP HEAVY | POP-UP Program Special; limited run; confirm |
+| Cadence | Priority | Day | Time | Class | Notes |
+|---|---|---|---|---|---|
+| **Weekly** | **P1 BODYPUMP** | Wed | 6:00pm | BODYPUMP | 4/4 weeks; after work; load upper-body tracks heavier, leg tracks lighter |
+| **Weekly** | **P2 CEREMONY** | Mon | 5:30pm | LES MILLS CEREMONY | 4/4 weeks; cap 16; only if finish 4:30 (tight if 5:00) |
+| **Weekly** | **P2 CEREMONY** | Wed | 6:00pm | LES MILLS CEREMONY | 4/4 weeks; cap 16; after work |
+| **Weekly** | **P2 CEREMONY** | Thu | 6:00pm | LES MILLS CEREMONY | 4/4 weeks; cap 16; after work |
+| **Weekly** | **P2 CEREMONY** | Sat | 9:30am | LES MILLS CEREMONY | 4/4 weeks; cap 16; weekly weekend anchor |
+| **Term** | **P1 BODYPUMP** | Sat | 9:15am | BODYPUMP | Normal-term timetable only (present 23 Jan; absent holiday weeks); confirm each term |
+| **Term** | **P2 CEREMONY** | Tue | 6:00pm | LES MILLS CEREMONY | Normal-term only (present 19/26 Jan; absent 5/12 Jan); cap 16 |
+| **Popup** | **P1 BODYPUMP** | Mon | 5:35pm | BODYPUMP HEAVY | POP-UP Program Special; limited run; confirm; only if finish 4:30 |
+| **Popup** | **P1 BODYPUMP** | Thu | 6:20pm | BODYPUMP HEAVY | POP-UP Program Special; limited run; confirm |
 
 **Oasis:** no verified upper-body resistance class on the current timetable (legacy BodyPump/Boxing descriptions are not scheduled; SELcius is functional HIIT, Core/Pilates/Aqua/Yoga/Zumba are not loaded upper-body resistance). Re-check the portal / new Oasis 2027.
 
