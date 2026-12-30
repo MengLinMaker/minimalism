@@ -202,10 +202,11 @@ in [fitness-activities.xlsx](fitness-activities.xlsx).
 
 | Option | Toning | Yearly | Distance | Time | Why focus |
 |---|---|---:|---:|---|---|
-| **Genesis Health and Fitness Dandenong** | **Top** | $777–1,037 | 0.6 km | Ideal Saturday + late weekday classes | Walkable 24/7 gym + group classes (BodyPump/Boxing/HYROX etc.) + pool |
-| **Dandenong Oasis** | **Top** | $983–1,092 | 2.6 km | Ideal Saturday daytime | Local cheap group classes (BodyPump/Boxing/HIIT/Aqua) + pool |
+| **Genesis Health and Fitness Dandenong** | **Top** | $777–1,037 (Standard) | 0.6 km | Standard toning: BodyPump Tue 6pm; BodyCombat Mon/Thu 6pm; Core Tue 5:30pm; Abs Wed 5:30pm; Mat Pilates Thu 5:15pm (no Standard weekend toning) | Walkable gym + group toning classes + pool; CZ Strength/HYROX/Reformer need Premium $34.95+/wk (~$1,817+/yr, over cap) |
+| **Dandenong Oasis + NPAC** | **Top** | $983–1,404 | 2.6 km + 4.7 km | NPAC live BodyPump Sat 9:15am & Sun 8:45am + weekday; LES MILLS CEREMONY circuit Sat 9:30am & Sun 9:45am + weekday; Oasis SELcius Mon 6:15pm, Wed 6am & 6pm, Sat 9:00am; Core Sat 9:50am | Same $20.95/wk 12-mo membership ($1,089/yr) includes group fitness at Oasis AND NPAC; coached BodyPump/Ceremony + SELcius; weekend classes; no Premium upsell |
 | **Shuzoku Martial Arts** — Narre Warren | High | $780 | 9.1 km | Tue/Thu 6–7pm fitness; Mon/Wed/Fri 7–8pm karate (no Saturday) | Cheap full-body group fitness + karate community; 6pm weekday start may be tight |
 | **Capoeira Senzala** — Glen Waverley | High | $975–1,300 | 14.9 km | Good late Tue/Thu 7:30 pm | Best artistic + social + full-body toning all-in-one |
+| **Boulder Lab Clayton South** | High | $988–1,508 | 10.8 km | Open Sat/Sun 8am–8pm, weekdays 9am–10pm; group via CLIMB Meetup/partner | Upper-body pulling/grip/back/shoulders/core; legs already covered by cycling; fun/skill-based; 10-pass $988/yr under cap (casual+shoes $1,508 over); light on chest/pushing; not a coached class |
 | **Energy Badminton Centre** — Springvale | Medium | $728–936 | 7.5 km | Ideal Saturday night / Sunday | Strong social, upper/shoulders/grip/core, cheap |
 
 *Peninsula Dragonflys (dragon boat) removed from Focus: 16.9 km / ~61 min
@@ -215,9 +216,26 @@ limit; car-only if reconsidered.*
 If forced to pick one: **Capoeira Senzala** is the closest match to artistic
 expression + social + high toning + budget, provided late Tuesday/Thursday
 evening and ~15 km travel are acceptable. **Genesis Dandenong** is the best
-low-friction option if walkability, Saturday morning classes, low cost and
-everyday routine matter more than artistic expression. **Energy Badminton** is
+low-friction option if walkability, weekday-evening group toning classes, low
+cost and everyday routine matter more than artistic expression or weekend
+classes. **Energy Badminton** is
 the best pure Saturday-night social option, with moderate toning.
+
+## Target timetable — NPAC + Oasis (week of 18–24 Jan 2027)
+
+Only the group strength/upper-body toning classes worth targeting (live/in-person, not Virtual). **BEST** = primary strength/toning; **OPTIONAL** = useful supplement. Same $20.95/wk Gym & Aquatic membership covers both centres.
+
+| Day | BEST (primary strength/toning) | OPTIONAL |
+|---|---|---|
+| **Mon** | Oasis SELcius–Box 6:00am; NPAC BODYPUMP 9:25am; NPAC LES MILLS CEREMONY 5:30pm; NPAC BODYPUMP HEAVY 5:35pm; Oasis SELcius 6:15pm | NPAC BODYCOMBAT 6:30pm |
+| **Tue** | NPAC LES MILLS CEREMONY 6:00am & 6:00pm | NPAC Les Mills SHAPES 6:00am; Oasis Mat Pilates 10:30am |
+| **Wed** | Oasis SELcius 6:00am; NPAC BODYPUMP 9:25am; NPAC BODYPUMP 6:00pm; NPAC LES MILLS CEREMONY 6:00pm; Oasis SELcius 6:00pm | NPAC Les Mills SHAPES 8:50am & 9:00am |
+| **Thu** | NPAC BODYPUMP 6:00am; NPAC LES MILLS CEREMONY 6:00am & 6:00pm; NPAC BODYPUMP HEAVY 6:20pm | — |
+| **Fri** | NPAC LES MILLS CEREMONY 6:00am; NPAC BODYPUMP 9:25am; Oasis SELcius–Box 6:00pm | NPAC BODYCOMBAT 5:00pm |
+| **Sat** | Oasis SELcius 9:00am; NPAC BODYPUMP 9:15am; NPAC LES MILLS CEREMONY 9:30am | NPAC Les Mills SHAPES 8:25am; Oasis Core 9:50am |
+| **Sun** | NPAC BODYPUMP 8:45am; NPAC LES MILLS CEREMONY 9:45am | — |
+
+**Suggested anchor:** Sat 9:15am NPAC BODYPUMP (pure resistance) or Sat 9:30am LES MILLS CEREMONY (coached functional circuit), then easy pool/sauna at NPAC (pool open to 7pm weekends). Optional second session: Wed 6:00pm NPAC BODYPUMP/CEREMONY or Oasis SELcius. No Sunday late-afternoon/evening strength class at either centre; Sunday is morning only. (Also in **Target Timetable** sheet of the workbook.)
 
 ## Upper-body strength
 
@@ -377,8 +395,8 @@ basis).
 
 | Activity | Provider & location | Weekly slot | Low yearly (AUD) | High yearly (AUD) | Cost basis | From Dandenong station | Toning coverage | Group / social notes |
 |---|---|---|---:|---:|---|---|---|---|
-| Gym group fitness + swimming | **Dandenong Oasis** — cnr Heatherton Rd & Cleeland St, Dandenong | Timetable classes incl. BodyPump, Boxing, HIIT, Aqua Fit, Zumba; weekends open 8 am–6 pm | $983 | $1,092 | 10-visit $189 ($18.90/class) vs $21 casual; membership ~$20.95/wk (~$1,089/yr 12-mo); concession $17.90/class ($931/yr); swim extra $10 casual / $85.50 10-swim | 2.6 km; 4 / 11 / 20 min | **Good full-body range via class choice:** BodyPump/circuit full body; Boxing upper/core/legs; HIIT mixed; Aqua light full-body; lap swimming upper/back/core endurance, little leg load | Coached group classes; community/mixed ages, less artistic; cheapest local all-round option |
-| Gym group fitness + swimming | **Noble Park Aquatic Centre** — 9 Memorial Dr, Noble Park | Group fitness (Strength Development, Reformer, RPM) + pool | $1,089 | $1,300 | Membership ~$20.95/wk (12-mo) vs $24.60/wk (6-mo) = $1,089–1,279/yr; casual Reformer $25/class = $1,300/yr; casual other classes check | 4.7 km; 7 / 19 / 18 min | **Full-body range across classes:** Strength Development full body; Reformer core/glutes/legs; RPM legs/cardio; pool upper/back/core endurance | Group classes; pool for low-impact cardio |
+| Gym group fitness + swimming | **Dandenong Oasis** — cnr Heatherton Rd & Cleeland St, Dandenong | Live portal Jan 2027: SELcius 45m coached functional HIIT/strength circuit Mon 6:15pm, Wed 6:00am & 6:00pm, Sat 9:00am; SELcius-Box Mon 6:00am, Fri 6:00pm; Core 30m Sat 9:50am; Mat Pilates Tue 10:30am; Aqua/Yoga/Zumba/Lite Pace. Same membership includes NPAC live BodyPump/Ceremony/SHAPES | $983 | $1,404 | Casual $21/class = $1,092/yr; 10-visit $189 ($18.90) = $983/yr; Gym & Aquatic 12-mo min $20.95/wk = $1,089/yr incl group fitness at Oasis AND NPAC; no-min $27/wk = $1,404/yr; $17/wk gym-only excludes classes; joining fees confirm | 2.6 km; 4 / 11 / 20 min | **SELcius functional strength/power/cardio (cap 12, 45m); SELcius-Box upper/core/legs; Core + Mat Pilates core; via NPAC: BodyPump barbell + LES MILLS CEREMONY strength/cardio circuit; Aqua low full-body** | Small-group functional strength in membership; NPAC adds live BodyPump/Ceremony incl weekend mornings; SELcius is HIIT-style circuit not pure barbell; weekday 6:00–6:15pm early |
+| Gym group fitness + swimming | **Noble Park Aquatic Centre** — 9 Memorial Dr, Noble Park | Live portal Jan 2027: live BodyPump Mon 9:25am & 5:35pm Heavy, Wed 9:25am & 6pm, Thu 6am & 6:20pm Heavy, Fri 9:25am, Sat 9:15am, Sun 8:45am; LES MILLS CEREMONY circuit Mon 5:30pm, Tue 6am & 6pm, Wed 6pm, Thu 6am & 6pm, Fri 6am, Sat 9:30am, Sun 9:45am; Les Mills SHAPES Tue 6am, Wed 8:50am & 9am, Sat 8:25am; BodyCombat Mon 6:30pm, Fri 5pm; Virtual entries are screened not live | $981 | $1,404 | Group fitness casual $21/class = $1,092/yr; 10-visit $188.70 ($18.87/class) = $981/yr; Gym & Aquatic 12-mo min $20.95/wk = $1,089/yr includes group fitness at NPAC AND Oasis + gym + aquatic; no-min $27/wk = $1,404/yr; concession 10-visit $161 = $837/yr; Reformer may have surcharge; joining fee confirm | 4.7 km; 7 / 19 / 18 min | **BodyPump barbell high-rep full-body strength/toning; LES MILLS CEREMONY full-body strength+cardio circuit (barbells/sleds/rowers/KBs/battle ropes); BodyCombat upper/arms/core; Core; Reformer core if included; pool endurance** | Best live coached strength menu under $1.5k incl weekend mornings; same membership covers Oasis SELcius/Core/pool |
 | Group fitness + courts | **Springers Leisure Centre** — 400 Cheltenham Rd, Keysborough | Group fitness; stadium courts; Tues 5:30 pm dancercise / 5:45 pm line dancing (school terms) | $520 | $1,279 | Dancercise/line dancing $10 prepaid vs $15 casual ($520–780/yr); full membership $24.60/wk 6-mo = $1,279/yr; group-fitness casual check | 5.2 km; 6 / 23 / 27 min | Group fitness varied/full-body; dancercise/line dancing light legs/core/posture; court sport mixed legs/cardio | Group classes and social sport; mixed ages |
 | Dragon boat paddling | **Peninsula Dragonflys** — Patterson Lakes Canoe Club, 10 Launching Way, Carrum | Tue 6:30 pm; **Sat 9 am** Come & Try/9:45 on water | $316 | $372 | Ongoing annual membership $316; first year $372 incl. shirt; first session + 4-week trial free (one-off) | 16.9 km; 17 / — / 58 min | **Upper-body dominant:** back, shoulders, arms and core; some leg drive; strength-endurance rather than heavy resistance | Team sport; very social and cheap; weekend morning (not afternoon), art low |
 | Rowing | **Carrum Rowing Club** — National Water Sports Centre, 5 Riverend Rd, Bangholme | Learn to Row: Sunday 6:30 am (5–6 weeks); Rec squad: Sat mornings + Wed evenings | ~$600 | ~$600 | Listed approx $600 (confirm; likely Learn to Row/course or membership — confirm annual basis); recreational/social memberships available | 11.6 km; 12–15 min drive | **Good full-body strength-endurance:** legs drive, back, core, shoulders/arms; posterior-chain heavy, low impact | Coached team/crew; strong community; early mornings, art low |

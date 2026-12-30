@@ -60,6 +60,7 @@ FOCUS_PROVIDERS = {
     "Dandenong Oasis",
     "Shuzoku Martial Arts",
     "Capoeira Senzala Melbourne",
+    "Boulder Lab Clayton South",
     "Energy Badminton Centre",
 }
 
@@ -77,12 +78,12 @@ TOP_PROVIDERS = {
 
 FOCUS_INFO = {
     "Genesis Health and Fitness Dandenong": (
-        "Sat classes confirmed (e.g. 8:00 CZ Fitness, 9:00 Reformer, 9:15 HYROX) + weekdays 6-7pm; 24/7 gym",
-        "Walkable 0.6 km; BodyPump/BodyCombat/HYROX/Boxing + pool; Saturday classes confirmed",
+        "Standard toning pattern: BodyPump Tue 6:00pm; BodyCombat Mon & Thu 6:00pm; LL Core Tue 5:30pm; Abs Wed 5:30pm; Mat Pilates Thu 5:15pm (no Standard toning Sat/Sun)",
+        "Walkable 0.6 km; Standard $14.95-19.95/wk includes Les Mills/group fitness + pool. CZ Strength/HYROX/Reformer need Premium $34.95+/wk (~$1,817+/yr) = over $1.5k cap",
     ),
     "Dandenong Oasis": (
-        "Sat/Sun 8am-6pm; class times in live portal (check Classes list)",
-        "Local & cheap; BodyPump/Boxing/HIIT/Aqua Fit + pool",
+        "Oasis: SELcius Mon 6:15pm, Wed 6am & 6pm, Sat 9:00am; Core Sat 9:50am; SELcius-Box Mon 6am/Fri 6pm. NPAC (same membership): live BodyPump Sat 9:15am & Sun 8:45am + weekday; LES MILLS CEREMONY circuit Sat 9:30am & Sun 9:45am + weekday",
+        "Membership $20.95/wk 12-mo = $1,089/yr includes group fitness at Oasis AND NPAC (4.7 km, 18 min bike); NPAC has live coached BodyPump + LES MILLS CEREMONY (barbells/equipment) + Oasis SELcius small group; weekend classes; no Premium upsell",
     ),
     "Shuzoku Martial Arts": (
         "Tue & Thu 6:00-7:00pm Fitness; Mon/Wed/Fri 7:00-8:00pm Teens & Adults karate (no Saturday)",
@@ -96,39 +97,47 @@ FOCUS_INFO = {
         "Sat 8-11pm; Sun 8-10pm; Sun 10am-12pm; Fri 6-8pm",
         "Saturday-night social; cheap; shoulders/grip/core; moderate toning",
     ),
+    "Boulder Lab Clayton South": (
+        "Open Sat/Sun 8am-8pm, weekdays 9am-10pm; group via CLIMB Melbourne Meetup/partner (not a coached class)",
+        "Upper-body pulling/grip/back/shoulders/core; fun/skill-based; legs covered by cycling; 10.8km bike 40min; 10-pass $190 = $988/yr under cap (casual+shoes $29 = $1,508 over); light on chest/pushing; finger/shoulder injury caution",
+    ),
 }
 
 FOCUS_LINKS = {
     "Genesis Health and Fitness Dandenong": "https://member.clubware.com.au/GenesisDandenong/timetable",
-    "Dandenong Oasis": "https://southeastleisure.perfectgym.com.au/ClientPortal2/#/Classes/2/List",
+    "Dandenong Oasis": "https://southeastleisure.perfectgym.com.au/ClientPortal2/#/Classes/1/List",
     "Shuzoku Martial Arts": "https://karatenarrewarren.com.au/",
     "Capoeira Senzala Melbourne": "https://capoeirasenzalamelbourne.com/contact",
     "Energy Badminton Centre": "https://lovemybadminton.com/badminton-socials",
+    "Boulder Lab Clayton South": "https://boulderlab.com.au/pricing",
 }
 
 # Each row follows HEADERS order.
 ROWS = [
     ["High", "Group fitness + pool (24/7 gym)", "Genesis Health and Fitness Dandenong", "Dandenong",
      "63 Scott St, Dandenong VIC 3175", "Yes",
-     "24/7 gym; group classes incl. BodyPump, BodyAttack, BodyCombat, BodyStep, CXWorx, Boxing, Yoga, Pilates, Reformer, Aqua, Zumba, HYROX; Sat morning classes (e.g. CZ Fitness 8am, Reformer 9am, HYROX 9:15am - live timetable); weekday classes 6-7pm",
-     "Yes (Saturday)", "Full-body range via Les Mills/circuit/boxing; pool/swim; Reformer core/legs",
-     777, 1037, "No", "18-mo $14.95/wk = $777/yr; 12-mo $16.95/wk = $881/yr; month-to-month no lock-in $19.95/wk = $1,037/yr; + $55 start-up fee; includes 24/7 gym, group fitness, pool/sauna; Premium $34.95-49.95/wk adds Reformer/Coaching Zone/HYROX",
+     "Standard membership group fitness: BodyPump, BodyAttack, BodyCombat, BodyStep, CXWorx/Core, Boxing, Yoga, Pilates, Mat Pilates, Aqua, Zumba + 24/7 gym + pool; Coaching Zone (CZ Strength/CZ Fitness/CZ Condition), HYROX Engine and Reformer Pilates are Premium-only. Normal-week Standard toning pattern: BodyPump Tue 6pm; BodyCombat Mon & Thu 6pm; LL Core Tue 5:30pm; Abs Wed 5:30pm; Mat Pilates Thu 5:15pm; no weekend Standard toning class",
+     "Partial - weekday evening toning; Sat CZ/Reformer classes are Premium-only", "Full-body range via Les Mills/circuit/boxing; pool/swim; Reformer core/legs",
+     777, 1037, "No", "18-mo $14.95/wk = $777/yr; 12-mo $16.95/wk = $881/yr; month-to-month no lock-in $19.95/wk = $1,037/yr; + $55 start-up fee; Standard includes 24/7 gym, group fitness, pool/sauna. Premium $34.95-49.95/wk = $1,817-$2,597/yr adds Coaching Zone (CZ Strength/Fitness/Condition), HYROX and Reformer Pilates - over $1.5k cap",
      0.6, 2, 2, 7, "Low", "Medium", "Good/mixed", "Yes",
-     "Best local all-round: walkable from station, 24/7 gym + group classes + pool; Saturday morning classes confirmed, late weekday evening classes; check live Clubware timetable (holiday reduced schedule now)",
-     "Official Genesis Dandenong site/join/timetable Dec 2026; confirm start-up fee/current timetable"],
+     "Best local all-round on Standard: walkable from station, group toning Mon-Thu evenings + pool. Toning-relevant Standard classes: BodyPump/BodyCombat/Core/Abs/Mat Pilates/Boxing; CZ Strength/HYROX/Reformer require Premium (over budget). Live Clubware timetable is in reduced holiday mode; normal pattern from archived normal week",
+     "Official Genesis Dandenong join/classes pages Dec 2026 (Standard vs Premium inclusions/prices); archived normal-week Clubware timetable; confirm current timetable/start-up fee"],
     ["High", "Group fitness + swimming", "Dandenong Oasis", "Dandenong",
      "Cnr Heatherton Rd & Cleeland St, Dandenong", "Yes",
-     "Timetable incl. BodyPump, Boxing, HIIT, Aqua Fit, Zumba; Sat/Sun 8 am-6 pm",
-     "Partial", "Good full-body range via class choice: BodyPump/circuit full body; Boxing upper/core/legs; HIIT mixed; Aqua light full-body; lap swimming upper/back/core endurance, little legs",
-     983, 1092, "No", "10-visit $189 ($18.90/class) vs $21 casual; membership ~$20.95/wk (~$1,089/yr 12-mo); concession $17.90/class; swim extra $10 casual/$85.50 10-swim",
+     "Oasis live portal Jan 2027: SELcius 45m functional HIIT/strength (cap 12) Mon 6:15pm, Wed 6:00am & 6:00pm, Sat 9:00am; SELcius - Box Mon 6:00am, Fri 6:00pm; Core 30m Sat 9:50am; Mat Pilates Tue 10:30am; Aqua/Yoga/Zumba/Lite Pace. Membership also includes NPAC group fitness (live BodyPump/Ceremony/BodyCombat) - see NPAC row",
+     "Partial - Saturday morning only (Oasis SELcius 9am/Core 9:50am; NPAC BodyPump 9:15am/Ceremony 9:30am; Sun NPAC only); no afternoon/evening toning", "SELcius functional strength/power/cardio (45m coached circuit, cap 12); SELcius-Box upper/core/legs; Core; Mat Pilates core; via NPAC same membership: BodyPump barbell full-body + LES MILLS CEREMONY strength/cardio circuit; Aqua low full-body",
+     983, 1404, "No", "Group fitness access: casual $21/class = $1,092/yr; 10-visit $189 ($18.90/class) = $983/yr; Gym & Aquatic 12-mo min $20.95/wk = $1,089/yr (includes group fitness + pool); Full Access 6-mo $24.60/wk = $1,279/yr + $40 join; no-min $27/wk = $1,404/yr + join fee; $17/wk gym-only from Jan 2027 excludes group fitness; concession casual $17.90",
      2.6, 4, 10, 20, "Low", "Medium", "Mixed/community", "Yes",
-     "Closest cheap local all-round option; coached group classes; less artistic"],
+     "Closest cheap local option; SELcius is a 45m coached functional/HIIT circuit (not pure barbell strength); same $20.95/wk membership unlocks NPAC (4.7km) with live BodyPump + LES MILLS CEREMONY incl weekend mornings; Oasis weekday toning starts 6:00-6:15pm; confirm joining fee/current timetable",
+     "Official Oasis memberships/casual/SELcius pages + live PerfectGym portal (club 1, week 18-24 Jan 2027) + class details Dec 2026; confirm joining fee"],
     ["High", "Group fitness + swimming", "Noble Park Aquatic Centre (NPAC)", "Noble Park",
-     "9 Memorial Dr, Noble Park", "Yes", "Group fitness incl. Strength Development, Reformer, RPM + pool",
-     "Partial", "Full-body range across classes: Strength Development full body; Reformer core/glutes/legs; RPM legs/cardio; pool upper/back/core endurance",
-     1089, 1300, "No", "Full Access membership ~$20.95/wk (12-mo) = $1,089/yr; 6-mo ~$24.60/wk = $1,279/yr; casual Reformer $25/class = $1,300/yr; casual other classes check",
+     "9 Memorial Dr, Noble Park", "Yes",
+     "Live portal Jan 2027 (in-person): BODYPUMP Mon 9:25am & 5:35pm Heavy, Wed 9:25am & 6:00pm, Thu 6:00am & 6:20pm Heavy, Fri 9:25am, Sat 9:15am, Sun 8:45am; BODYCOMBAT Mon 6:30pm, Fri 5:00pm; LES MILLS CEREMONY full-body strength+cardio circuit (coaches; barbells/sleds/rowers/KBs; cap 16) Mon 5:30pm, Tue 6am & 6pm, Wed 6pm, Thu 6am & 6pm, Fri 6am, Sat 9:30am, Sun 9:45am; Les Mills SHAPES Tue 6am, Wed 8:50 & 9am, Sat 8:25am; live Reformer; Virtual entries are screened not live",
+     "Partial - weekend morning only (BodyPump/Ceremony); no afternoon/evening toning", "BODYPUMP barbell high-rep full-body strength/toning; LES MILLS CEREMONY full-body strength+cardio circuit (barbells, sleds, rowers, KBs, battle ropes); BODYCOMBAT upper/arms/core; Core; Reformer core if access confirmed",
+     981, 1404, "No", "Group fitness casual $21/class = $1,092/yr; 10-visit $188.70 ($18.87/class) = $981/yr; Gym & Aquatic 12-mo min $20.95/wk = $1,089/yr includes gym + group fitness at NPAC AND Oasis + aquatic; no-min $27/wk = $1,404/yr; concession 10-visit $161 = $837/yr; Reformer/specialty may have extra fee; joining fee not listed - confirm",
      4.7, 7, 18, 18, "Low", "Medium", "Mixed/community", "Yes",
-     "Group classes; pool for low-impact cardio; see separate Reformer row"],
+     "Best live coached strength menu under $1.5k: BodyPump + LES MILLS CEREMONY + BodyCombat incl weekend mornings; 4.7km from Dandenong Stn (bike ~18 min); same membership includes Oasis SELcius/Core/pool; Virtual entries are screened not live; confirm Reformer access/joining fee",
+     "Live PerfectGym portal (club 2, week 18-24 Jan 2027) + class details + official NPAC/Oasis membership/casual pages Dec 2026; confirm joining fee/Reformer fee"],
     ["High", "Group fitness + courts", "Springers Leisure Centre", "Keysborough",
      "400 Cheltenham Rd, Keysborough", "Yes",
      "Group fitness; stadium courts; Tue 5:30 pm dancercise / 5:45 pm line dancing (school terms)",
@@ -336,11 +345,12 @@ ROWS = [
      11.7, 14, 43, 35, "Low", "High", "Good/mixed", "No",
      "Beginner-friendly; casual rate => $1,560/yr"],
     ["High", "Bouldering", "Boulder Lab Clayton South", "Clayton South",
-     "1418a Centre Rd, Clayton South", "No - open gym, solo unless Meetup", "Sat/Sun 8 am-8 pm; weekdays 9 am-10 pm; group via CLIMB Meetup",
-     "Partial", "Pulling, grip, shoulders, core; upper-body dominant",
-     988, 1508, "No", "10-pass $190 ($19/visit) vs $22 casual + $7 shoes; membership $27.50-34.50/wk",
+     "1418a Centre Rd, Clayton South", "No - open gym, solo unless Meetup", "Sat/Sun 8am-8pm; weekdays 9am-10pm (Thu early 6am); group via CLIMB Melbourne Meetup/partner; classes/events extra",
+     "Partial", "Pulling, grip, back, shoulders, core; upper-body dominant; light pressing/chest & little loaded legs (fine if cycling covers legs)",
+     988, 1508, "No", "10-pass $190 ($19/visit) = $988/yr; student 10-pass $172 = $894/yr; casual $22 + $7 shoes = $29/visit = $1,508/yr (just over cap); membership 12-mo $27.50/wk = $1,430/yr + $39 initiation = $1,469 first year; 6-mo $29.50 = $1,534/yr + $39 (over); week-to-week $34.50 = $1,794/yr + $39",
      10.8, 12, 40, 34, "Low", "Medium", "Good/mixed", "Yes",
-     "Budget under cap via 10-pass ($19/visit); needs Meetup/partner for group; casual+shoes is $1,508 just over cap"],
+     "Budget under cap via 10-pass ($988/yr) or 12-mo membership ($1,469 first year); needs Meetup/partner for group (not coached); casual+shoes $1,508 just over cap; upper-body pulling/grip/back/core",
+     "Official Boulder Lab pricing/memberships/portal pages Dec 2026; confirm class/Meetup schedule and current prices"],
     ["High", "Barre / Pilates", "Pilates and Barre with Grace", "Narre Warren",
      "14 Magna Vista Rise, Narre Warren", "Yes",
      "Weekday evenings; Sat 7 am-12 pm; Sun 9-11 am (check barre vs reformer times)",
@@ -947,25 +957,79 @@ def main():
     fill_for_yearly(ws_focus, "E", 2, end_focus)
     fill_for_yearly(ws_focus, "F", 2, end_focus)
 
+    # Target timetable: only the upper-body strength/toning group classes that match the goal
+    target_headers = ["Target", "Day", "Time", "Venue", "Class", "Type / benefit", "Notes"]
+    target_rows = [
+        ["BEST", "Mon", "6:00am", "Oasis", "SELcius - Box", "45m coached boxing + HIIT circuit; upper/core/legs", "Oasis portal; cap 12"],
+        ["BEST", "Mon", "9:25am", "NPAC", "BODYPUMP", "45-60m barbell full-body resistance (best pure strength)", "NPAC portal; live"],
+        ["BEST", "Mon", "5:30pm", "NPAC", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit (barbells/sleds/rowers/KBs)", "cap 16; live"],
+        ["BEST", "Mon", "5:35pm", "NPAC", "BODYPUMP HEAVY", "45-60m heavier barbell full-body strength", "live pop-up; confirm"],
+        ["BEST", "Mon", "6:15pm", "Oasis", "SELcius", "45m small-group functional strength/HIIT circuit", "cap 12; live"],
+        ["OPTIONAL", "Mon", "6:30pm", "NPAC", "BODYCOMBAT", "60m boxing upper-body/core/cardio", "live; less progressive resistance"],
+        ["BEST", "Tue", "6:00am", "NPAC", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "cap 16; live"],
+        ["OPTIONAL", "Tue", "6:00am", "NPAC", "Les Mills SHAPES", "NPAC strength-challenge eligible class", "live; confirm content"],
+        ["OPTIONAL", "Tue", "10:30am", "Oasis", "Mat Pilates", "45m core/control (daytime)", "cap 15"],
+        ["BEST", "Tue", "6:00pm", "NPAC", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "cap 16; live"],
+        ["BEST", "Wed", "6:00am", "Oasis", "SELcius", "45m small-group functional strength/HIIT circuit", "cap 12; live"],
+        ["OPTIONAL", "Wed", "8:50am", "NPAC", "Les Mills SHAPES", "NPAC strength-challenge eligible class", "live; confirm content"],
+        ["OPTIONAL", "Wed", "9:00am", "NPAC", "Les Mills SHAPES", "NPAC strength-challenge eligible class", "live; confirm content"],
+        ["BEST", "Wed", "9:25am", "NPAC", "BODYPUMP", "45-60m barbell full-body resistance", "live"],
+        ["BEST", "Wed", "6:00pm", "NPAC", "BODYPUMP", "45-60m barbell full-body resistance", "live"],
+        ["BEST", "Wed", "6:00pm", "NPAC", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "cap 16; live"],
+        ["BEST", "Wed", "6:00pm", "Oasis", "SELcius", "45m small-group functional strength/HIIT circuit", "cap 12; live"],
+        ["BEST", "Thu", "6:00am", "NPAC", "BODYPUMP", "45-60m barbell full-body resistance", "live"],
+        ["BEST", "Thu", "6:00am", "NPAC", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "live"],
+        ["BEST", "Thu", "6:00pm", "NPAC", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "cap 16; live"],
+        ["BEST", "Thu", "6:20pm", "NPAC", "BODYPUMP HEAVY", "45-60m heavier barbell full-body strength", "live pop-up; confirm"],
+        ["BEST", "Fri", "6:00am", "NPAC", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "live"],
+        ["BEST", "Fri", "9:25am", "NPAC", "BODYPUMP", "45-60m barbell full-body resistance", "live"],
+        ["OPTIONAL", "Fri", "5:00pm", "NPAC", "BODYCOMBAT", "45m boxing upper-body/core/cardio", "live; less progressive resistance"],
+        ["BEST", "Fri", "6:00pm", "Oasis", "SELcius - Box", "45m coached boxing + HIIT circuit; upper/core/legs", "Oasis portal; cap 12"],
+        ["OPTIONAL", "Sat", "8:25am", "NPAC", "Les Mills SHAPES", "NPAC strength-challenge eligible class", "live; confirm content"],
+        ["BEST", "Sat", "9:00am", "Oasis", "SELcius", "45m small-group functional strength/HIIT circuit", "cap 12; live"],
+        ["BEST", "Sat", "9:15am", "NPAC", "BODYPUMP", "45-60m barbell full-body resistance (best pure strength)", "live; weekend anchor"],
+        ["BEST", "Sat", "9:30am", "NPAC", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "cap 16; live; weekend anchor"],
+        ["OPTIONAL", "Sat", "9:50am", "Oasis", "Core", "30m abs/back/glutes core", "cap 9; live"],
+        ["BEST", "Sun", "8:45am", "NPAC", "BODYPUMP", "45-60m barbell full-body resistance", "live; no Sun afternoon/evening strength class"],
+        ["BEST", "Sun", "9:45am", "NPAC", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "cap 16; live; no Sun afternoon/evening strength class"],
+    ]
+    ws_target = wb.create_sheet("Target Timetable")
+    end_target = write_table(ws_target, target_headers, target_rows, "TargetTimetable")
+    target_widths = [11, 8, 10, 9, 26, 62, 38]
+    for i, w in enumerate(target_widths, 1):
+        ws_target.column_dimensions[get_column_letter(i)].width = w
+    ws_target.row_dimensions[1].height = 30
+    for r in range(2, end_target + 1):
+        cell = ws_target.cell(row=r, column=1)
+        if cell.value == "BEST":
+            cell.fill = PatternFill("solid", fgColor="C6EFCE")
+            cell.font = Font(bold=True, color="006100")
+        else:
+            cell.fill = PatternFill("solid", fgColor="FFF2CC")
+            cell.font = Font(color="7F6000")
+
     ws3 = wb.create_sheet("Notes")
     ws3.column_dimensions["A"].width = 32
     ws3.column_dimensions["B"].width = 120
     ws3["A1"] = "Fitness activities - how to read this workbook"
     ws3["A1"].font = Font(bold=True, size=14)
     notes = [
-        ("Sheets", "Candidates = full filterable list (76 rows, trimmed columns). Shortlist = 9 under-cap/time-fit candidates with full detail, sorted by toning tier. Focus = simplified quick decision sheet (5 group-only ideal options, 8 columns). Notes = definitions/verification."),
+        ("Sheets", "Candidates = full filterable list (77 rows, trimmed columns). Shortlist = 9 under-cap/time-fit candidates with full detail, sorted by toning tier. Focus = simplified quick decision sheet (6 options incl. Boulder Lab). Target Timetable = only the NPAC/Oasis upper-body strength/toning classes to target (BEST/OPTIONAL). Notes = definitions/verification."),
         ("Toning tiers", "Top > High > Medium > Low. Top = strongest progressive full-body resistance / high-skill strength-control (e.g. BodyPump/HYROX, calisthenics/gymnastics, BJJ/wrestling, aerial/pole). High = strong resistance/control but more endurance or mixed; Medium = full-body movement/conditioning not consistent progressive resistance; Low = primarily social/artistic/cardio. All movement contributes some toning."),
         ("Bike assumption", "Travel simplified: assume bike within 45 min one-way for all options for planning; bike column in Candidates shows calibrated minutes at your 15 km/h typical (16-18 km/h smooth roads). 30 min one-way ~7.5-9 km."),
         ("Cost convention", "Low/High yearly = cheapest vs dearest ongoing option x 52 weekly sessions/year. Intro offers/joining fees in Cost basis. Budget fit <= $1.5k/yr; hard cap not paying over A$1.5k/yr."),
         ("Expensive flag", "High yearly > $1.5k flagged; Budget fit column shows Yes/No/Unknown."),
         ("Upper-body columns", "Ratings High/Medium/Low/None for Chest, Back/lats, Shoulders, Arms, Core/trunk, Grip/forearms. Focus sheet lists the areas rated High/Medium in one concise column."),
         ("Simplification", "Only Focus was simplified to an 8-column quick-decision view. Shortlist remains as a full-detail sheet. Suburb, Group class?, verbose Toning coverage and Upper-body coverage summary removed from Candidates; body-part columns retained."),
-        ("Focus logic", "Group-only, budget <= $1.5k, near/easy travel, preferred time. 5 options: Genesis Dandenong (Top), Dandenong Oasis (Top), Shuzoku (High), Capoeira Senzala (High), Energy Badminton (Medium)."),
+        ("Focus logic", "Budget <= $1.5k, near/easy travel, preferred time, upper-body toning focus (cycling already covers legs). 6 options: Genesis Dandenong (Top), Dandenong Oasis + NPAC (Top), Shuzoku (High), Capoeira Senzala (High), Boulder Lab Clayton South (High, upper-body pulling/grip/back/core; group via Meetup/partner not coached), Energy Badminton (Medium)."),
         ("Top tier examples", "Genesis Dandenong/Oasis group fitness (BodyPump/Boxing/HYROX), Pure MVMT calisthenics/gymnastics, South East BJJ, Raptor BJJ/Taekwondo, The Pole Room, Fine Line aerial, functional HYROX/CrossFit-style."),
         ("Pickleball added", "Pickleball 365/Noble Park (Mon adult Come & Try 6:30-8:30pm; ~6.4km), PickleBoom Springvale (16 Newcomen Rd; ~7.5km; social/beginner clinics), Pickleball Casey (Fleetwood Narre Warren Tue/Thu + Beaconhills Berwick Wed/Sun). Medium toning/shoulders-core-legs; high social."),
-        ("Time fit detail", "Genesis Dandenong: Sat morning classes confirmed (e.g. 8am, 9am, 9:15am in recent timetable), weekday 6-7pm; 24/7 gym. Dandenong Oasis/NPAC: live portal timetables; weekends 8am-6pm. Shuzoku Fitness Tue/Thu 6-7pm, Teens & Adults karate Mon/Wed/Fri 7-8pm (no Saturday). Capoeira Tue/Thu 7:30-9pm. Energy Badminton Sat 8-11pm/Sun 8-10pm. Pickleball Noble Park Mon 6:30pm; Pickleball Casey Tue/Thu 5:30/7pm & Sun morning."),
+        ("Time fit detail", "Genesis Dandenong: toning-relevant classes under Standard membership follow normal-week pattern BodyPump Tue 6pm, BodyCombat Mon/Thu 6pm, LL Core Tue 5:30pm, Abs Wed 5:30pm, Mat Pilates Thu 5:15pm; no Standard weekend toning class. CZ Strength/HYROX/Reformer are Premium-only ($34.95+/wk ~ $1,817+/yr, over $1.5k cap). Live Clubware timetable currently holiday-reduced. Dandenong Oasis live portal (Jan 2027): SELcius 45m coached functional HIIT/strength circuit Mon 6:15pm, Wed 6:00am & 6:00pm, Sat 9:00am; SELcius-Box Mon 6:00am, Fri 6:00pm; Core 30m Sat 9:50am; Mat Pilates Tue 10:30am. Same $20.95/wk 12-mo membership ($1,089/yr) includes NPAC (live portal Jan 2027): live BodyPump Mon 9:25am & 5:35pm Heavy, Wed 9:25am & 6:00pm, Thu 6:00am & 6:20pm Heavy, Fri 9:25am, Sat 9:15am, Sun 8:45am; LES MILLS CEREMONY circuit Mon 5:30pm, Tue 6am & 6pm, Wed 6pm, Thu 6am & 6pm, Fri 6am, Sat 9:30am, Sun 9:45am; BODYCOMBAT Mon 6:30pm, Fri 5:00pm; Les Mills SHAPES Tue 6:00am, Wed 8:50am & 9:00am, Sat 8:25am. Shuzoku Fitness Tue/Thu 6-7pm, Teens & Adults karate Mon/Wed/Fri 7-8pm (no Saturday). Capoeira Tue/Thu 7:30-9pm. Energy Badminton Sat 8-11pm/Sun 8-10pm. Boulder Lab Clayton South open Sat/Sun 8am-8pm + weekday 9am-10pm; group via CLIMB Meetup/partner. Pickleball Noble Park Mon 6:30pm; Pickleball Casey Tue/Thu 5:30/7pm & Sun morning."),
         ("Data checked", "Melbourne provider times/prices checked Dec 2026 from provider/council/league pages; confirm before booking. Holiday timetables reduced until mid-January."),
-        ("Key verifications", "Infinity Gym from $12.99/wk (Flexi $15.99 + fees); Revo $504-660/yr; Dandenong Oasis $16.60/wk gym-only plan unclear inclusions/join fee (confirm; other plans $20.95-27/wk); Pure MVMT $40/class/$55-65wk (over cap); South East BJJ $30 casual = $1,560 (over cap); Shukokai Karate $1,680 (over); The Pole Room $2,184 (over)."),
+        ("Key verifications", "Infinity Gym from $12.99/wk (Flexi $15.99 + fees); Revo $504-660/yr; Dandenong Oasis/NPAC Gym & Aquatic $20.95/wk 12-mo = $1,089/yr includes group fitness at both, no-min $27/wk = $1,404/yr; NPAC live BodyPump + LES MILLS CEREMONY + Oasis SELcius verified via PerfectGym portal Jan 2027; 'Virtual' NPAC classes are screened not live; confirm joining fees/Reformer surcharge; Pure MVMT $40/class/$55-65wk (over cap); South East BJJ $30 casual = $1,560 (over cap); Shukokai Karate $1,680 (over); The Pole Room $2,184 (over)."),
+        ("Swimming", "Oasis/NPAC pool + aqua classes included in membership; lap swimming is low-load cardio/upper-back endurance and evidence (Lahart & Metsios 2017) shows modest fat/lean-mass benefits but it does not replace progressive resistance for strength/muscle; use as optional bonus/active recovery, not the one weekly group activity; group option: Casey Seals Masters Mon/Wed 7-8:30pm $889-1,248/yr; NPAC Intro Swim Wed 6pm (learn-to-swim, cap 6)."),
+        ("Oasis redevelopment", "New $122M Oasis Aquatics and Wellbeing is under construction at Mills Reserve, opening expected 2027 (Q3 2027 practical completion in council Oct 2026 report). Old Dandenong Oasis still operating with reduced group fitness (SELcius/Core/Aqua/Yoga etc; no BodyPump/Boxing on live Jan 2027 portal, though a 2022 Oasis PDF had Sat 9:30am BodyPump and website still describes it). Strength classes currently concentrated at reciprocal NPAC (BodyPump/Heavy, LES MILLS CEREMONY, SHAPES). New centre will include Level 1 dry health/fitness facilities but its group fitness program is not yet published - confirm with South East Leisure whether BodyPump/classes expand after opening."),
+        ("Target pick", "Target Timetable sheet = only strength/upper-body toning group classes at NPAC/Oasis, marked BEST (BodyPump, BodyPump Heavy, LES MILLS CEREMONY, Oasis SELcius/SELcius-Box) vs OPTIONAL (BodyCombat, SHAPES, Mat Pilates, Core). Suggested weekly anchor: Sat 9:15am NPAC BodyPump or Sat 9:30am LES MILLS CEREMONY, then easy pool at NPAC; optional second session Wed 6pm BodyPump/Ceremony or Oasis SELcius. No Sunday late-afternoon/evening strength class at either centre in Jan 2027 (Sun morning only)."),
     ]
     for i, (k, v) in enumerate(notes, 3):
         ws3.cell(row=i, column=1, value=k).font = Font(bold=True)
