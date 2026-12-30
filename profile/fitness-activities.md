@@ -222,35 +222,35 @@ cost and everyday routine matter more than artistic expression or weekend
 classes. **Energy Badminton** is
 the best pure Saturday-night social option, with moderate toning.
 
-## Target timetable — separated by venue (week of 18–24 Jan 2027)
+## Target timetable — separated by venue (work-filtered, week of 18–24 Jan 2027)
 
-Only the live/in-person group strength/upper-body toning classes worth targeting (not Virtual). Same $20.95/wk Gym & Aquatic membership covers both centres. **BEST** = primary strength/toning; **OPTIONAL** = supplement.
+Assumes **work Mon–Fri 8:00am–4:30pm or 8:30am–5:00pm** and bike travel from Dandenong area (Oasis ~10 min, NPAC ~18 min). Only live/in-person group strength/upper-body toning classes worth targeting; weekday mornings/daytime classes are excluded as work clashes; Sunday morning excluded (church). Same $20.95/wk Gym & Aquatic membership covers both centres. **BEST** = primary strength/toning; **OPTIONAL** = supplement.
 
-### Oasis target classes
+### Oasis target classes (work-feasible)
 
 | Day | BEST | OPTIONAL |
 |---|---|---|
-| **Mon** | SELcius–Box 6:00am; SELcius 6:15pm | — |
-| **Tue** | — | Mat Pilates 10:30am |
-| **Wed** | SELcius 6:00am; SELcius 6:00pm | — |
+| **Mon** | SELcius 6:15pm | — |
+| **Tue** | — | — |
+| **Wed** | SELcius 6:00pm | — |
 | **Thu** | — | — |
 | **Fri** | SELcius–Box 6:00pm | — |
 | **Sat** | SELcius 9:00am | Core 9:50am |
 | **Sun** | — | — |
 
-### NPAC target classes
+### NPAC target classes (work-feasible)
 
 | Day | BEST | OPTIONAL |
 |---|---|---|
-| **Mon** | BODYPUMP 9:25am; LES MILLS CEREMONY 5:30pm; BODYPUMP HEAVY 5:35pm | BODYCOMBAT 6:30pm |
-| **Tue** | LES MILLS CEREMONY 6:00am & 6:00pm | Les Mills SHAPES 6:00am |
-| **Wed** | BODYPUMP 9:25am; BODYPUMP 6:00pm; LES MILLS CEREMONY 6:00pm | Les Mills SHAPES 8:50am & 9:00am |
-| **Thu** | BODYPUMP 6:00am; LES MILLS CEREMONY 6:00am & 6:00pm; BODYPUMP HEAVY 6:20pm | — |
-| **Fri** | LES MILLS CEREMONY 6:00am; BODYPUMP 9:25am | BODYCOMBAT 5:00pm |
+| **Mon** | LES MILLS CEREMONY 5:30pm; BODYPUMP HEAVY 5:35pm *(5:30–5:35pm only if finish 4:30; tight if 5:00 finish)* | BODYCOMBAT 6:30pm |
+| **Tue** | LES MILLS CEREMONY 6:00pm | — |
+| **Wed** | BODYPUMP 6:00pm; LES MILLS CEREMONY 6:00pm | — |
+| **Thu** | LES MILLS CEREMONY 6:00pm; BODYPUMP HEAVY 6:20pm | — |
+| **Fri** | — | BODYCOMBAT 5:00pm *(only if finish 4:30 & ride direct; impossible if 5:00 finish)* |
 | **Sat** | BODYPUMP 9:15am; LES MILLS CEREMONY 9:30am | Les Mills SHAPES 8:25am |
-| **Sun** | BODYPUMP 8:45am; LES MILLS CEREMONY 9:45am — **excluded (church)** | — |
+| **Sun** | — *(excluded — church)* | — |
 
-**Suggested anchor:** Sat 9:15am NPAC BODYPUMP or Sat 9:30am NPAC LES MILLS CEREMONY (or Sat 9:00am Oasis SELcius), then easy pool/sauna. Optional second session: Wed 6:00pm NPAC BODYPUMP/CEREMONY or Oasis SELcius. Sunday morning excluded (church); no Sunday late-afternoon/evening strength class at either centre. (Also in **Target Oasis** and **Target NPAC** sheets of the workbook.)
+Excluded as work clashes: weekday 6am classes, Mon/Wed/Fri 9:25am BodyPump, Tue 10:30am Mat Pilates, Wed 8:50/9:00am SHAPES. **Suggested anchor:** Sat 9:15am NPAC BODYPUMP or Sat 9:30am NPAC LES MILLS CEREMONY (or Sat 9:00am Oasis SELcius), then easy pool/sauna. Optional second session: Wed 6:00pm NPAC BODYPUMP/CEREMONY or Oasis SELcius; if finishing 4:30, Mon 5:30pm Ceremony / 5:35pm BodyPump Heavy or Fri 5:00pm BodyCombat at NPAC become possible (tight). (Also in **Target Oasis** and **Target NPAC** sheets.)
 
 ## Upper-body strength
 
