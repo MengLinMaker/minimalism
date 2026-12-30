@@ -964,54 +964,62 @@ def main():
     fill_for_yearly(ws_focus, "E", 2, end_focus)
     fill_for_yearly(ws_focus, "F", 2, end_focus)
 
-    # Target timetable: only the upper-body strength/toning group classes that match the goal
-    target_headers = ["Target", "Day", "Time", "Venue", "Class", "Type / benefit", "Notes"]
-    target_rows = [
-        ["BEST", "Mon", "6:00am", "Oasis", "SELcius - Box", "45m coached boxing + HIIT circuit; upper/core/legs", "Oasis portal; cap 12"],
-        ["BEST", "Mon", "9:25am", "NPAC", "BODYPUMP", "45-60m barbell full-body resistance (best pure strength)", "NPAC portal; live"],
-        ["BEST", "Mon", "5:30pm", "NPAC", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit (barbells/sleds/rowers/KBs)", "cap 16; live"],
-        ["BEST", "Mon", "5:35pm", "NPAC", "BODYPUMP HEAVY", "45-60m heavier barbell full-body strength", "live pop-up; confirm"],
-        ["BEST", "Mon", "6:15pm", "Oasis", "SELcius", "45m small-group functional strength/HIIT circuit", "cap 12; live"],
-        ["OPTIONAL", "Mon", "6:30pm", "NPAC", "BODYCOMBAT", "60m boxing upper-body/core/cardio", "live; less progressive resistance"],
-        ["BEST", "Tue", "6:00am", "NPAC", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "cap 16; live"],
-        ["OPTIONAL", "Tue", "6:00am", "NPAC", "Les Mills SHAPES", "NPAC strength-challenge eligible class", "live; confirm content"],
-        ["OPTIONAL", "Tue", "10:30am", "Oasis", "Mat Pilates", "45m core/control (daytime)", "cap 15"],
-        ["BEST", "Tue", "6:00pm", "NPAC", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "cap 16; live"],
-        ["BEST", "Wed", "6:00am", "Oasis", "SELcius", "45m small-group functional strength/HIIT circuit", "cap 12; live"],
-        ["OPTIONAL", "Wed", "8:50am", "NPAC", "Les Mills SHAPES", "NPAC strength-challenge eligible class", "live; confirm content"],
-        ["OPTIONAL", "Wed", "9:00am", "NPAC", "Les Mills SHAPES", "NPAC strength-challenge eligible class", "live; confirm content"],
-        ["BEST", "Wed", "9:25am", "NPAC", "BODYPUMP", "45-60m barbell full-body resistance", "live"],
-        ["BEST", "Wed", "6:00pm", "NPAC", "BODYPUMP", "45-60m barbell full-body resistance", "live"],
-        ["BEST", "Wed", "6:00pm", "NPAC", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "cap 16; live"],
-        ["BEST", "Wed", "6:00pm", "Oasis", "SELcius", "45m small-group functional strength/HIIT circuit", "cap 12; live"],
-        ["BEST", "Thu", "6:00am", "NPAC", "BODYPUMP", "45-60m barbell full-body resistance", "live"],
-        ["BEST", "Thu", "6:00am", "NPAC", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "live"],
-        ["BEST", "Thu", "6:00pm", "NPAC", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "cap 16; live"],
-        ["BEST", "Thu", "6:20pm", "NPAC", "BODYPUMP HEAVY", "45-60m heavier barbell full-body strength", "live pop-up; confirm"],
-        ["BEST", "Fri", "6:00am", "NPAC", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "live"],
-        ["BEST", "Fri", "9:25am", "NPAC", "BODYPUMP", "45-60m barbell full-body resistance", "live"],
-        ["OPTIONAL", "Fri", "5:00pm", "NPAC", "BODYCOMBAT", "45m boxing upper-body/core/cardio", "live; less progressive resistance"],
-        ["BEST", "Fri", "6:00pm", "Oasis", "SELcius - Box", "45m coached boxing + HIIT circuit; upper/core/legs", "Oasis portal; cap 12"],
-        ["OPTIONAL", "Sat", "8:25am", "NPAC", "Les Mills SHAPES", "NPAC strength-challenge eligible class", "live; confirm content"],
-        ["BEST", "Sat", "9:00am", "Oasis", "SELcius", "45m small-group functional strength/HIIT circuit", "cap 12; live"],
-        ["BEST", "Sat", "9:15am", "NPAC", "BODYPUMP", "45-60m barbell full-body resistance (best pure strength)", "live; weekend anchor"],
-        ["BEST", "Sat", "9:30am", "NPAC", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "cap 16; live; weekend anchor"],
-        ["OPTIONAL", "Sat", "9:50am", "Oasis", "Core", "30m abs/back/glutes core", "cap 9; live"],
+    # Target sheets: separate Oasis and NPAC, only the upper-body strength/toning group classes
+    target_headers = ["Target", "Day", "Time", "Class", "Type / benefit", "Notes"]
+    oasis_target_rows = [
+        ["BEST", "Mon", "6:00am", "SELcius - Box", "45m coached boxing + HIIT circuit; upper/core/legs", "cap 12; live"],
+        ["BEST", "Mon", "6:15pm", "SELcius", "45m small-group functional strength/HIIT circuit", "cap 12; live"],
+        ["OPTIONAL", "Tue", "10:30am", "Mat Pilates", "45m core/control (daytime)", "cap 15"],
+        ["BEST", "Wed", "6:00am", "SELcius", "45m small-group functional strength/HIIT circuit", "cap 12; live"],
+        ["BEST", "Wed", "6:00pm", "SELcius", "45m small-group functional strength/HIIT circuit", "cap 12; live"],
+        ["BEST", "Fri", "6:00pm", "SELcius - Box", "45m coached boxing + HIIT circuit; upper/core/legs", "cap 12; live"],
+        ["BEST", "Sat", "9:00am", "SELcius", "45m small-group functional strength/HIIT circuit", "cap 12; live; weekend anchor"],
+        ["OPTIONAL", "Sat", "9:50am", "Core", "30m abs/back/glutes core", "cap 9; live"],
     ]
-    ws_target = wb.create_sheet("Target Timetable")
-    end_target = write_table(ws_target, target_headers, target_rows, "TargetTimetable")
-    target_widths = [11, 8, 10, 9, 26, 62, 38]
-    for i, w in enumerate(target_widths, 1):
-        ws_target.column_dimensions[get_column_letter(i)].width = w
-    ws_target.row_dimensions[1].height = 30
-    for r in range(2, end_target + 1):
-        cell = ws_target.cell(row=r, column=1)
-        if cell.value == "BEST":
-            cell.fill = PatternFill("solid", fgColor="C6EFCE")
-            cell.font = Font(bold=True, color="006100")
-        else:
-            cell.fill = PatternFill("solid", fgColor="FFF2CC")
-            cell.font = Font(color="7F6000")
+    npac_target_rows = [
+        ["BEST", "Mon", "9:25am", "BODYPUMP", "45-60m barbell full-body resistance (best pure strength)", "live"],
+        ["BEST", "Mon", "5:30pm", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit (barbells/sleds/rowers/KBs)", "cap 16; live"],
+        ["BEST", "Mon", "5:35pm", "BODYPUMP HEAVY", "45-60m heavier barbell full-body strength", "live pop-up; confirm"],
+        ["OPTIONAL", "Mon", "6:30pm", "BODYCOMBAT", "60m boxing upper-body/core/cardio", "live; less progressive resistance"],
+        ["BEST", "Tue", "6:00am", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "cap 16; live"],
+        ["OPTIONAL", "Tue", "6:00am", "Les Mills SHAPES", "NPAC strength-challenge eligible class", "live; confirm content"],
+        ["BEST", "Tue", "6:00pm", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "cap 16; live"],
+        ["BEST", "Wed", "9:25am", "BODYPUMP", "45-60m barbell full-body resistance", "live"],
+        ["OPTIONAL", "Wed", "8:50am", "Les Mills SHAPES", "NPAC strength-challenge eligible class", "live; confirm content"],
+        ["OPTIONAL", "Wed", "9:00am", "Les Mills SHAPES", "NPAC strength-challenge eligible class", "live; confirm content"],
+        ["BEST", "Wed", "6:00pm", "BODYPUMP", "45-60m barbell full-body resistance", "live"],
+        ["BEST", "Wed", "6:00pm", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "cap 16; live"],
+        ["BEST", "Thu", "6:00am", "BODYPUMP", "45-60m barbell full-body resistance", "live"],
+        ["BEST", "Thu", "6:00am", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "live"],
+        ["BEST", "Thu", "6:00pm", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "cap 16; live"],
+        ["BEST", "Thu", "6:20pm", "BODYPUMP HEAVY", "45-60m heavier barbell full-body strength", "live pop-up; confirm"],
+        ["BEST", "Fri", "6:00am", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "live"],
+        ["BEST", "Fri", "9:25am", "BODYPUMP", "45-60m barbell full-body resistance", "live"],
+        ["OPTIONAL", "Fri", "5:00pm", "BODYCOMBAT", "45m boxing upper-body/core/cardio", "live; less progressive resistance"],
+        ["OPTIONAL", "Sat", "8:25am", "Les Mills SHAPES", "NPAC strength-challenge eligible class", "live; confirm content"],
+        ["BEST", "Sat", "9:15am", "BODYPUMP", "45-60m barbell full-body resistance (best pure strength)", "live; weekend anchor"],
+        ["BEST", "Sat", "9:30am", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "cap 16; live; weekend anchor"],
+        ["BEST", "Sun", "8:45am", "BODYPUMP", "45-60m barbell full-body resistance", "live; EXCLUDED - church morning"],
+        ["BEST", "Sun", "9:45am", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "cap 16; live; EXCLUDED - church morning"],
+    ]
+    target_widths = [11, 8, 10, 26, 62, 38]
+    for sheet_name, table_name, rows_t in (
+        ("Target Oasis", "TargetOasis", oasis_target_rows),
+        ("Target NPAC", "TargetNPAC", npac_target_rows),
+    ):
+        ws_target = wb.create_sheet(sheet_name)
+        end_target = write_table(ws_target, target_headers, rows_t, table_name)
+        for i, w in enumerate(target_widths, 1):
+            ws_target.column_dimensions[get_column_letter(i)].width = w
+        ws_target.row_dimensions[1].height = 30
+        for r in range(2, end_target + 1):
+            cell = ws_target.cell(row=r, column=1)
+            if cell.value == "BEST":
+                cell.fill = PatternFill("solid", fgColor="C6EFCE")
+                cell.font = Font(bold=True, color="006100")
+            else:
+                cell.fill = PatternFill("solid", fgColor="FFF2CC")
+                cell.font = Font(color="7F6000")
 
     ws3 = wb.create_sheet("Notes")
     ws3.column_dimensions["A"].width = 32
@@ -1019,7 +1027,7 @@ def main():
     ws3["A1"] = "Fitness activities - how to read this workbook"
     ws3["A1"].font = Font(bold=True, size=14)
     notes = [
-        ("Sheets", "Candidates = full filterable list (77 rows, trimmed columns). Shortlist = 9 under-cap/time-fit candidates with full detail, sorted by toning tier. Focus = simplified quick decision sheet (6 options incl. Boulder Lab). Target Timetable = only the NPAC/Oasis upper-body strength/toning classes to target (BEST/OPTIONAL). Notes = definitions/verification."),
+        ("Sheets", "Candidates = full filterable list (77 rows, trimmed columns). Shortlist = 9 under-cap/time-fit candidates with full detail, sorted by toning tier. Focus = simplified quick decision sheet (7 options, Oasis and NPAC separate). Target Oasis + Target NPAC = only the upper-body strength/toning classes to target per venue (BEST/OPTIONAL). Notes = definitions/verification."),
         ("Toning tiers", "Top > High > Medium > Low. Top = strongest progressive full-body resistance / high-skill strength-control (e.g. BodyPump/HYROX, calisthenics/gymnastics, BJJ/wrestling, aerial/pole). High = strong resistance/control but more endurance or mixed; Medium = full-body movement/conditioning not consistent progressive resistance; Low = primarily social/artistic/cardio. All movement contributes some toning."),
         ("Bike assumption", "Travel simplified: assume bike within 45 min one-way for all options for planning; bike column in Candidates shows calibrated minutes at your 15 km/h typical (16-18 km/h smooth roads). 30 min one-way ~7.5-9 km."),
         ("Cost convention", "Low/High yearly = cheapest vs dearest ongoing option x 52 weekly sessions/year. Intro offers/joining fees in Cost basis. Budget fit <= $1.5k/yr; hard cap not paying over A$1.5k/yr."),
@@ -1034,7 +1042,7 @@ def main():
         ("Key verifications", "Infinity Gym from $12.99/wk (Flexi $15.99 + fees); Revo $504-660/yr; Dandenong Oasis/NPAC Gym & Aquatic $20.95/wk 12-mo = $1,089/yr includes group fitness at both, no-min $27/wk = $1,404/yr; NPAC live BodyPump + LES MILLS CEREMONY + Oasis SELcius verified via PerfectGym portal Jan 2027; 'Virtual' NPAC classes are screened not live; confirm joining fees/Reformer surcharge; Pure MVMT $40/class/$55-65wk (over cap); South East BJJ $30 casual = $1,560 (over cap); Shukokai Karate $1,680 (over); The Pole Room $2,184 (over)."),
         ("Swimming", "Oasis/NPAC pool + aqua classes included in membership; lap swimming is low-load cardio/upper-back endurance and evidence (Lahart & Metsios 2017) shows modest fat/lean-mass benefits but it does not replace progressive resistance for strength/muscle; use as optional bonus/active recovery, not the one weekly group activity; group option: Casey Seals Masters Mon/Wed 7-8:30pm $889-1,248/yr; NPAC Intro Swim Wed 6pm (learn-to-swim, cap 6)."),
         ("Oasis redevelopment", "New $122M Oasis Aquatics and Wellbeing is under construction at Mills Reserve, opening expected 2027 (Q3 2027 practical completion in council Oct 2026 report). Old Dandenong Oasis still operating with reduced group fitness (SELcius/Core/Aqua/Yoga etc; no BodyPump/Boxing on live Jan 2027 portal, though a 2022 Oasis PDF had Sat 9:30am BodyPump and website still describes it). Strength classes currently concentrated at reciprocal NPAC (BodyPump/Heavy, LES MILLS CEREMONY, SHAPES). New centre will include Level 1 dry health/fitness facilities but its group fitness program is not yet published - confirm with South East Leisure whether BodyPump/classes expand after opening."),
-        ("Target pick", "Target Timetable sheet = only strength/upper-body toning group classes at NPAC/Oasis, marked BEST (BodyPump, BodyPump Heavy, LES MILLS CEREMONY, Oasis SELcius/SELcius-Box) vs OPTIONAL (BodyCombat, SHAPES, Mat Pilates, Core). Suggested weekly anchor: Sat 9:15am NPAC BodyPump or Sat 9:30am LES MILLS CEREMONY, then easy pool at NPAC; optional second session Wed 6pm BodyPump/Ceremony or Oasis SELcius. Sunday morning classes excluded (church); no Sunday late-afternoon/evening strength class at either centre in Jan 2027."),
+        ("Target pick", "Target Oasis + Target NPAC sheets separate the classes by venue. BEST = BodyPump/BodyPump Heavy/LES MILLS CEREMONY/SELcius/SELcius-Box; OPTIONAL = BodyCombat/SHAPES/Mat Pilates/Core. Suggested weekly anchor: Sat 9:15am NPAC BodyPump or Sat 9:30am LES MILLS CEREMONY (or Sat 9am Oasis SELcius), then easy pool; optional second session Wed 6pm NPAC BodyPump/Ceremony or Oasis SELcius. Sunday morning classes excluded (church); no Sunday late-afternoon/evening strength class at either centre."),
     ]
     for i, (k, v) in enumerate(notes, 3):
         ws3.cell(row=i, column=1, value=k).font = Font(bold=True)
