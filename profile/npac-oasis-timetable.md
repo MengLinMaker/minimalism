@@ -117,6 +117,28 @@ changes settle. (Portal horizon was ~3 weeks: Sat 30 Jan+ returned no data on
 SELcius 12, Core 9). Public holidays/instructor leave can still cancel
 individual classes — check the portal the day before.
 
+## Saturday class comparison — SELcius vs Core vs CEREMONY vs SHAPES
+
+All four ran every Saturday checked (2, 9, 16, 23 Jan 2027), so they are
+"Consistent" — the difference is training style and how much upper-body
+resistance they give.
+
+| Class | Venue / time | Format & equipment | Upper-body / toning | Intensity / impact | Group & coaching | Best if you want |
+|---|---|---|---|---|---|---|
+| **SELcius** | **Oasis 9:00am** (45m, cap 12) | Coached functional training circuit, MyZone HR; functional movements + HIIT intervals; bodyweight/functional equipment | Full-body strength-endurance, moderate upper-body; less pure upper-body load than barbell/Ceremony | Medium-high; mixed impact | Small group (12), closest location (~10 min bike) | Smaller-group coaching, closer trip, functional strength + sweat |
+| **Core** | **Oasis 9:50am** (30m, cap 9) | Mat/functional core class: abs, back, glutes | Core-focused; **not** primary upper-body toning | Low-medium; low impact | Small group (9); can stack after SELcius (9:00–9:45 → 9:50–10:20) | Adding a core finisher after SELcius |
+| **LES MILLS CEREMONY** (portal: CEREMONY HYROX) | **NPAC 9:30am** (45m, cap 16) | Coached full-body functional circuit: Olympic barbells, sleds, rowers, ski ergs, air bikes, kettlebells, battle ropes | **Strong full-body + upper-body** (ropes, ski erg, barbell carries/presses, rowers), core; strength + cardio conditioning | Medium-high to high, high energy; mixed impact | Larger group (16) with "team energy", expert coach | Best all-round Saturday: upper-body + full-body, fun and varied, won't be boring |
+| **Les Mills SHAPES** | **NPAC 8:25am** (45m, cap 15) | Low-impact sculpt/Pilates/barre/power-yoga fusion; light plates (1–2.5 kg), sculpt band, sliders | Toning endurance, lots of pulses/holds; targets **core, glutes, legs** with upper body integrated; light loads only | Medium-high intensity but **low impact** | Group class, instructor-led; earlier start | Controlled, low-impact sculpting/toning without jumping or heavy lifting |
+| *Reference:* **BODYPUMP** | **NPAC 9:15am** (seasonal normal-term only) | Barbell + plates, high-rep full-body resistance | **Best pure upper-body/full-body resistance** | Medium-high strength endurance | Group (cap 25), instructor-led | Heaviest/cleanest resistance stimulus; only when normal-term timetable runs |
+
+**Ranking for your goal (upper-body toning, not boring, legs already cycling-covered):**
+1. **BODYPUMP 9:15am NPAC** — best pure resistance, but seasonal/normal-term only; confirm it is running.
+2. **LES MILLS CEREMONY 9:30am NPAC** — best *consistent* all-round Saturday: real upper-body/full-body strength + cardio, coached, team energy, varied equipment.
+3. **SELcius 9:00am Oasis** — good nearby small-group functional option; stack **Core 9:50am** only if you want extra core (not upper-body).
+4. **SHAPES 8:25am NPAC** — good low-impact/controlled toning and core/glute/leg burn, but lighter upper-body load (1–2.5 kg plates/bands) and leg/core biased — less ideal given cycling already covers legs.
+
+**Saturday practical pick:** **CEREMONY 9:30am NPAC** (consistent) as the anchor; if you want pure barbell work and it is on, swap in **BODYPUMP 9:15am**. Closer alternative: **Oasis SELcius 9:00am** (+ optional Core 9:50am). Pool/sauna after: NPAC pool open to 7pm weekends, Oasis open to 6pm.
+
 ## Full live strength-class snapshot (unfiltered)
 
 Useful if work hours change or for a weekend/early-morning session.
@@ -244,3 +266,5 @@ through the week but is kept separate pending access/surcharge confirmation.
   Seasonal Oasis, Seasonal NPAC. Seasonal includes normal-term-only classes
   (Sat NPAC BODYPUMP, Tue 6pm CEREMONY, Fri 6pm Oasis SELcius–Box, Fri 5pm
   BODYCOMBAT, Wed 6pm Oasis SELcius [3/4]) and pop-ups (BODYPUMP HEAVY).
+- **2026-12-30** — Saturday class comparison added: SELcius vs Core vs
+  LES MILLS CEREMONY vs Les Mills SHAPES (plus BODYPUMP reference).
