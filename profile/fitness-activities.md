@@ -224,35 +224,44 @@ cost and everyday routine matter more than artistic expression or weekend
 classes. **Energy Badminton** is
 the best pure Saturday-night social option, with moderate toning.
 
-## Target timetable — separated by venue (work-filtered, week of 18–24 Jan 2027)
+## Target timetable — split by venue + consistency (work-filtered, Jan 2027)
 
-Assumes **work Mon–Fri 8:00am–4:30pm or 8:30am–5:00pm** and bike travel from Dandenong area (Oasis ~10 min, NPAC ~18 min). Only live/in-person group strength/upper-body toning classes worth targeting; weekday mornings/daytime classes are excluded as work clashes; Sunday morning excluded (church). Same $20.95/wk Gym & Aquatic membership covers both centres. **BEST** = primary strength/toning; **OPTIONAL** = supplement.
+Assumes **work Mon–Fri 8:00am–4:30pm or 8:30am–5:00pm**, Sunday church, and bike travel (Oasis ~10 min, NPAC ~18 min). Only live group strength/upper-body toning classes worth targeting. **Consistent** = listed in every week checked across 4, 11, 18, 25 Jan 2027; **Seasonal** = normal-term only, missed holiday weeks, or pop-up. **BEST** = primary strength/toning; **OPTIONAL** = supplement. Weekday 6am/daytime classes excluded as work clashes; Sunday excluded (church). Same $20.95/wk Gym & Aquatic membership covers both centres; re-check live portal before relying on a slot.
 
-### Oasis target classes (work-feasible)
+### Consistent — Oasis
 
 | Day | BEST | OPTIONAL |
 |---|---|---|
 | **Mon** | SELcius 6:15pm | — |
-| **Tue** | — | — |
-| **Wed** | SELcius 6:00pm | — |
-| **Thu** | — | — |
-| **Fri** | SELcius–Box 6:00pm | — |
 | **Sat** | SELcius 9:00am | Core 9:50am |
-| **Sun** | — | — |
 
-### NPAC target classes (work-feasible)
+### Consistent — NPAC
 
 | Day | BEST | OPTIONAL |
 |---|---|---|
-| **Mon** | LES MILLS CEREMONY 5:30pm; BODYPUMP HEAVY 5:35pm *(5:30–5:35pm only if finish 4:30; tight if 5:00 finish)* | BODYCOMBAT 6:30pm |
-| **Tue** | LES MILLS CEREMONY 6:00pm | — |
+| **Mon** | LES MILLS CEREMONY 5:30pm *(only if finish 4:30; tight if 5:00 finish)* | BODYCOMBAT 6:30pm |
 | **Wed** | BODYPUMP 6:00pm; LES MILLS CEREMONY 6:00pm | — |
-| **Thu** | LES MILLS CEREMONY 6:00pm; BODYPUMP HEAVY 6:20pm | — |
-| **Fri** | — | BODYCOMBAT 5:00pm *(only if finish 4:30 & ride direct; impossible if 5:00 finish)* |
-| **Sat** | BODYPUMP 9:15am; LES MILLS CEREMONY 9:30am | Les Mills SHAPES 8:25am |
-| **Sun** | — *(excluded — church)* | — |
+| **Thu** | LES MILLS CEREMONY 6:00pm | — |
+| **Sat** | LES MILLS CEREMONY 9:30am | Les Mills SHAPES 8:25am |
 
-Excluded as work clashes: weekday 6am classes, Mon/Wed/Fri 9:25am BodyPump, Tue 10:30am Mat Pilates, Wed 8:50/9:00am SHAPES. **Suggested anchor:** Sat 9:15am NPAC BODYPUMP or Sat 9:30am NPAC LES MILLS CEREMONY (or Sat 9:00am Oasis SELcius), then easy pool/sauna. Optional second session: Wed 6:00pm NPAC BODYPUMP/CEREMONY or Oasis SELcius; if finishing 4:30, Mon 5:30pm Ceremony / 5:35pm BodyPump Heavy or Fri 5:00pm BodyCombat at NPAC become possible (tight). (Also in **Target Oasis** and **Target NPAC** sheets.)
+### Seasonal — Oasis
+
+| Day | BEST | OPTIONAL |
+|---|---|---|
+| **Wed** | SELcius 6:00pm *(3/4 weeks; missed 6 Jan)* | — |
+| **Fri** | SELcius–Box 6:00pm *(normal-term only; absent holiday weeks 8/15 Jan)* | — |
+
+### Seasonal — NPAC
+
+| Day | BEST | OPTIONAL |
+|---|---|---|
+| **Mon** | BODYPUMP HEAVY 5:35pm *(pop-up; only if finish 4:30)* | — |
+| **Tue** | LES MILLS CEREMONY 6:00pm *(normal-term only)* | — |
+| **Thu** | BODYPUMP HEAVY 6:20pm *(pop-up)* | — |
+| **Fri** | — | BODYCOMBAT 5:00pm *(normal-term only; only if finish 4:30 & ride direct)* |
+| **Sat** | BODYPUMP 9:15am *(normal-term only; present 23 Jan, absent holiday weeks)* | — |
+
+**Suggested anchor:** **Sat 9:30am NPAC LES MILLS CEREMONY** (consistent) or **Sat 9:00am Oasis SELcius** (+ Core 9:50am, consistent), then easy pool/sauna. When normal-term **Sat 9:15am NPAC BODYPUMP** runs, use that as the pure-strength anchor. Optional second session: **Wed 6:00pm NPAC BODYPUMP/CEREMONY** (consistent) or **Oasis SELcius 6:00pm** (seasonal 3/4). (Also in **Consistent Oasis**, **Consistent NPAC**, **Seasonal Oasis**, **Seasonal NPAC** sheets; snapshot + re-check guide in [npac-oasis-timetable.md](npac-oasis-timetable.md).)
 
 ## Upper-body strength
 

@@ -23,54 +23,77 @@ Confirm at sign-up: joining fee (not shown on the $20.95 card), whether the
 $20.95 plan qualifies as "Full Access" for **Reformer Pilates** (otherwise $25
 casual), and whether access carries into the new Oasis when it opens.
 
-## Target classes — Oasis (work-feasible)
+## Target classes — split by venue and consistency (work-feasible)
 
-**BEST** = primary upper-body/strength-toning; **OPTIONAL** = supplement.
-Oasis currently runs **no BodyPump/Boxing** on the live portal (despite older
-website/2022 timetable references). Its resistance offering is SELcius /
-SELcius–Box / Core / Mat Pilates.
+Filtered for assumed work **Mon–Fri 8:00am–4:30pm or 8:30am–5:00pm**, Sunday
+church, and bike travel (Oasis ~10 min, NPAC ~18 min). **BEST** = primary
+upper-body/strength-toning; **OPTIONAL** = supplement.
+
+**Consistency method:** checked four weeks of portal data — Mon 4 Jan, 11 Jan,
+18 Jan and 25 Jan 2027 (mix of holiday period and normal term). **Consistent**
+= listed in every week checked; **Seasonal** = normal-term only, missed a
+holiday week, or explicitly pop-up/special. Consistency is not a guarantee:
+public holidays, instructor leave, low attendance and term changes can still
+cancel classes — check the portal the day before. Weekday daytime/6am classes
+are excluded as work clashes.
+
+### Consistent — Oasis
 
 | Day | BEST | OPTIONAL |
 |---|---|---|
 | **Mon** | SELcius 6:15pm | — |
-| **Tue** | — | — |
-| **Wed** | SELcius 6:00pm | — |
-| **Thu** | — | — |
-| **Fri** | SELcius–Box 6:00pm | — |
 | **Sat** | SELcius 9:00am | Core 9:50am |
-| **Sun** | — | — |
 
-Class details:
-- **SELcius** — 45 min, cap 12, coached; MyZone functional training combining
-  functional movements + high-intensity intervals (strength/endurance/cardio).
-  Not a pure barbell strength class.
-- **SELcius–Box** — 45 min, cap 12; boxing + HIIT, full-body strength/agility.
-- **Core** — 30 min, cap 9; abs/back/glutes.
-
-## Target classes — NPAC (work-feasible)
+### Consistent — NPAC
 
 | Day | BEST | OPTIONAL |
 |---|---|---|
-| **Mon** | LES MILLS CEREMONY 5:30pm; BODYPUMP HEAVY 5:35pm *(only if finish 4:30; tight if 5:00 finish)* | BODYCOMBAT 6:30pm |
-| **Tue** | LES MILLS CEREMONY 6:00pm | — |
+| **Mon** | LES MILLS CEREMONY 5:30pm *(only if finish 4:30; tight if 5:00 finish)* | BODYCOMBAT 6:30pm |
 | **Wed** | BODYPUMP 6:00pm; LES MILLS CEREMONY 6:00pm | — |
-| **Thu** | LES MILLS CEREMONY 6:00pm; BODYPUMP HEAVY 6:20pm | — |
-| **Fri** | — | BODYCOMBAT 5:00pm *(only if finish 4:30 & ride direct; impossible if 5:00 finish)* |
-| **Sat** | BODYPUMP 9:15am; LES MILLS CEREMONY 9:30am | Les Mills SHAPES 8:25am |
-| **Sun** | — *(excluded — church)* | — |
+| **Thu** | LES MILLS CEREMONY 6:00pm | — |
+| **Sat** | LES MILLS CEREMONY 9:30am | Les Mills SHAPES 8:25am |
 
-Class details:
+### Seasonal — Oasis
+
+| Day | BEST | OPTIONAL |
+|---|---|---|
+| **Wed** | SELcius 6:00pm *(3/4 weeks checked; missed 6 Jan holiday week)* | — |
+| **Fri** | SELcius–Box 6:00pm *(normal-term only; absent holiday weeks 8/15 Jan)* | — |
+
+### Seasonal — NPAC
+
+| Day | BEST | OPTIONAL |
+|---|---|---|
+| **Mon** | BODYPUMP HEAVY 5:35pm *(pop-up special; only if finish 4:30)* | — |
+| **Tue** | LES MILLS CEREMONY 6:00pm *(normal-term only; present 19/26 Jan, absent 5/12 Jan)* | — |
+| **Thu** | BODYPUMP HEAVY 6:20pm *(pop-up special)* | — |
+| **Fri** | — | BODYCOMBAT 5:00pm *(normal-term only; only if finish 4:30 & ride direct)* |
+| **Sat** | BODYPUMP 9:15am *(normal-term only; present 23 Jan, absent 2/9/16 Jan)* | — |
+
+**Class notes:**
+- **SELcius** — 45 min, cap 12, coached; MyZone functional training combining
+  functional movements + high-intensity intervals (strength/endurance/cardio);
+  not pure barbell strength.
+- **SELcius–Box** — 45 min, cap 12; boxing + HIIT, full-body strength/agility.
+- **Core** — 30 min, cap 9; abs/back/glutes.
 - **BODYPUMP / BODYPUMP HEAVY** — barbell + plates, high reps, full-body
-  resistance; HEAVY is the heavier pop-up variant (confirm it is running).
-- **LES MILLS CEREMONY** (shown in portal as **CEREMONY HYROX**) — 45 min,
-  cap 16, coached full-body circuit with barbells/plates, sleds, rowers, ski
-  ergs, air bikes, kettlebells, battle ropes; strength + cardio conditioning.
+  resistance; HEAVY is the heavier pop-up variant.
+- **LES MILLS CEREMONY** (portal: **CEREMONY HYROX**) — 45 min, cap 16, coached
+  full-body circuit with barbells/plates, sleds, rowers, ski ergs, air bikes,
+  kettlebells, battle ropes; strength + cardio conditioning.
 - **BODYCOMBAT** — boxing-inspired upper-body/core/cardio; less progressive
   resistance.
 - **Les Mills SHAPES** — listed by NPAC as an eligible strength-challenge class
-  (content confirm on first go).
+  (confirm content).
 - **Reformer Pilates (live)** — exists at NPAC; official page says included for
   "Full Access memberships", casual $25/class — confirm the $20.95 plan.
+
+**Suggested anchor:** **Sat 9:30am NPAC LES MILLS CEREMONY** (consistent) or
+**Sat 9:00am Oasis SELcius** (+ 9:50am Core, consistent), then easy pool/sauna.
+If **Sat 9:15am NPAC BODYPUMP** is running (normal term), it is the best pure
+resistance option. Optional weekday second session: **Wed 6:00pm NPAC
+BODYPUMP/CEREMONY** (consistent) or **Oasis SELcius 6:00pm** (seasonal 3/4).
+Mon 5:30pm NPAC Ceremony is consistent but only comfortable on a 4:30 finish.
 
 ## Is Saturday consistently on? (checked 4 consecutive Saturdays)
 
@@ -216,3 +239,8 @@ through the week but is kept separate pending access/surcharge confirmation.
 - **2026-12-30** — Saturday consistency check across 2, 9, 16, 23 Jan 2027:
   Oasis SELcius/Core + NPAC CEREMONY/SHAPES listed every Saturday; NPAC live
   BODYPUMP 9:15am normal-term only (not live during holiday schedule).
+- **2026-12-30** — 4-week consistency check (4, 11, 18, 25 Jan 2027): target
+  classes split into four sheets/tables — Consistent Oasis, Consistent NPAC,
+  Seasonal Oasis, Seasonal NPAC. Seasonal includes normal-term-only classes
+  (Sat NPAC BODYPUMP, Tue 6pm CEREMONY, Fri 6pm Oasis SELcius–Box, Fri 5pm
+  BODYCOMBAT, Wed 6pm Oasis SELcius [3/4]) and pop-ups (BODYPUMP HEAVY).
