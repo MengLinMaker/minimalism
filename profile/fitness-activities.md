@@ -226,18 +226,18 @@ the best pure Saturday-night social option, with moderate toning.
 
 ## Target timetable — split by venue + consistency (work-filtered, Jan 2027)
 
-Assumes **work Mon–Fri 8:00am–4:30pm or 8:30am–5:00pm**, Sunday church, and bike travel (Oasis ~10 min, NPAC ~18 min). Only live group strength/upper-body toning classes worth targeting. **Consistent** = listed in every week checked across 4, 11, 18, 25 Jan 2027; **Seasonal** = normal-term only, missed holiday weeks, or pop-up. **BEST** = primary strength/toning; **OPTIONAL** = supplement. Weekday 6am/daytime classes excluded as work clashes; Sunday excluded (church). Same $20.95/wk Gym & Aquatic membership covers both centres; re-check live portal before relying on a slot.
+Assumes **work Mon–Fri 8:00am–4:30pm or 8:30am–5:00pm**, Sunday church, and bike travel (Oasis ~10 min, NPAC ~18 min). Only live group strength/upper-body toning classes worth targeting. **Consistent** = listed in every week checked across 4, 11, 18, 25 Jan 2027; **Seasonal** = normal-term only, missed holiday weeks, or pop-up. **PRIMARY** = upper-body/strength anchor; **SECONDARY** = supplement. Tables sorted primary first. Weekday 6am/daytime classes excluded as work clashes; Sunday excluded (church). Same $20.95/wk Gym & Aquatic membership covers both centres; re-check live portal before relying on a slot.
 
 ### Consistent — Oasis
 
-| Day | BEST | OPTIONAL |
+| Day | PRIMARY | SECONDARY |
 |---|---|---|
 | **Mon** | SELcius 6:15pm | — |
 | **Sat** | SELcius 9:00am | Core 9:50am |
 
 ### Consistent — NPAC
 
-| Day | BEST | OPTIONAL |
+| Day | PRIMARY | SECONDARY |
 |---|---|---|
 | **Mon** | LES MILLS CEREMONY 5:30pm *(only if finish 4:30; tight if 5:00 finish)* | BODYCOMBAT 6:30pm |
 | **Wed** | BODYPUMP 6:00pm; LES MILLS CEREMONY 6:00pm | — |
@@ -246,14 +246,14 @@ Assumes **work Mon–Fri 8:00am–4:30pm or 8:30am–5:00pm**, Sunday church, an
 
 ### Seasonal — Oasis
 
-| Day | BEST | OPTIONAL |
+| Day | PRIMARY | SECONDARY |
 |---|---|---|
 | **Wed** | SELcius 6:00pm *(3/4 weeks; missed 6 Jan)* | — |
 | **Fri** | SELcius–Box 6:00pm *(normal-term only; absent holiday weeks 8/15 Jan)* | — |
 
 ### Seasonal — NPAC
 
-| Day | BEST | OPTIONAL |
+| Day | PRIMARY | SECONDARY |
 |---|---|---|
 | **Mon** | BODYPUMP HEAVY 5:35pm *(pop-up; only if finish 4:30)* | — |
 | **Tue** | LES MILLS CEREMONY 6:00pm *(normal-term only)* | — |

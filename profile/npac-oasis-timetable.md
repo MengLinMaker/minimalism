@@ -39,14 +39,14 @@ are excluded as work clashes.
 
 ### Consistent — Oasis
 
-| Day | BEST | OPTIONAL |
+| Day | PRIMARY | SECONDARY |
 |---|---|---|
 | **Mon** | SELcius 6:15pm | — |
 | **Sat** | SELcius 9:00am | Core 9:50am |
 
 ### Consistent — NPAC
 
-| Day | BEST | OPTIONAL |
+| Day | PRIMARY | SECONDARY |
 |---|---|---|
 | **Mon** | LES MILLS CEREMONY 5:30pm *(only if finish 4:30; tight if 5:00 finish)* | BODYCOMBAT 6:30pm |
 | **Wed** | BODYPUMP 6:00pm; LES MILLS CEREMONY 6:00pm | — |
@@ -55,14 +55,14 @@ are excluded as work clashes.
 
 ### Seasonal — Oasis
 
-| Day | BEST | OPTIONAL |
+| Day | PRIMARY | SECONDARY |
 |---|---|---|
 | **Wed** | SELcius 6:00pm *(3/4 weeks checked; missed 6 Jan holiday week)* | — |
 | **Fri** | SELcius–Box 6:00pm *(normal-term only; absent holiday weeks 8/15 Jan)* | — |
 
 ### Seasonal — NPAC
 
-| Day | BEST | OPTIONAL |
+| Day | PRIMARY | SECONDARY |
 |---|---|---|
 | **Mon** | BODYPUMP HEAVY 5:35pm *(pop-up special; only if finish 4:30)* | — |
 | **Tue** | LES MILLS CEREMONY 6:00pm *(normal-term only; present 19/26 Jan, absent 5/12 Jan)* | — |
