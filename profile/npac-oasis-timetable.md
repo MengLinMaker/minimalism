@@ -99,9 +99,9 @@ are excluded as work clashes.
 
 **Suggested anchor (upper-body preference):** **P1 BODYPUMP** — Sat 9:15am
 NPAC when normal term runs, or Wed 6:00pm NPAC (consistent); load upper-body
-tracks heavier. If BodyPump is off: **P3 BOXING** — NPAC BODYCOMBAT Mon 6:30pm
-(consistent) or Oasis SELcius–Box Fri 6:00pm (seasonal); or **P2 CEREMONY** —
-Sat 9:30am NPAC (consistent), then easy pool/sauna. Support only: Oasis Core
+tracks heavier. If BodyPump is off: **P2 CEREMONY** — Sat 9:30am NPAC
+(consistent); or **P3 BOXING** — NPAC BODYCOMBAT Mon 6:30pm (consistent) or
+Oasis SELcius–Box Fri 6:00pm (seasonal), then easy pool/sauna. Support only: Oasis Core
 9:50am, NPAC SHAPES 8:25am.
 
 ## Is Saturday consistently on? (checked 4 consecutive Saturdays)
@@ -279,5 +279,5 @@ through the week but is kept separate pending access/surcharge confirmation.
   LES MILLS CEREMONY vs Les Mills SHAPES (plus BODYPUMP reference); ranking
   adjusted for upper-body emphasis (cycling already covers legs).
 - **2026-12-30** — Priority order finalised: P1 BODYPUMP (incl. HEAVY) >
-  P3 BOXING (BODYCOMBAT / SELcius–Box) > P3 LES MILLS CEREMONY > P4 SELcius >
+  P2 LES MILLS CEREMONY > P3 BOXING (BODYCOMBAT / SELcius–Box) > P4 SELcius >
   P5 SUPPORT (SHAPES / Core); target sheets sorted by rank.
