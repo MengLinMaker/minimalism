@@ -1,0 +1,193 @@
+# NPAC + Dandenong Oasis — timetable snapshot & re-check guide
+
+**This is a snapshot, not a live feed.** Timetables change (holiday schedules,
+term changes, class reshuffles, the new Oasis opening in 2027). Re-check before
+relying on a slot or booking a membership.
+
+- **Last verified:** 30 Dec 2026 against the live South East Leisure PerfectGym portal
+- **Normal week inspected:** Mon 18 – Sun 24 Jan 2027 (after the Christmas reduced timetable ended Sun 17 Jan 2027); Mon 25 Jan spot-check matched
+- **Holiday schedule:** reduced timetable Mon 21 Dec 2026 – Sun 17 Jan 2027
+- **Portal horizon:** PerfectGym only showed ~2–3 weeks ahead on 30 Dec 2026 (Feb dates returned empty)
+- **Work assumption used for "work-feasible" targets:** Mon–Fri 8:00am–4:30pm or 8:30am–5:00pm; Sunday morning assumed church
+- **Travel assumption:** bike from Dandenong area — Oasis ~2.6 km / ~10 min; NPAC ~4.7 km / ~18 min
+
+## Membership access
+
+The **Gym & Aquatic** membership at **$20.95/wk on a 12-month minimum
+($1,089/yr)** — or **$27/wk no minimum term ($1,404/yr)** — includes:
+- gym access at **NPAC + Dandenong Oasis**
+- **group fitness at NPAC + Dandenong Oasis**
+- aquatic access at both (pool, spa, sauna, hydro)
+
+Confirm at sign-up: joining fee (not shown on the $20.95 card), whether the
+$20.95 plan qualifies as "Full Access" for **Reformer Pilates** (otherwise $25
+casual), and whether access carries into the new Oasis when it opens.
+
+## Target classes — Oasis (work-feasible)
+
+**BEST** = primary upper-body/strength-toning; **OPTIONAL** = supplement.
+Oasis currently runs **no BodyPump/Boxing** on the live portal (despite older
+website/2022 timetable references). Its resistance offering is SELcius /
+SELcius–Box / Core / Mat Pilates.
+
+| Day | BEST | OPTIONAL |
+|---|---|---|
+| **Mon** | SELcius 6:15pm | — |
+| **Tue** | — | — |
+| **Wed** | SELcius 6:00pm | — |
+| **Thu** | — | — |
+| **Fri** | SELcius–Box 6:00pm | — |
+| **Sat** | SELcius 9:00am | Core 9:50am |
+| **Sun** | — | — |
+
+Class details:
+- **SELcius** — 45 min, cap 12, coached; MyZone functional training combining
+  functional movements + high-intensity intervals (strength/endurance/cardio).
+  Not a pure barbell strength class.
+- **SELcius–Box** — 45 min, cap 12; boxing + HIIT, full-body strength/agility.
+- **Core** — 30 min, cap 9; abs/back/glutes.
+
+## Target classes — NPAC (work-feasible)
+
+| Day | BEST | OPTIONAL |
+|---|---|---|
+| **Mon** | LES MILLS CEREMONY 5:30pm; BODYPUMP HEAVY 5:35pm *(only if finish 4:30; tight if 5:00 finish)* | BODYCOMBAT 6:30pm |
+| **Tue** | LES MILLS CEREMONY 6:00pm | — |
+| **Wed** | BODYPUMP 6:00pm; LES MILLS CEREMONY 6:00pm | — |
+| **Thu** | LES MILLS CEREMONY 6:00pm; BODYPUMP HEAVY 6:20pm | — |
+| **Fri** | — | BODYCOMBAT 5:00pm *(only if finish 4:30 & ride direct; impossible if 5:00 finish)* |
+| **Sat** | BODYPUMP 9:15am; LES MILLS CEREMONY 9:30am | Les Mills SHAPES 8:25am |
+| **Sun** | — *(excluded — church)* | — |
+
+Class details:
+- **BODYPUMP / BODYPUMP HEAVY** — barbell + plates, high reps, full-body
+  resistance; HEAVY is the heavier pop-up variant (confirm it is running).
+- **LES MILLS CEREMONY** (shown in portal as **CEREMONY HYROX**) — 45 min,
+  cap 16, coached full-body circuit with barbells/plates, sleds, rowers, ski
+  ergs, air bikes, kettlebells, battle ropes; strength + cardio conditioning.
+- **BODYCOMBAT** — boxing-inspired upper-body/core/cardio; less progressive
+  resistance.
+- **Les Mills SHAPES** — listed by NPAC as an eligible strength-challenge class
+  (content confirm on first go).
+- **Reformer Pilates (live)** — exists at NPAC; official page says included for
+  "Full Access memberships", casual $25/class — confirm the $20.95 plan.
+
+## Full live strength-class snapshot (unfiltered)
+
+Useful if work hours change or for a weekend/early-morning session.
+
+### Oasis — all live toning-relevant classes (week 18–24 Jan 2027)
+
+| Day | Class | Time |
+|---|---|---|
+| Mon | SELcius–Box | 6:00am |
+| Mon | SELcius | 6:15pm |
+| Tue | Mat Pilates | 10:30am |
+| Wed | SELcius | 6:00am |
+| Wed | SELcius | 6:00pm |
+| Fri | SELcius–Box | 6:00pm |
+| Sat | SELcius | 9:00am |
+| Sat | Core | 9:50am |
+
+Also on Oasis timetable but not targeted for strength/toning: Aqua Fit, Aqua
+Movers, Aqua Fun, Aqua Zumba, Yoga/Yin/Vinyasa/Hatha, Meditation, Zumba, Lite
+Pace Fitness.
+
+### NPAC — all live strength-relevant classes (week 18–24 Jan 2027)
+
+| Day | Class | Time |
+|---|---|---|
+| Mon | BODYPUMP | 9:25am |
+| Mon | BODYPUMP HEAVY | 5:35pm |
+| Mon | LES MILLS CEREMONY | 5:30pm |
+| Mon | BODYCOMBAT | 6:30pm |
+| Tue | LES MILLS CEREMONY | 6:00am & 6:00pm |
+| Tue | Les Mills SHAPES | 6:00am |
+| Wed | BODYPUMP | 9:25am & 6:00pm |
+| Wed | LES MILLS CEREMONY | 6:00pm |
+| Wed | Les Mills SHAPES | 8:50am & 9:00am |
+| Thu | LES MILLS CEREMONY | 6:00am & 6:00pm |
+| Thu | BODYPUMP | 6:00am |
+| Thu | BODYPUMP HEAVY | 6:20pm |
+| Fri | LES MILLS CEREMONY | 6:00am |
+| Fri | BODYPUMP | 9:25am |
+| Fri | BODYCOMBAT | 5:00pm |
+| Sat | Les Mills SHAPES | 8:25am |
+| Sat | BODYPUMP | 9:15am |
+| Sat | LES MILLS CEREMONY | 9:30am |
+| Sun | BODYPUMP | 8:45am *(church clash)* |
+| Sun | LES MILLS CEREMONY | 9:45am *(church clash)* |
+
+**Excluded from NPAC strengths list:** every class prefixed **Virtual**
+(screened Les Mills workouts, no live coach), e.g. Virtual BODYPUMP, Virtual
+CORE, Virtual RPM, Virtual The Trip. **Reformer Pilates (LIVE CLASS)** runs
+through the week but is kept separate pending access/surcharge confirmation.
+
+## Suggested anchor
+
+- **Weekend anchor:** Sat 9:15am NPAC **BODYPUMP** (pure resistance) or Sat
+  9:30am NPAC **LES MILLS CEREMONY** (coached circuit), then easy pool/sauna
+  (NPAC pool open to 7pm weekends). Closer alternative: Sat 9:00am Oasis
+  **SELcius** (+ 9:50am Core).
+- **Weekday backup (if finish 4:30 or 5:00):** Wed 6:00pm NPAC
+  BODYPUMP/CEREMONY or Oasis SELcius; Tue/Thu 6:00pm NPAC CEREMONY; Thu 6:20pm
+  BODYPUMP HEAVY; Mon 6:15pm Oasis SELcius; Fri 6:00pm Oasis SELcius–Box.
+  Mon 5:30/5:35pm NPAC only if you finish 4:30; Fri 5:00pm BODYCOMBAT only if
+  you finish 4:30 and ride straight there.
+- **No Sunday late-afternoon/evening strength class** at either centre; Sunday
+  morning is blocked by church. There are no 7:30pm+ strength classes either.
+
+## Why Oasis looks limited right now
+
+- New **$122M Oasis Aquatics and Wellbeing** is under construction at Mills
+  Reserve, expected to open **2027** (council Oct 2026 report: practical
+  completion expected Q3 2027). Old Oasis is still operating during
+  construction with a reduced group-fitness program, and will be decommissioned
+  / largely demolished after the new centre opens.
+- A **2022 Oasis timetable PDF** had **Sat 9:30am BodyPump** and the website
+  still describes BodyPump/Boxing/HIIT, but those are **not on the live Jan
+  2027 portal**. Strength classes are currently concentrated at reciprocal
+  **NPAC** (BODYPUMP/HEAVY, LES MILLS CEREMONY, SHAPES).
+- New Oasis will include Level 1 dry health/fitness facilities; its group
+  fitness program/timetable is not yet published — ask South East Leisure
+  whether BodyPump/Boxing return after opening.
+
+## How to re-check (5–10 min)
+
+1. **Live portal — Oasis:** https://southeastleisure.perfectgym.com.au/ClientPortal2/#/Classes/1/List
+2. **Live portal — NPAC:** https://southeastleisure.perfectgym.com.au/ClientPortal2/#/Classes/2/List
+   Use **Change club** and the arrows to move weeks. Book/see classes up to
+   ~7 days ahead via the member portal.
+3. **Check when:**
+   - before signing up / before first visit
+   - after **17 Jan 2027** (holiday timetable ends)
+   - monthly or whenever a class disappears
+   - when **new Oasis opens in 2027**
+   - if you want weekday 6am / 9:25am / 10:30am classes (work-hours dependent)
+4. **Watch for:** **Virtual** classes (screened, not live); holiday reduced
+   schedules; class caps filling (BodyPump 25, Ceremony 16, SELcius 12, Core 9);
+   body/timetable changes at Oasis during construction.
+5. **Portal data source used for this snapshot:** PerfectGym ClientPortal2
+   endpoint `POST /ClientPortal2/Classes/ClassCalendar/DailyClasses` with JSON
+   `{"clubId":1|2,"date":"YYYY-MM-DD","categoryId":null,"timeTableId":null,"trainerId":null,"activityCategoryId":null,"zoneId":null}`
+   (club `1` = Dandenong Oasis, `2` = NPAC). Class detail/description:
+   `POST /ClientPortal2/Classes/ClassCalendar/Details` with `{"classId": <id>}`.
+   Example:
+   ```sh
+   curl -s -X POST 'https://southeastleisure.perfectgym.com.au/ClientPortal2/Classes/ClassCalendar/DailyClasses' \
+     -H 'Content-Type: application/json' \
+     -d '{"clubId":2,"date":"2027-01-23","categoryId":null,"timeTableId":null,"trainerId":null,"activityCategoryId":null,"zoneId":null}'
+   ```
+
+## Related
+
+- [Fitness activities profile](fitness-activities.md) — goals, costs, Focus list
+- [Fitness activities workbook](fitness-activities.xlsx) — sheets `Target Oasis`
+  and `Target NPAC` (work-filtered), `Focus`, `Candidates`, `Shortlist`, `Notes`
+- Rebuild workbook: `python3 scripts/build_fitness_workbook.py`
+
+## Changelog
+
+- **2026-12-30** — Initial verified snapshot from live portal (normal week
+  18–24 Jan 2027); class descriptions checked; work-hours + church filters
+  applied to target sheets.

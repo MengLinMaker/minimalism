@@ -48,5 +48,7 @@ A requirement is sharp enough when it can accept or reject a specific product:
   baseline and social weekend-afternoon activity plan
 - [Fitness activities workbook](fitness-activities.xlsx) — filterable nearby
   candidates: yearly costs, Dandenong travel, toning and upper-body coverage
+- [NPAC + Oasis timetable snapshot](npac-oasis-timetable.md) — verified class
+  times, work-hours filter, re-check guide and sources
 - [Clothing weather profile](clothing-weather-profile.md)
 - [Clothing colour profile](clothing-colour-profile.md)

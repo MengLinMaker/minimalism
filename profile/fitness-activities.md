@@ -3,6 +3,8 @@
 Filterable workbook of nearby candidates (costs, travel from Dandenong,
 upper-body coverage): [fitness-activities.xlsx](fitness-activities.xlsx).
 Rebuild with `python3 scripts/build_fitness_workbook.py`.
+Verified NPAC/Oasis class times, re-check guide and snapshot date:
+[npac-oasis-timetable.md](npac-oasis-timetable.md).
 
 ## Goal
 
