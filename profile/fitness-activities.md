@@ -232,12 +232,6 @@ Assumes **work Mon–Fri 8:00am–4:30pm or 8:30am–5:00pm**, Sunday church, an
 - **Term** = normal-term timetable only (not during reduced holiday schedule)
 - **Popup** = POP-UP Program Special / limited-run class — confirm it is running
 
-### Weekly — Oasis
-
-| Priority | Day | Time | Class | Notes |
-|---|---|---|---|---|
-| **NONE** | — | — | — | No verified upper-body resistance class on current Oasis timetable; re-check portal / new Oasis 2027 |
-
 ### Weekly — NPAC
 
 | Priority | Day | Time | Class | Notes |
@@ -248,24 +242,12 @@ Assumes **work Mon–Fri 8:00am–4:30pm or 8:30am–5:00pm**, Sunday church, an
 | **P2 CEREMONY** | Thu | 6:00pm | LES MILLS CEREMONY | 4/4 weeks; cap 16; after work |
 | **P2 CEREMONY** | Sat | 9:30am | LES MILLS CEREMONY | 4/4 weeks; cap 16; weekly weekend anchor |
 
-### Term — Oasis
-
-| Priority | Day | Time | Class | Notes |
-|---|---|---|---|---|
-| **NONE** | — | — | — | No verified upper-body resistance class currently at Oasis; re-check portal / new Oasis 2027 |
-
 ### Term — NPAC
 
 | Priority | Day | Time | Class | Notes |
 |---|---|---|---|---|
 | **P1 BODYPUMP** | Sat | 9:15am | BODYPUMP | Normal-term timetable only (present 23 Jan; absent 2/9/16 Jan holiday weeks); confirm each term |
 | **P2 CEREMONY** | Tue | 6:00pm | LES MILLS CEREMONY | Normal-term only (present 19/26 Jan; absent 5/12 Jan); cap 16 |
-
-### Popup — Oasis
-
-| Priority | Day | Time | Class | Notes |
-|---|---|---|---|---|
-| **NONE** | — | — | — | No verified upper-body resistance class currently at Oasis; re-check portal / new Oasis 2027 |
 
 ### Popup — NPAC
 
@@ -274,7 +256,9 @@ Assumes **work Mon–Fri 8:00am–4:30pm or 8:30am–5:00pm**, Sunday church, an
 | **P1 BODYPUMP** | Mon | 5:35pm | BODYPUMP HEAVY | POP-UP Program Special; limited run; confirm; only if finish 4:30 |
 | **P1 BODYPUMP** | Thu | 6:20pm | BODYPUMP HEAVY | POP-UP Program Special; limited run; confirm |
 
-**Suggested anchor (upper-body resistance):** **P1 BODYPUMP** — Wed 6:00pm NPAC weekly; Sat 9:15am NPAC when normal term runs. If BodyPump is off: **P2 CEREMONY** — Sat 9:30am NPAC weekly, or weekday Mon 5:30pm / Wed 6pm / Thu 6pm NPAC, then easy pool/sauna. (Also in **Weekly/Term/Popup Oasis/NPAC** sheets; snapshot + re-check guide in [npac-oasis-timetable.md](npac-oasis-timetable.md).)
+**Oasis:** no verified upper-body resistance class on the current timetable (legacy BodyPump/Boxing descriptions are not scheduled; SELcius is functional HIIT, Core/Pilates/Aqua/Yoga/Zumba are not loaded upper-body resistance). Re-check the portal / new Oasis 2027.
+
+**Suggested anchor (upper-body resistance):** **P1 BODYPUMP** — Wed 6:00pm NPAC weekly; Sat 9:15am NPAC when normal term runs. If BodyPump is off: **P2 CEREMONY** — Sat 9:30am NPAC weekly, or weekday Mon 5:30pm / Wed 6pm / Thu 6pm NPAC, then easy pool/sauna. (Also in **Weekly NPAC**, **Term NPAC**, **Popup NPAC** sheets; snapshot + re-check guide in [npac-oasis-timetable.md](npac-oasis-timetable.md).)
 
 ## Upper-body strength
 
