@@ -964,26 +964,23 @@ def main():
     fill_for_yearly(ws_focus, "E", 2, end_focus)
     fill_for_yearly(ws_focus, "F", 2, end_focus)
 
-    # Target sheets: only classes with meaningful upper-body resistance, split venue + consistency
+    # Target sheets: meaningful upper-body resistance only, split cadence (Weekly/Term/Popup) x venue
     target_headers = ["Priority", "Day", "Time", "Class", "Type / benefit", "Pattern / notes"]
-    consistent_oasis_rows = [
-        ["NONE", "—", "—", "—", "No verified upper-body resistance class on current Oasis timetable", "Oasis classes are functional HIIT / boxing / core / low-load — excluded as cardio or insufficient upper-body resistance; re-check portal; new Oasis opens 2027"],
-    ]
-    seasonal_oasis_rows = [
-        ["NONE", "—", "—", "—", "No verified upper-body resistance class on current Oasis timetable", "Excluded low-resistance/cardio/core classes; re-check portal / new Oasis 2027"],
-    ]
-    consistent_npac_rows = [
+    none_oasis = [["NONE", "—", "—", "—", "No verified upper-body resistance class on current Oasis timetable", "Oasis classes are functional HIIT / boxing / core / low-load — excluded; re-check portal / new Oasis 2027"]]
+    weekly_npac_rows = [
         ["P1 BODYPUMP", "Wed", "6:00pm", "BODYPUMP", "45-60m barbell full-body resistance; load upper-body tracks heavier, keep leg tracks lighter", "4/4 weeks checked; after work; top upper-body resistance"],
         ["P2 CEREMONY", "Mon", "5:30pm", "LES MILLS CEREMONY", "45m coached loaded functional circuit (Olympic barbells/plates, kettlebells, ropes, ski erg, rowers); bias upper-body stations heavy", "4/4 weeks checked; cap 16; only if finish 4:30 (tight if 5:00)"],
         ["P2 CEREMONY", "Wed", "6:00pm", "LES MILLS CEREMONY", "45m coached loaded functional circuit; bias upper-body stations heavy", "4/4 weeks checked; cap 16; after work"],
         ["P2 CEREMONY", "Thu", "6:00pm", "LES MILLS CEREMONY", "45m coached loaded functional circuit; bias upper-body stations heavy", "4/4 weeks checked; cap 16; after work"],
         ["P2 CEREMONY", "Sat", "9:30am", "LES MILLS CEREMONY", "45m coached loaded functional circuit; bias upper-body stations heavy", "4/4 weeks checked; cap 16; consistent weekend anchor"],
     ]
-    seasonal_npac_rows = [
-        ["P1 BODYPUMP", "Mon", "5:35pm", "BODYPUMP HEAVY", "45-60m heavier barbell full-body resistance; upper-body tracks heavier", "POP-UP special; normal-term only; confirm; only if finish 4:30"],
-        ["P1 BODYPUMP", "Thu", "6:20pm", "BODYPUMP HEAVY", "45-60m heavier barbell full-body resistance; upper-body tracks heavier", "POP-UP special; normal-term only; confirm"],
-        ["P1 BODYPUMP", "Sat", "9:15am", "BODYPUMP", "45-60m barbell full-body resistance; best pure upper-body resistance", "Normal-term only (present 23 Jan; absent 2/9/16 Jan holiday weeks); confirm each term; weekend top priority"],
-        ["P2 CEREMONY", "Tue", "6:00pm", "LES MILLS CEREMONY", "45m coached loaded functional circuit; bias upper-body stations heavy", "Normal-term only (present 19 & 26 Jan; absent 5 & 12 Jan holiday weeks); cap 16"],
+    term_npac_rows = [
+        ["P1 BODYPUMP", "Sat", "9:15am", "BODYPUMP", "45-60m barbell full-body resistance; best pure upper-body resistance", "Normal-term timetable only (present 23 Jan; absent 2/9/16 Jan holiday weeks); confirm each term; weekend top priority"],
+        ["P2 CEREMONY", "Tue", "6:00pm", "LES MILLS CEREMONY", "45m coached loaded functional circuit; bias upper-body stations heavy", "Normal-term timetable only (present 19 & 26 Jan; absent 5 & 12 Jan holiday weeks); cap 16"],
+    ]
+    popup_npac_rows = [
+        ["P1 BODYPUMP", "Mon", "5:35pm", "BODYPUMP HEAVY", "45-60m heavier barbell full-body resistance; upper-body tracks heavier", "POP-UP Program Special; limited run; confirm it is running; only if finish 4:30"],
+        ["P1 BODYPUMP", "Thu", "6:20pm", "BODYPUMP HEAVY", "45-60m heavier barbell full-body resistance; upper-body tracks heavier", "POP-UP Program Special; limited run; confirm it is running"],
     ]
     target_widths = [16, 8, 10, 26, 70, 64]
     rank_fill = {
@@ -993,10 +990,12 @@ def main():
     }
     day_order = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"]
     for sheet_name, table_name, rows_t in (
-        ("Consistent Oasis", "ConsistentOasis", consistent_oasis_rows),
-        ("Consistent NPAC", "ConsistentNPAC", consistent_npac_rows),
-        ("Seasonal Oasis", "SeasonalOasis", seasonal_oasis_rows),
-        ("Seasonal NPAC", "SeasonalNPAC", seasonal_npac_rows),
+        ("Weekly Oasis", "WeeklyOasis", none_oasis),
+        ("Weekly NPAC", "WeeklyNPAC", weekly_npac_rows),
+        ("Term Oasis", "TermOasis", none_oasis),
+        ("Term NPAC", "TermNPAC", term_npac_rows),
+        ("Popup Oasis", "PopupOasis", none_oasis),
+        ("Popup NPAC", "PopupNPAC", popup_npac_rows),
     ):
         ws_target = wb.create_sheet(sheet_name)
         rows_t = sorted(rows_t, key=lambda r: (r[0][:2], day_order.index(r[1]) if r[1] in day_order else 99, r[2]))
@@ -1017,7 +1016,7 @@ def main():
     ws3["A1"] = "Fitness activities - how to read this workbook"
     ws3["A1"].font = Font(bold=True, size=14)
     notes = [
-        ("Sheets", "Candidates = full filterable list (77 rows, trimmed columns). Shortlist = 9 under-cap/time-fit candidates with full detail, sorted by toning tier. Focus = simplified quick decision sheet (7 options, Oasis and NPAC separate). Target sheets split by venue AND consistency: Consistent Oasis, Consistent NPAC, Seasonal Oasis, Seasonal NPAC (work-hours filtered); Priority column = P1 BODYPUMP (incl. HEAVY) > P2 LES MILLS CEREMONY only (meaningful upper-body resistance; boxing/SELcius/core/sculpt/Aqua/Yoga/Zumba excluded; Oasis has no verified class). Notes = definitions/verification."),
+        ("Sheets", "Candidates = full filterable list (77 rows, trimmed columns). Shortlist = 9 under-cap/time-fit candidates with full detail. Focus = simplified quick decision sheet (7 options, Oasis and NPAC separate). Target sheets split by cadence x venue: Weekly Oasis/NPAC, Term Oasis/NPAC, Popup Oasis/NPAC; only meaningful upper-body resistance classes included (P1 BODYPUMP incl. HEAVY > P2 LES MILLS CEREMONY); Oasis has none verified currently. Notes = definitions/verification."),
         ("Toning tiers", "Top > High > Medium > Low. Top = strongest progressive full-body resistance / high-skill strength-control (e.g. BodyPump/HYROX, calisthenics/gymnastics, BJJ/wrestling, aerial/pole). High = strong resistance/control but more endurance or mixed; Medium = full-body movement/conditioning not consistent progressive resistance; Low = primarily social/artistic/cardio. All movement contributes some toning."),
         ("Bike assumption", "Travel simplified: assume bike within 45 min one-way for all options for planning; bike column in Candidates shows calibrated minutes at your 15 km/h typical (16-18 km/h smooth roads). 30 min one-way ~7.5-9 km."),
         ("Cost convention", "Low/High yearly = cheapest vs dearest ongoing option x 52 weekly sessions/year. Intro offers/joining fees in Cost basis. Budget fit <= $1.5k/yr; hard cap not paying over A$1.5k/yr."),
@@ -1032,7 +1031,7 @@ def main():
         ("Key verifications", "Infinity Gym from $12.99/wk (Flexi $15.99 + fees); Revo $504-660/yr; Dandenong Oasis/NPAC Gym & Aquatic $20.95/wk 12-mo = $1,089/yr includes group fitness at both, no-min $27/wk = $1,404/yr; NPAC live BodyPump + LES MILLS CEREMONY + Oasis SELcius verified via PerfectGym portal Jan 2027; 'Virtual' NPAC classes are screened not live; confirm joining fees/Reformer surcharge; Pure MVMT $40/class/$55-65wk (over cap); South East BJJ $30 casual = $1,560 (over cap); Shukokai Karate $1,680 (over); The Pole Room $2,184 (over)."),
         ("Swimming", "Oasis/NPAC pool + aqua classes included in membership; lap swimming is low-load cardio/upper-back endurance and evidence (Lahart & Metsios 2017) shows modest fat/lean-mass benefits but it does not replace progressive resistance for strength/muscle; use as optional bonus/active recovery, not the one weekly group activity; group option: Casey Seals Masters Mon/Wed 7-8:30pm $889-1,248/yr; NPAC Intro Swim Wed 6pm (learn-to-swim, cap 6)."),
         ("Oasis redevelopment", "New $122M Oasis Aquatics and Wellbeing is under construction at Mills Reserve, opening expected 2027 (Q3 2027 practical completion in council Oct 2026 report). Old Dandenong Oasis still operating with reduced group fitness (SELcius/Core/Aqua/Yoga etc; no BodyPump/Boxing on live Jan 2027 portal, though a 2022 Oasis PDF had Sat 9:30am BodyPump and website still describes it). Strength classes currently concentrated at reciprocal NPAC (BodyPump/Heavy, LES MILLS CEREMONY, SHAPES). New centre will include Level 1 dry health/fitness facilities but its group fitness program is not yet published - confirm with South East Leisure whether BodyPump/classes expand after opening."),
-        ("Target pick", "Consistent Oasis/NPAC/Seasonal Oasis/Seasonal NPAC sheets are filtered for assumed work Mon-Fri 8:00-4:30 or 8:30-5:00 and include ONLY classes with meaningful upper-body resistance. Priority: P1 BODYPUMP (incl. HEAVY) > P2 LES MILLS CEREMONY; load upper-body tracks/stations heavy, keep legs lighter. Excluded: BODYCOMBAT/SELcius-Box (boxing cardio), Oasis SELcius (functional HIIT, unverified upper resistance), SHAPES/Core/Mat Pilates (leg/core/light), Aqua/Yoga/Zumba. Consistency checked 4 weeks (4, 11, 18, 25 Jan 2027): Consistent = every week; Seasonal = normal-term only/missed holiday weeks/pop-up. Suggested anchor: Sat 9:15am NPAC BODYPUMP when normal term runs (P1); otherwise Sat 9:30am NPAC LES MILLS CEREMONY (P2 consistent). Weekday second session: Wed 6:00pm NPAC BODYPUMP (P1) or Mon 5:30pm/Wed 6pm/Thu 6pm CEREMONY (P2). Oasis has no verified upper-body resistance class currently — re-check portal / new Oasis 2027."),
+        ("Target pick", "Target sheets are split into Weekly / Term / Popup, each by Oasis and NPAC. Filtered for work Mon-Fri 8:00-4:30 or 8:30-5:00 and ONLY meaningful upper-body resistance classes (P1 BODYPUMP incl. HEAVY > P2 LES MILLS CEREMONY); boxing/SELcius/core/sculpt/Aqua/Yoga/Zumba excluded. Weekly = 4/4 weeks checked (Wed 6pm BodyPump; Mon 5:30pm/Wed 6pm/Thu 6pm/Sat 9:30am Ceremony at NPAC). Term = normal-term timetable only (Sat 9:15am BodyPump; Tue 6pm Ceremony at NPAC). Popup = POP-UP Program Special/limited run (Mon 5:35pm & Thu 6:20pm BODYPUMP HEAVY). Oasis: no verified upper-body resistance class in any category currently; re-check portal / new Oasis 2027. Anchors: Sat 9:30am NPAC Ceremony (weekly) or Sat 9:15am NPAC BodyPump when term runs; easy pool after."),
     ]
     for i, (k, v) in enumerate(notes, 3):
         ws3.cell(row=i, column=1, value=k).font = Font(bold=True)

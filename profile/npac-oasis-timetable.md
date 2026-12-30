@@ -23,34 +23,30 @@ Confirm at sign-up: joining fee (not shown on the $20.95 card), whether the
 $20.95 plan qualifies as "Full Access" for **Reformer Pilates** (otherwise $25
 casual), and whether access carries into the new Oasis when it opens.
 
-## Target classes — upper-body resistance only (work-feasible)
+## Target classes — upper-body resistance only, by cadence × venue (work-feasible)
 
 Filtered for assumed work **Mon–Fri 8:00am–4:30pm or 8:30am–5:00pm**, Sunday
 church, and bike travel (Oasis ~10 min, NPAC ~18 min).
 
-The aim is to **complement cycling cardio/endurance with upper-body
-resistance**, so only classes with meaningful loaded upper-body resistance are
-kept: **P1 BODYPUMP (incl. HEAVY) > P2 LES MILLS CEREMONY**. Excluded as cardio,
-core-only or insufficient upper-body resistance: BODYCOMBAT / SELcius–Box
+Aim: complement cycling cardio/endurance with **upper-body resistance**, so only
+classes with meaningful loaded upper-body resistance are kept: **P1 BODYPUMP
+(incl. HEAVY) > P2 LES MILLS CEREMONY**. Excluded: BODYCOMBAT / SELcius–Box
 (boxing), Oasis SELcius (functional HIIT), SHAPES, Core, Mat Pilates, Aqua,
 Yoga, Zumba. Oasis currently has **no verified upper-body resistance class**;
 re-check the portal or wait for BodyPump to return / new Oasis 2027.
 
-**Consistency method:** checked four weeks of portal data — Mon 4 Jan, 11 Jan,
-18 Jan and 25 Jan 2027 (mix of holiday period and normal term). **Consistent**
-= listed in every week checked; **Seasonal** = normal-term only, missed a
-holiday week, or explicitly pop-up/special. Consistency is not a guarantee:
-public holidays, instructor leave, low attendance and term changes can still
-cancel classes — check the portal the day before. Weekday daytime/6am classes
-are excluded as work clashes.
+Cadence definitions: **Weekly** = listed every week checked (4, 11, 18, 25 Jan
+2027); **Term** = normal-term timetable only (not during reduced holiday/season
+schedule); **Popup** = POP-UP Program Special / limited-run class, confirm it is
+running. Consistency is still not a guarantee — check the portal the day before.
 
-### Consistent — Oasis
+### Weekly — Oasis
 
 | Priority | Day | Time | Class | Notes |
 |---|---|---|---|---|
 | **NONE** | — | — | — | No verified upper-body resistance class on current Oasis timetable; re-check portal / new Oasis 2027 |
 
-### Consistent — NPAC
+### Weekly — NPAC
 
 | Priority | Day | Time | Class | Notes |
 |---|---|---|---|---|
@@ -58,22 +54,33 @@ are excluded as work clashes.
 | **P2 CEREMONY** | Mon | 5:30pm | LES MILLS CEREMONY | 4/4 weeks; cap 16; only if finish 4:30 (tight if 5:00) |
 | **P2 CEREMONY** | Wed | 6:00pm | LES MILLS CEREMONY | 4/4 weeks; cap 16; after work |
 | **P2 CEREMONY** | Thu | 6:00pm | LES MILLS CEREMONY | 4/4 weeks; cap 16; after work |
-| **P2 CEREMONY** | Sat | 9:30am | LES MILLS CEREMONY | 4/4 weeks; cap 16; consistent weekend anchor |
+| **P2 CEREMONY** | Sat | 9:30am | LES MILLS CEREMONY | 4/4 weeks; cap 16; weekly weekend anchor |
 
-### Seasonal — Oasis
+### Term — Oasis
 
 | Priority | Day | Time | Class | Notes |
 |---|---|---|---|---|
 | **NONE** | — | — | — | No verified upper-body resistance class currently at Oasis; re-check portal / new Oasis 2027 |
 
-### Seasonal — NPAC
+### Term — NPAC
 
 | Priority | Day | Time | Class | Notes |
 |---|---|---|---|---|
-| **P1 BODYPUMP** | Mon | 5:35pm | BODYPUMP HEAVY | Pop-up; normal-term only; confirm; only if finish 4:30 |
-| **P1 BODYPUMP** | Thu | 6:20pm | BODYPUMP HEAVY | Pop-up; normal-term only; confirm |
-| **P1 BODYPUMP** | Sat | 9:15am | BODYPUMP | Normal-term only (present 23 Jan; absent holiday weeks); confirm each term |
+| **P1 BODYPUMP** | Sat | 9:15am | BODYPUMP | Normal-term timetable only (present 23 Jan; absent 2/9/16 Jan holiday weeks); confirm each term |
 | **P2 CEREMONY** | Tue | 6:00pm | LES MILLS CEREMONY | Normal-term only (present 19/26 Jan; absent 5/12 Jan); cap 16 |
+
+### Popup — Oasis
+
+| Priority | Day | Time | Class | Notes |
+|---|---|---|---|---|
+| **NONE** | — | — | — | No verified upper-body resistance class currently at Oasis; re-check portal / new Oasis 2027 |
+
+### Popup — NPAC
+
+| Priority | Day | Time | Class | Notes |
+|---|---|---|---|---|
+| **P1 BODYPUMP** | Mon | 5:35pm | BODYPUMP HEAVY | POP-UP Program Special; limited run; confirm; only if finish 4:30 |
+| **P1 BODYPUMP** | Thu | 6:20pm | BODYPUMP HEAVY | POP-UP Program Special; limited run; confirm |
 
 **Class notes:**
 - **SELcius** — 45 min, cap 12, coached; MyZone functional training combining
@@ -93,11 +100,11 @@ are excluded as work clashes.
 - **Reformer Pilates (live)** — exists at NPAC; official page says included for
   "Full Access memberships", casual $25/class — confirm the $20.95 plan.
 
-**Suggested anchor (upper-body resistance):** **P1 BODYPUMP** — Sat 9:15am
-NPAC when normal term runs, or Wed 6:00pm NPAC (consistent); load upper-body
-tracks heavier. If BodyPump is off: **P2 CEREMONY** — Sat 9:30am NPAC
-(consistent) or weekday Mon 5:30pm / Wed 6pm / Thu 6pm NPAC, then easy pool/sauna.
-Oasis currently has no verified upper-body resistance class.
+**Suggested anchor (upper-body resistance):** **P1 BODYPUMP** — Wed 6:00pm
+NPAC weekly; Sat 9:15am NPAC when normal term runs; load upper-body tracks
+heavier. If BodyPump is off: **P2 CEREMONY** — Sat 9:30am NPAC weekly or
+weekday Mon 5:30pm / Wed 6pm / Thu 6pm NPAC, then easy pool/sauna. Oasis
+currently has no verified upper-body resistance class.
 
 ## Is Saturday consistently on? (checked 4 consecutive Saturdays)
 
@@ -273,7 +280,7 @@ through the week but is kept separate pending access/surcharge confirmation.
 - **2026-12-30** — Saturday class comparison added: SELcius vs Core vs
   LES MILLS CEREMONY vs Les Mills SHAPES (plus BODYPUMP reference); ranking
   adjusted for upper-body emphasis (cycling already covers legs).
-- **2026-12-30** — Narrowed targets to verified upper-body resistance only:
-  P1 BODYPUMP (incl. HEAVY) > P2 LES MILLS CEREMONY. Boxing/SELcius/SHAPES/
-  Core/Aqua/Yoga/Zumba excluded as cardio/core/low resistance; Oasis has no
-  verified upper-body resistance class.
+- **2026-12-30** — Narrowed targets to verified upper-body resistance only and
+  split by cadence × venue: Weekly/Term/Popup Oasis/NPAC sheets. P1 BODYPUMP
+  (incl. HEAVY) > P2 LES MILLS CEREMONY; boxing/SELcius/SHAPES/Core/Aqua/Yoga/
+  Zumba excluded; Oasis has no verified upper-body resistance class.
