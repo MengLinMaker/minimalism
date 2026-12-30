@@ -204,7 +204,7 @@ in [fitness-activities.xlsx](fitness-activities.xlsx).
 |---|---|---:|---:|---|---|
 | **Genesis Health and Fitness Dandenong** | **Top** | $777–1,037 (Standard) | 0.6 km | Standard toning: BodyPump Tue 6pm; BodyCombat Mon/Thu 6pm; Core Tue 5:30pm; Abs Wed 5:30pm; Mat Pilates Thu 5:15pm (no Standard weekend toning) | Walkable gym + group toning classes + pool; CZ Strength/HYROX/Reformer need Premium $34.95+/wk (~$1,817+/yr, over cap) |
 | **Dandenong Oasis** | **Top** | $983–1,404 | 2.6 km | SELcius Mon 6:15pm, Wed 6am & 6pm, Sat 9:00am; SELcius–Box Mon 6am/Fri 6pm; Core Sat 9:50am; Mat Pilates Tue 10:30am | Local 2.6 km; same $20.95/wk 12-mo membership ($1,089/yr) covers Oasis AND NPAC; small-group functional HIIT + Core/Pilates/Aqua; no BodyPump/Boxing currently |
-| **Noble Park Aquatic Centre (NPAC)** | **Top** | $981–1,404 | 4.7 km | Live BodyPump Mon 9:25am & 5:35pm Heavy, Wed 9:25am & 6pm, Thu 6am & 6:20pm Heavy, Fri 9:25am, Sat 9:15am, Sun 8:45am; LES MILLS CEREMONY Mon 5:30pm, Tue 6am & 6pm, Wed 6pm, Thu 6am & 6pm, Fri 6am, Sat 9:30am, Sun 9:45am; BODYCOMBAT Mon 6:30pm/Fri 5pm; SHAPES Tue 6am, Wed 8:50 & 9am, Sat 8:25am | Strength hub: live coached BodyPump/Heavy + LES MILLS CEREMONY (barbells/sleds/rowers/KBs) + BODYCOMBAT; same membership covers NPAC AND Oasis; weekend mornings; Reformer confirm access |
+| **Noble Park Aquatic Centre (NPAC)** | **Top** | $981–1,404 | 4.7 km | Live BodyPump Mon 9:25am & 5:35pm Heavy, Wed 9:25am & 6pm, Thu 6am & 6:20pm Heavy, Fri 9:25am, Sat 9:15am; LES MILLS CEREMONY Mon 5:30pm, Tue 6am & 6pm, Wed 6pm, Thu 6am & 6pm, Fri 6am, Sat 9:30am; BODYCOMBAT Mon 6:30pm/Fri 5pm; SHAPES Tue 6am, Wed 8:50 & 9am, Sat 8:25am (Sun AM classes excluded — church) | Strength hub: live coached BodyPump/Heavy + LES MILLS CEREMONY (barbells/sleds/rowers/KBs) + BODYCOMBAT; same membership covers NPAC AND Oasis; weekend target = Saturday morning; Reformer confirm access |
 | **Shuzoku Martial Arts** — Narre Warren | High | $780 | 9.1 km | Tue/Thu 6–7pm fitness; Mon/Wed/Fri 7–8pm karate (no Saturday) | Cheap full-body group fitness + karate community; 6pm weekday start may be tight |
 | **Capoeira Senzala** — Glen Waverley | High | $975–1,300 | 14.9 km | Good late Tue/Thu 7:30 pm | Best artistic + social + full-body toning all-in-one |
 | **Boulder Lab Clayton South** | High | $988–1,508 | 10.8 km | Open Sat/Sun 8am–8pm, weekdays 9am–10pm; group via CLIMB Meetup/partner | Upper-body pulling/grip/back/shoulders/core; legs already covered by cycling; fun/skill-based; 10-pass $988/yr under cap (casual+shoes $1,508 over); light on chest/pushing; not a coached class |
@@ -233,10 +233,9 @@ Only the group strength/upper-body toning classes worth targeting (live/in-perso
 | **Wed** | Oasis SELcius 6:00am; NPAC BODYPUMP 9:25am; NPAC BODYPUMP 6:00pm; NPAC LES MILLS CEREMONY 6:00pm; Oasis SELcius 6:00pm | NPAC Les Mills SHAPES 8:50am & 9:00am |
 | **Thu** | NPAC BODYPUMP 6:00am; NPAC LES MILLS CEREMONY 6:00am & 6:00pm; NPAC BODYPUMP HEAVY 6:20pm | — |
 | **Fri** | NPAC LES MILLS CEREMONY 6:00am; NPAC BODYPUMP 9:25am; Oasis SELcius–Box 6:00pm | NPAC BODYCOMBAT 5:00pm |
-| **Sat** | Oasis SELcius 9:00am; NPAC BODYPUMP 9:15am; NPAC LES MILLS CEREMONY 9:30am | NPAC Les Mills SHAPES 8:25am; Oasis Core 9:50am |
-| **Sun** | NPAC BODYPUMP 8:45am; NPAC LES MILLS CEREMONY 9:45am | — |
+| **Sun** | *Unavailable — church morning; no Sunday late-afternoon/evening strength class at either centre* | — |
 
-**Suggested anchor:** Sat 9:15am NPAC BODYPUMP (pure resistance) or Sat 9:30am LES MILLS CEREMONY (coached functional circuit), then easy pool/sauna at NPAC (pool open to 7pm weekends). Optional second session: Wed 6:00pm NPAC BODYPUMP/CEREMONY or Oasis SELcius. No Sunday late-afternoon/evening strength class at either centre; Sunday is morning only. (Also in **Target Timetable** sheet of the workbook.)
+**Suggested anchor:** Sat 9:15am NPAC BODYPUMP (pure resistance) or Sat 9:30am LES MILLS CEREMONY (coached functional circuit), then easy pool/sauna at NPAC (pool open to 7pm weekends). Optional second session: Wed 6:00pm NPAC BODYPUMP/CEREMONY or Oasis SELcius. Sunday morning classes excluded (church); Sunday has no late strength class at either centre. (Also in **Target Timetable** sheet of the workbook.)
 
 ## Upper-body strength
 

@@ -88,8 +88,8 @@ FOCUS_INFO = {
         "Local 2.6 km; same $20.95/wk 12-mo membership ($1,089/yr) covers Oasis AND NPAC; Oasis is smaller/small-group functional HIIT + Core/Pilates/Aqua; no BodyPump/Boxing currently; Sat 9am SELcius + 9:50am Core; weekday 6:15pm; no Sunday toning",
     ),
     "Noble Park Aquatic Centre (NPAC)": (
-        "Live BodyPump: Mon 9:25am & 5:35pm Heavy, Wed 9:25am & 6:00pm, Thu 6:00am & 6:20pm Heavy, Fri 9:25am, Sat 9:15am, Sun 8:45am; LES MILLS CEREMONY: Mon 5:30pm, Tue 6am & 6pm, Wed 6pm, Thu 6am & 6pm, Fri 6am, Sat 9:30am, Sun 9:45am; BODYCOMBAT Mon 6:30pm, Fri 5:00pm; SHAPES Tue 6am, Wed 8:50 & 9am, Sat 8:25am",
-        "Best strength hub: 4.7 km ~18 min bike; same $20.95/wk membership covers NPAC AND Oasis; live coached BodyPump/Heavy + LES MILLS CEREMONY (barbells/sleds/rowers/KBs) + BODYCOMBAT + Reformer (confirm access); weekend mornings; strength classes concentrated here while Oasis redevelopment proceeds",
+        "Live BodyPump: Mon 9:25am & 5:35pm Heavy, Wed 9:25am & 6:00pm, Thu 6:00am & 6:20pm Heavy, Fri 9:25am, Sat 9:15am; LES MILLS CEREMONY: Mon 5:30pm, Tue 6am & 6pm, Wed 6pm, Thu 6am & 6pm, Fri 6am, Sat 9:30am; BODYCOMBAT Mon 6:30pm, Fri 5:00pm; SHAPES Tue 6am, Wed 8:50 & 9am, Sat 8:25am (Sun AM classes excluded - church)",
+        "Best strength hub: 4.7 km ~18 min bike; same $20.95/wk membership covers NPAC AND Oasis; live coached BodyPump/Heavy + LES MILLS CEREMONY (barbells/sleds/rowers/KBs) + BODYCOMBAT + Reformer (confirm access); weekend target = Saturday morning (Sun AM blocked by church; no Sun late class); strength classes concentrated here while Oasis redevelopment proceeds",
     ),
     "Shuzoku Martial Arts": (
         "Tue & Thu 6:00-7:00pm Fitness; Mon/Wed/Fri 7:00-8:00pm Teens & Adults karate (no Saturday)",
@@ -997,8 +997,6 @@ def main():
         ["BEST", "Sat", "9:15am", "NPAC", "BODYPUMP", "45-60m barbell full-body resistance (best pure strength)", "live; weekend anchor"],
         ["BEST", "Sat", "9:30am", "NPAC", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "cap 16; live; weekend anchor"],
         ["OPTIONAL", "Sat", "9:50am", "Oasis", "Core", "30m abs/back/glutes core", "cap 9; live"],
-        ["BEST", "Sun", "8:45am", "NPAC", "BODYPUMP", "45-60m barbell full-body resistance", "live; no Sun afternoon/evening strength class"],
-        ["BEST", "Sun", "9:45am", "NPAC", "LES MILLS CEREMONY", "45m coached full-body strength+cardio circuit", "cap 16; live; no Sun afternoon/evening strength class"],
     ]
     ws_target = wb.create_sheet("Target Timetable")
     end_target = write_table(ws_target, target_headers, target_rows, "TargetTimetable")
@@ -1036,7 +1034,7 @@ def main():
         ("Key verifications", "Infinity Gym from $12.99/wk (Flexi $15.99 + fees); Revo $504-660/yr; Dandenong Oasis/NPAC Gym & Aquatic $20.95/wk 12-mo = $1,089/yr includes group fitness at both, no-min $27/wk = $1,404/yr; NPAC live BodyPump + LES MILLS CEREMONY + Oasis SELcius verified via PerfectGym portal Jan 2027; 'Virtual' NPAC classes are screened not live; confirm joining fees/Reformer surcharge; Pure MVMT $40/class/$55-65wk (over cap); South East BJJ $30 casual = $1,560 (over cap); Shukokai Karate $1,680 (over); The Pole Room $2,184 (over)."),
         ("Swimming", "Oasis/NPAC pool + aqua classes included in membership; lap swimming is low-load cardio/upper-back endurance and evidence (Lahart & Metsios 2017) shows modest fat/lean-mass benefits but it does not replace progressive resistance for strength/muscle; use as optional bonus/active recovery, not the one weekly group activity; group option: Casey Seals Masters Mon/Wed 7-8:30pm $889-1,248/yr; NPAC Intro Swim Wed 6pm (learn-to-swim, cap 6)."),
         ("Oasis redevelopment", "New $122M Oasis Aquatics and Wellbeing is under construction at Mills Reserve, opening expected 2027 (Q3 2027 practical completion in council Oct 2026 report). Old Dandenong Oasis still operating with reduced group fitness (SELcius/Core/Aqua/Yoga etc; no BodyPump/Boxing on live Jan 2027 portal, though a 2022 Oasis PDF had Sat 9:30am BodyPump and website still describes it). Strength classes currently concentrated at reciprocal NPAC (BodyPump/Heavy, LES MILLS CEREMONY, SHAPES). New centre will include Level 1 dry health/fitness facilities but its group fitness program is not yet published - confirm with South East Leisure whether BodyPump/classes expand after opening."),
-        ("Target pick", "Target Timetable sheet = only strength/upper-body toning group classes at NPAC/Oasis, marked BEST (BodyPump, BodyPump Heavy, LES MILLS CEREMONY, Oasis SELcius/SELcius-Box) vs OPTIONAL (BodyCombat, SHAPES, Mat Pilates, Core). Suggested weekly anchor: Sat 9:15am NPAC BodyPump or Sat 9:30am LES MILLS CEREMONY, then easy pool at NPAC; optional second session Wed 6pm BodyPump/Ceremony or Oasis SELcius. No Sunday late-afternoon/evening strength class at either centre in Jan 2027 (Sun morning only)."),
+        ("Target pick", "Target Timetable sheet = only strength/upper-body toning group classes at NPAC/Oasis, marked BEST (BodyPump, BodyPump Heavy, LES MILLS CEREMONY, Oasis SELcius/SELcius-Box) vs OPTIONAL (BodyCombat, SHAPES, Mat Pilates, Core). Suggested weekly anchor: Sat 9:15am NPAC BodyPump or Sat 9:30am LES MILLS CEREMONY, then easy pool at NPAC; optional second session Wed 6pm BodyPump/Ceremony or Oasis SELcius. Sunday morning classes excluded (church); no Sunday late-afternoon/evening strength class at either centre in Jan 2027."),
     ]
     for i, (k, v) in enumerate(notes, 3):
         ws3.cell(row=i, column=1, value=k).font = Font(bold=True)
